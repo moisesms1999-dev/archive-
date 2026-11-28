@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-au-contraire-28nov",
+  "label": "Choco: 28 Nov, \"Oh but on contraire! didn't you know you're talking about ME?\"",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-au-contraire-28nov/index.html"
+  ]
+ },
+ {
   "name": "choco-it-gets-better-28nov",
   "label": "Choco: 28 Nov, reblog \"Oh but op it gets better!\"",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
