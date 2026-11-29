@@ -1,5 +1,21 @@
 [
  {
+  "name": "victims-against-abusers-anything-but-29nov",
+  "label": "victims-against-abusers: 29 Nov, \"ANYTHING but addressing the evidence…\"",
+  "match": "victim",
+  "pages": [
+   "victims-against-abusers-anything-but-29nov/index.html"
+  ]
+ },
+ {
+  "name": "victims-against-abusers-one-paragraph-29nov",
+  "label": "victims-against-abusers: 29 Nov, \"There's is one paragraph from this week's newest predator…\"",
+  "match": "victim",
+  "pages": [
+   "victims-against-abusers-one-paragraph-29nov/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-dr1p-remember-29nov",
   "label": "chomorphine-dr1p: 29 Nov, \"Remember, the only thing people Choco called out have against them…\"",
   "match": "chomorphine",
