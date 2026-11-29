@@ -1,5 +1,13 @@
 [
  {
+  "name": "victims-against-abusers-notice-morphine-29nov",
+  "label": "victims-against-abusers: 29 Nov, \"Notice how Morphine tried to claim Choco admitted…\"",
+  "match": "victim",
+  "pages": [
+   "victims-against-abusers-notice-morphine-29nov/index.html"
+  ]
+ },
+ {
   "name": "victims-against-abusers-morphine-back-29nov",
   "label": "victims-against-abusers: 29 Nov, \"Morphine is back to ban evading…\", on infiniteproshitchomo",
   "match": "victim",

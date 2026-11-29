@@ -245,4 +245,5 @@ exclude:
   - "choco-au-contraire-28nov/media"
   - "choco-guilty-dismissed-29nov/media"
   - "victims-against-abusers-morphine-back-29nov/media"
+  - "victims-against-abusers-notice-morphine-29nov/media"
   - "shared.json"
