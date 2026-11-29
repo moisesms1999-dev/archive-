@@ -1,5 +1,13 @@
 [
  {
+  "name": "victims-against-abusers-went-off-30nov",
+  "label": "victims-against-abusers: 30 Nov, Choco's ask \"I went off at some absolute no-life loser pedo in my inbox…\"",
+  "match": "victim",
+  "pages": [
+   "victims-against-abusers-went-off-30nov/index.html"
+  ]
+ },
+ {
   "name": "victims-against-abusers-netlify-29nov",
   "label": "victims-against-abusers: 29 Nov, \"Did we ever get to save Choco's Netlify evidence?…\"",
   "match": "victim",
