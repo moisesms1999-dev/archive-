@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-guilty-dismissed-29nov",
+  "label": "Choco: 29 Nov, \"The Proship community and everyone on Proshipblr doesn't need luck…\"",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-guilty-dismissed-29nov/index.html"
+  ]
+ },
+ {
   "name": "choco-au-contraire-28nov",
   "label": "Choco: 28 Nov, \"Oh but on contraire! didn't you know you're talking about ME?\"",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
