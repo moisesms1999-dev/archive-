@@ -1,0 +1,64 @@
+{
+ "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
+ "items": [
+  {
+   "label": "chomorphine-dr1p · \"Remember,\" (29 nov): gramática corregida + \"child predators tend to do this\"",
+   "blog": "chomorphine-dr1p",
+   "id": "834578714137411584",
+   "edits": [
+    [
+     "This is the same people who threatened to call ICE and consistently sends",
+     "This is the same person who threatened to call ICE and consistently sends"
+    ],
+    [
+     "by own admission",
+     "by his own admission"
+    ],
+    [
+     "your real friends know",
+     "Your real friends know"
+    ],
+    [
+     "impersonate them .",
+     "impersonate them."
+    ],
+    [
+     "anyone else In the cult",
+     "anyone else in the cult"
+    ],
+    [
+     "calked",
+     "called"
+    ],
+    [
+     "neither him or anyone",
+     "neither he nor anyone"
+    ],
+    [
+     "they throw around buzzwords",
+     "They throw around buzzwords"
+    ],
+    [
+     "diferents",
+     "different"
+    ],
+    [
+     "mimmick",
+     "mimic"
+    ],
+    [
+     "the kind of person is involved,.",
+     "the kind of person involved."
+    ],
+    [
+     "avaluable",
+     "available"
+    ],
+    [
+     "and only child predators do this,",
+     "and child predators tend to do this,"
+    ]
+   ]
+  }
+ ]
+}
