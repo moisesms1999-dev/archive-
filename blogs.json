@@ -1,5 +1,13 @@
 [
  {
+  "name": "victims-against-abusers-netlify-29nov",
+  "label": "victims-against-abusers: 29 Nov, \"Did we ever get to save Choco's Netlify evidence?…\"",
+  "match": "victim",
+  "pages": [
+   "victims-against-abusers-netlify-29nov/index.html"
+  ]
+ },
+ {
   "name": "victims-against-abusers-anything-but-29nov",
   "label": "victims-against-abusers: 29 Nov, \"ANYTHING but addressing the evidence…\"",
   "match": "victim",

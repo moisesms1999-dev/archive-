@@ -250,4 +250,5 @@ exclude:
   - "chomorphine-dr1p-remember-29nov/media"
   - "victims-against-abusers-one-paragraph-29nov/media"
   - "victims-against-abusers-anything-but-29nov/media"
+  - "victims-against-abusers-netlify-29nov/media"
   - "shared.json"
