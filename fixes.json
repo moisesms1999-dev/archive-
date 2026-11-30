@@ -895,7 +895,7 @@
    }
   },
   {
-   "label": "ininfinitely-proship-choco · \"Hi, it's me, Choco!\" (post 335): la lista de no bienvenidos en lista y con gramática",
+   "label": "ininfinitely-proship-choco · \"Hi, it's me, Choco!\" (post 335): gramática de lo nuevo en la lista",
    "blog": "ininfinitely-proship-choco",
    "id": "834723416573657088",
    "full": {
@@ -1006,15 +1006,21 @@
       "text": "Will block and report on sight: predators, Nazis, race supremacists, bigots, MAGA and alike. If I find you out to be a dangerous person, I'll take matters beyond a block. My mutuals are off limits.",
       "formatting": [
        {
-        "type": "color",
-        "start": 0,
-        "end": 197,
-        "hex": "#ff4930"
-       },
-       {
         "type": "bold",
         "start": 0,
         "end": 31
+       },
+       {
+        "type": "color",
+        "start": 0,
+        "end": 31,
+        "hex": "#ff4930"
+       },
+       {
+        "type": "color",
+        "start": 31,
+        "end": 197,
+        "hex": "#ff4930"
        }
       ]
      },
@@ -1047,12 +1053,12 @@
      {
       "type": "text",
       "subtype": "unordered-list-item",
-      "text": "Fizzywatercan supporters (they're a proven predator and COCSA perpetrator who dated a proven rapist, and they make false accusations at people of being \"proven predators\" for calling them out. I made over three call-out posts here against them that existed for months; due to mass reports, they tried to get the last word and still failed, as my posts got double the likes, and the latest one is mine, refuting their deflections)",
+      "text": "Fizzywatercan supporters (they're a proven predator and COCSA perpetrator who dated a proven rapist, and they make false accusations at people of being \"proven predators\" for calling them out. I made over three call-out posts here against them that existed for months; due to mass reports, they tried to get the last word and still failed, as my posts got double the likes, and the latest one is mine, refuting their deflections. shotashotgun and chloroporn are also groomers (Mayday supporters and sexual harassers), and this can be verified using the tags.)",
       "formatting": [
        {
         "type": "color",
         "start": 0,
-        "end": 429,
+        "end": 226,
         "hex": "#ff4930"
        },
        {
@@ -1060,6 +1066,18 @@
         "start": 226,
         "end": 230,
         "url": "https://www.tumblr.com/ininfinitely-proship-choco/834427041947467776/anonymous?source=share"
+       },
+       {
+        "type": "color",
+        "start": 226,
+        "end": 230,
+        "hex": "#ff4930"
+       },
+       {
+        "type": "color",
+        "start": 230,
+        "end": 559,
+        "hex": "#ff4930"
        }
       ]
      },
@@ -1120,15 +1138,15 @@
       "text": "More Stances We Will Make Clear",
       "formatting": [
        {
+        "type": "bold",
+        "start": 0,
+        "end": 31
+       },
+       {
         "type": "color",
         "start": 0,
         "end": 31,
         "hex": "#00cf35"
-       },
-       {
-        "type": "bold",
-        "start": 0,
-        "end": 31
        }
       ]
      },
@@ -1745,16 +1763,16 @@
       "text": "https://youtu.be/dvjTvHh-By0?is=4Q4qiUomJIJL83ND",
       "formatting": [
        {
-        "type": "link",
-        "start": 0,
-        "end": 48,
-        "url": "https://youtu.be/dvjTvHh-By0?is=4Q4qiUomJIJL83ND"
-       },
-       {
         "type": "color",
         "start": 0,
         "end": 48,
         "hex": "#ff4930"
+       },
+       {
+        "type": "link",
+        "start": 0,
+        "end": 48,
+        "url": "https://youtu.be/dvjTvHh-By0?is=4Q4qiUomJIJL83ND"
        }
       ]
      },
@@ -1764,16 +1782,16 @@
       "text": "https://youtu.be/2RP4_uj5q9U?is=0tS91Mt-_xdkgV-n",
       "formatting": [
        {
-        "type": "link",
-        "start": 0,
-        "end": 48,
-        "url": "https://youtu.be/2RP4_uj5q9U?is=0tS91Mt-_xdkgV-n"
-       },
-       {
         "type": "color",
         "start": 0,
         "end": 48,
         "hex": "#ff4930"
+       },
+       {
+        "type": "link",
+        "start": 0,
+        "end": 48,
+        "url": "https://youtu.be/2RP4_uj5q9U?is=0tS91Mt-_xdkgV-n"
        }
       ]
      },
@@ -1783,16 +1801,16 @@
       "text": "https://youtu.be/o23l8moS1M8?is=EWZBwBBxBPjGP_ta",
       "formatting": [
        {
-        "type": "link",
-        "start": 0,
-        "end": 48,
-        "url": "https://youtu.be/o23l8moS1M8?is=EWZBwBBxBPjGP_ta"
-       },
-       {
         "type": "color",
         "start": 0,
         "end": 48,
         "hex": "#ff4930"
+       },
+       {
+        "type": "link",
+        "start": 0,
+        "end": 48,
+        "url": "https://youtu.be/o23l8moS1M8?is=EWZBwBBxBPjGP_ta"
        }
       ]
      },
@@ -1802,16 +1820,16 @@
       "text": "https://youtu.be/2Xbs3Gsx5Zo?is=_a0mMx08BO6F0waF",
       "formatting": [
        {
-        "type": "link",
-        "start": 0,
-        "end": 48,
-        "url": "https://youtu.be/2Xbs3Gsx5Zo?is=_a0mMx08BO6F0waF"
-       },
-       {
         "type": "color",
         "start": 0,
         "end": 48,
         "hex": "#ff4930"
+       },
+       {
+        "type": "link",
+        "start": 0,
+        "end": 48,
+        "url": "https://youtu.be/2Xbs3Gsx5Zo?is=_a0mMx08BO6F0waF"
        }
       ]
      },
@@ -1821,16 +1839,16 @@
       "text": "https://youtu.be/6Bwquc1GZ4E?is=O3J7JmJiqnMtZNKZ",
       "formatting": [
        {
-        "type": "link",
-        "start": 0,
-        "end": 48,
-        "url": "https://youtu.be/6Bwquc1GZ4E?is=O3J7JmJiqnMtZNKZ"
-       },
-       {
         "type": "color",
         "start": 0,
         "end": 48,
         "hex": "#ff4930"
+       },
+       {
+        "type": "link",
+        "start": 0,
+        "end": 48,
+        "url": "https://youtu.be/6Bwquc1GZ4E?is=O3J7JmJiqnMtZNKZ"
        }
       ]
      },
@@ -1840,16 +1858,16 @@
       "text": "https://youtu.be/2Neis8wyJa4?is=FKOg_YbulZehfvV8",
       "formatting": [
        {
-        "type": "link",
-        "start": 0,
-        "end": 48,
-        "url": "https://youtu.be/2Neis8wyJa4?is=FKOg_YbulZehfvV8"
-       },
-       {
         "type": "color",
         "start": 0,
         "end": 48,
         "hex": "#ff4930"
+       },
+       {
+        "type": "link",
+        "start": 0,
+        "end": 48,
+        "url": "https://youtu.be/2Neis8wyJa4?is=FKOg_YbulZehfvV8"
        }
       ]
      },
@@ -1859,16 +1877,16 @@
       "text": "https://youtu.be/aFFxZU88e-Y?is=8Zp1KBcm_wg_0gm3",
       "formatting": [
        {
-        "type": "link",
-        "start": 0,
-        "end": 48,
-        "url": "https://youtu.be/aFFxZU88e-Y?is=8Zp1KBcm_wg_0gm3"
-       },
-       {
         "type": "color",
         "start": 0,
         "end": 48,
         "hex": "#ff4930"
+       },
+       {
+        "type": "link",
+        "start": 0,
+        "end": 48,
+        "url": "https://youtu.be/aFFxZU88e-Y?is=8Zp1KBcm_wg_0gm3"
        }
       ]
      },
@@ -1878,16 +1896,16 @@
       "text": "https://youtu.be/jInt16aNVSY?is=Th7SgH5P6n5Jm0hK",
       "formatting": [
        {
-        "type": "link",
-        "start": 0,
-        "end": 48,
-        "url": "https://youtu.be/jInt16aNVSY?is=Th7SgH5P6n5Jm0hK"
-       },
-       {
         "type": "color",
         "start": 0,
         "end": 48,
         "hex": "#ff4930"
+       },
+       {
+        "type": "link",
+        "start": 0,
+        "end": 48,
+        "url": "https://youtu.be/jInt16aNVSY?is=Th7SgH5P6n5Jm0hK"
        }
       ]
      },
@@ -1897,16 +1915,16 @@
       "text": "https://youtu.be/qQkNzFauUfU?is=g4k77x2n2ruKs31n",
       "formatting": [
        {
-        "type": "link",
-        "start": 0,
-        "end": 48,
-        "url": "https://youtu.be/qQkNzFauUfU?is=g4k77x2n2ruKs31n"
-       },
-       {
         "type": "color",
         "start": 0,
         "end": 48,
         "hex": "#ff4930"
+       },
+       {
+        "type": "link",
+        "start": 0,
+        "end": 48,
+        "url": "https://youtu.be/qQkNzFauUfU?is=g4k77x2n2ruKs31n"
        }
       ]
      }
@@ -1929,6 +1947,13 @@
      "{{{{{ 3 }}}}}",
      "Don't be a fool: no slurs, ableist stuff",
      "Will block and report on sight: predator",
+     "Gravekandy supporters (already explained",
+     "Proship Froggo supporters (actual neo-Na",
+     "Fizzywatercan supporters (they're a prov",
+     "charquilolsho supporters (doesn't have a",
+     "Permamonika (known predator, correctly d",
+     "salfishersleftpigtail",
+     "These, or any other child predator I cal",
      "More Stances We Will Make Clear",
      "We are Pro Abortion. Before anyone speak",
      "We are Anti Netanyahu and Pro Palestine.",
