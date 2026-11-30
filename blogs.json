@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-bio-evidence-links-30nov",
+  "label": "Choco: \"Choco's bio + Evidence links\" (30 nov, para reblog)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-bio-evidence-links-30nov/index.html"
+  ]
+ },
+ {
   "name": "choco-walk-of-shame-30nov",
   "label": "Choco: \"Take that walk of shame and never come back, Gravekandy\" (30 nov)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
