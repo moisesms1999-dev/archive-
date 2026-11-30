@@ -525,6 +525,26 @@
       "text": "Seeing you make it about winning or losing makes my blood boil. It shows you don't understand or care about the people you've hurt; you don't see the bigger picture. You care about your interpersonal caricature, comprised of hurt feelings that don't belong to YOU: they belong to everyone you've wronged, fucked with, and perpetrated against. You've left them with anger, sorrow, and lifelong trauma, and you have the gall to make it about you."
      },
      {
+      "type": "image",
+      "media": [
+       {
+        "url": "https://64.media.tumblr.com/087368c059b47396fd7aadbc8071c5c0/095dfd6ede6caf29-31/s2048x3072/497e1f59f9860e95928e243f71c6fb8b0f49317d.pnj",
+        "width": 892,
+        "height": 3072
+       }
+      ]
+     },
+     {
+      "type": "image",
+      "media": [
+       {
+        "url": "https://64.media.tumblr.com/fa60749f3485e64f52943047646050fa/095dfd6ede6caf29-27/s2048x3072/de3ba57a1aa3f57d167c97fc044799a9cf14eef2.pnj",
+        "width": 1080,
+        "height": 2431
+       }
+      ]
+     },
+     {
       "type": "text",
       "text": "Leave. Go away, before I have a medical emergency from the wrath, the incandescent rage, the sheer, utter repulsion that someone like you elicits from my very being."
      },
@@ -809,6 +829,16 @@
        {
         "blocks": [
          50
+        ]
+       },
+       {
+        "blocks": [
+         51
+        ]
+       },
+       {
+        "blocks": [
+         52
         ]
        }
       ],
