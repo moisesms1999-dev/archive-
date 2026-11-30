@@ -1,5 +1,13 @@
 [
  {
+  "name": "victims-against-abusers-what-is-choco-30nov",
+  "label": "victims-against-abusers: 30 Nov, \"What is the Choco thing?…\"",
+  "match": "victim",
+  "pages": [
+   "victims-against-abusers-what-is-choco-30nov/index.html"
+  ]
+ },
+ {
   "name": "victims-against-abusers-went-off-30nov",
   "label": "victims-against-abusers: 30 Nov, Choco's ask \"I went off at some absolute no-life loser pedo in my inbox…\"",
   "match": "victim",
