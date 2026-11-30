@@ -1,5 +1,13 @@
 [
  {
+  "name": "victims-against-abusers-spam-whining-30nov",
+  "label": "victims-against-abusers: 30 Nov, anon ask \"Why are weird bitches spam whining…\"",
+  "match": "victim",
+  "pages": [
+   "victims-against-abusers-spam-whining-30nov/index.html"
+  ]
+ },
+ {
   "name": "choco-blog-to-report-yume-30nov",
   "label": "Choco: \"I already hate bystanders…\" (reblog del ask a yumeyuyumeyume en victims-against-abusers)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
