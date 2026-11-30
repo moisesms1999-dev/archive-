@@ -1988,6 +1988,11 @@
         "url": "https://youtu.be/qQkNzFauUfU?is=g4k77x2n2ruKs31n"
        }
       ]
+     },
+     {
+      "type": "text",
+      "subtype": "quote",
+      "text": "Next part will be an old account's pinned post:"
      }
     ],
     "layout": [],
@@ -2081,7 +2086,8 @@
      "https://youtu.be/2Neis8wyJa4?is=FKOg_Ybu",
      "https://youtu.be/aFFxZU88e-Y?is=8Zp1KBcm",
      "https://youtu.be/jInt16aNVSY?is=Th7SgH5P",
-     "https://youtu.be/qQkNzFauUfU?is=g4k77x2n"
+     "https://youtu.be/qQkNzFauUfU?is=g4k77x2n",
+     "Next part will be an old account's pinne"
     ]
    }
   }
