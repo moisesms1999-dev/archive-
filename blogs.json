@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-walk-of-shame-30nov",
+  "label": "Choco: \"Take that walk of shame and never come back, Gravekandy\" (30 nov)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-walk-of-shame-30nov/index.html"
+  ]
+ },
+ {
   "name": "choco-offending-pedophiles-30nov",
   "label": "Choco: anon ask \"would you say offending pedophiles deserve to die?\" (30 nov)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",

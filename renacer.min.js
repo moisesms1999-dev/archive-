@@ -499,7 +499,7 @@ async function publishOne(blog,html,TAGS,label,key,chain,date,first,G){
   const rl=relink(html,blog);let Hh=rl.html;if(rl.n)say('  🔗 '+rl.n+' enlace(s) llevados a una copia viva');
   {const XT=await pinExtra(key);if(XT.length){const low=XT.map(x=>x.toLowerCase());TAGS=[...TAGS.filter(x=>!low.includes(String(x).toLowerCase())).slice(0,30-XT.length),...XT];}}
   const tags=TAGS.slice(0,30).join(',');let isRe=!!chain,restart=false;let AK=null;ASKNAMED=false;
-  const mk=()=>{AK=(chain||ASKOFF)?null:askNPF(Hh,ASKNAMED);if(hasVid(AK))AK=null;const body={content:AK?AK.content:toNPF(Hh),tags,state:'published'};if(AK)body.layout=AK.layout;if(date)body.date=date;
+  const mk=()=>{AK=(chain||ASKOFF)?null:askNPF(Hh,ASKNAMED);if(hasVid(AK))AK=null;const body={content:AK?AK.content:toNPF(Hh),tags,state:'published'};if(AK)body.layout=AK.layout;if(!AK&&Hh.indexOf('<!-- more -->')>0){const nb=toNPF(Hh.split('<!-- more -->')[0]).length;if(nb>0&&nb<body.content.length)body.layout=[{type:'rows',display:body.content.map((_,i)=>({blocks:[i]})),truncateAfter:nb-1}];}if(date)body.date=date;
     if(isRe){body.parent_tumblelog_uuid=chain.uuid;body.parent_post_id=String(chain.prev.id);body.reblog_key=chain.prev.key;}return body;};
   if(isRe&&!chain.prev.key){const PP=await getPost(blog,chain.prev.id,2);if(PP&&PP.reblog_key)chain.prev.key=PP.reblog_key;}
   if(isRe&&!chain.uuid){const bi=await api('/blog/'+blog+'/info');const BI=bi&&(bi.response||bi);chain.uuid=BI&&BI.blog&&BI.blog.uuid;}
