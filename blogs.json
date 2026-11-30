@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-morphine-serial-liar-30nov",
+  "label": "Choco: \"Morphine is a serial liar…\" (30 nov, reblog de la Dovelytea compilation)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-morphine-serial-liar-30nov/index.html"
+  ]
+ },
+ {
   "name": "dove-chain",
   "label": "Choco: Dovelytea compilation ⛓ (reblog de \"Hi, it's me, Choco!\")",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
