@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-blog-to-report-yume-30nov",
+  "label": "Choco: \"I already hate bystanders…\" (reblog del ask a yumeyuyumeyume en victims-against-abusers)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-blog-to-report-yume-30nov/index.html"
+  ]
+ },
+ {
   "name": "victims-against-abusers-first-world-problems-30nov",
   "label": "victims-against-abusers: 30 Nov, Choco's ask \"OMG PLEASE FIRST WORLD PROBLEMS…\" to yumeyuyumeyume",
   "match": "victim",
