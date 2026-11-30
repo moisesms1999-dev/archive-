@@ -256,4 +256,5 @@ exclude:
   - "choco-offending-pedophiles-30nov/media"
   - "choco-walk-of-shame-30nov/media"
   - "choco-bio-evidence-links-30nov/media"
+  - "dove-chain/media"
   - "shared.json"

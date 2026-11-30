@@ -1,5 +1,13 @@
 [
  {
+  "name": "dove-chain",
+  "label": "Choco: Dovelytea compilation ⛓ (reblog de \"Hi, it's me, Choco!\")",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "dove-chain/index.html"
+  ]
+ },
+ {
   "name": "choco-bio-evidence-links-30nov",
   "label": "Choco: \"Choco's bio + Evidence links\" (reblog de \"Take that walk of shame\")",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",

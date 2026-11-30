@@ -1416,5 +1416,11 @@
   "path": "choco-bio-evidence-links-30nov/index.html",
   "title": "Choco, \"Choco's bio + Evidence links\" (30 nov, para reblog)",
   "about": "Choco's bio + Evidence links, from the Google Doc, formatted for Tumblr with the grammar fixed."
+ },
+ {
+  "path": "dove-chain/index.html",
+  "title": "Dovelytea compilation ⛓",
+  "about": "Chain: part 1 reblogs the bio post, each next part reblogs the one before.",
+  "chain": true
  }
 ]
