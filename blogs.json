@@ -1,5 +1,13 @@
 [
  {
+  "name": "victims-against-abusers-tw-vent-30nov",
+  "label": "victims-against-abusers: 30 Nov, anon ask \"TW : vent\"",
+  "match": "victim",
+  "pages": [
+   "victims-against-abusers-tw-vent-30nov/index.html"
+  ]
+ },
+ {
   "name": "choco-morphine-serial-liar-30nov",
   "label": "Choco: \"Morphine is a serial liar…\" (30 nov, reblog de la Dovelytea compilation)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
