@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-oi-anon-vent-30nov",
+  "label": "Choco: \"Oi, anon!\" (reblog del anon \"TW : vent\" de victims-against-abusers)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-oi-anon-vent-30nov/index.html"
+  ]
+ },
+ {
   "name": "victims-against-abusers-tw-vent-30nov",
   "label": "victims-against-abusers: 30 Nov, anon ask \"TW : vent\"",
   "match": "victim",
