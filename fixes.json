@@ -268,7 +268,7 @@
    ]
   },
   {
-   "label": "ininfinitely-proship-choco · \"Take that walk of shame\" (post 334): párrafos partidos + gramática, con el \"keep reading\" en su sitio",
+   "label": "ininfinitely-proship-choco · \"Take that walk of shame\" (post 334): volver a poner el «keep reading» después de \"Long Post Warning\"",
    "blog": "ininfinitely-proship-choco",
    "id": "834713951657934848",
    "full": {
@@ -284,15 +284,15 @@
       "text": "Long Post Warning.",
       "formatting": [
        {
-        "type": "bold",
-        "start": 0,
-        "end": 18
-       },
-       {
         "type": "color",
         "start": 0,
         "end": 18,
         "hex": "#ff4930"
+       },
+       {
+        "type": "bold",
+        "start": 0,
+        "end": 18
        }
       ]
      },
@@ -395,11 +395,11 @@
      },
      {
       "type": "text",
-      "text": "Unlike them, I can look at myself in the mirror and know I never dogpiled a child into suicide. Unlike them, I've never sexually harassed a minor. Unlike them, I don't need to lie to try to look good. They committed federal crimes; I was mean on the internet, when I should've been meaner."
+      "text": "Unlike them, I can look at myself in the mirror and know I never dogpiled a child into suicide. Unlike them, I've never sexually harassed a minor. Unlike them, I don't need to lie to try to look good and pretend to be morally pure when they're the exact opposite. They committed federal crimes; I was mean on the internet, when I should've been meaner."
      },
      {
       "type": "text",
-      "text": "They spun their horrific actions and daily predation by pointing to my responses for the bombast, leaving out everything they did before and what they did after, to misrepresent these situations in their defence. They did this last year already."
+      "text": "They spun their horrific actions and daily predation by pointing to people's emotional responses to their provocations, for the bombast, leaving out everything they did before and what they did after, to misrepresent these situations in their defence. They did this last year already."
      },
      {
       "type": "text",
@@ -484,15 +484,13 @@
       "type": "link",
       "url": "https://docs.google.com/document/d/1uUPnT9O_bCOE3E1ELr8xUyuRVytoi0f5/edit?usp=drivesdk&ouid=104612574794356562613&rtpof=true&sd=true",
       "title": "Sexual Harassment against infinite-proship-choco Doc & Choco Situation ",
-      "description": "Sexual Harassment Documentation & Evidence Doc from Infinite-proship-choco//Infinite-survivor-mirmo.  https://www.tumblr.com/infinito-mirmo-",
-      "siteName": "Google Docs"
+      "description": "Sexual Harassment Documentation & Evidence Doc from Infinite-proship-choco//Infinite-survivor-mirmo.  https://www.tumblr.com/infinito-mirmo-"
      },
      {
       "type": "link",
       "url": "https://docs.google.com/document/d/1XT2OWC2wTr0A4Nla87sOl0ZTVivAEFNh/edit?usp=drivesdk&ouid=104612574794356562613&rtpof=true&sd=true",
       "title": "All videos.docx",
-      "description": "https://youtu.be/ENympABEgnw?is=Z33gptj4Bdp_yyU-    https://youtu.be/QCsxvbuEjCM?is=zS54v2RED7WJl0am     https://youtu.be/39taAsGadcc?is=SeN",
-      "siteName": "Google Docs"
+      "description": "https://youtu.be/ENympABEgnw?is=Z33gptj4Bdp_yyU-    https://youtu.be/QCsxvbuEjCM?is=zS54v2RED7WJl0am     https://youtu.be/39taAsGadcc?is=SeN"
      },
      {
       "type": "text",
@@ -532,10 +530,9 @@
       "text": "Thank you to everybody who has read to the end. Please take care of yourselves, keep yourselves safe, take time off the internet and go into the outside world. I promise you, their inescapable black hole of misery trying to drag you down to its level has no power over you anymore. You are free, and you deserve to be happy.",
       "formatting": [
        {
-        "type": "color",
+        "type": "italic",
         "start": 0,
-        "end": 324,
-        "hex": "#ff4930"
+        "end": 324
        },
        {
         "type": "bold",
@@ -543,9 +540,10 @@
         "end": 324
        },
        {
-        "type": "italic",
+        "type": "color",
         "start": 0,
-        "end": 324
+        "end": 324,
+        "hex": "#ff4930"
        }
       ]
      }
@@ -805,7 +803,7 @@
         ]
        }
       ],
-      "truncateAfter": 1
+      "truncate_after": 1
      }
     ],
     "expect": [
@@ -827,6 +825,9 @@
      "It infuriates me, because a lot of peopl",
      "They have indoctrinated people into cogn",
      "I have seen them fight with minors for y",
+     "I did the dirty job for Froggo in the Ca",
+     "I let bad actors from every space praise",
+     "Unlike them, I can look at myself in the",
      "They spun their horrific actions and dai",
      "If they can desensitize me, someone who'",
      "Gravekandy had a tag: post something in ",
@@ -843,11 +844,13 @@
      "You have been miserable and made this sp",
      "Every single day.",
      "You have spearheaded countless upon coun",
+     "And despite your coordinated campaigns, ",
      "Everyone you have hurt will get the chan",
      "If I had not spoken up, if I had been ju",
      "Gravekandy regrets interacting with thei",
      "You will leave, and your victims will ha",
      "Seeing you make it about winning or losi",
+     "Leave. Go away, before I have a medical ",
      "Thank you to everybody who has read to t"
     ]
    }
