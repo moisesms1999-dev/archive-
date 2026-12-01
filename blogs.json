@@ -1,5 +1,21 @@
 [
  {
+  "name": "victims-against-abusers-screen-reader-id-30nov",
+  "label": "victims-against-abusers: 30 Nov, the ID for screen readers (reblog)",
+  "match": "victim",
+  "pages": [
+   "victims-against-abusers-screen-reader-id-30nov/index.html"
+  ]
+ },
+ {
+  "name": "victims-against-abusers-to-the-anon-30nov",
+  "label": "victims-against-abusers: 30 Nov, \"To the anon in my inbox\" (reblog)",
+  "match": "victim",
+  "pages": [
+   "victims-against-abusers-to-the-anon-30nov/index.html"
+  ]
+ },
+ {
   "name": "victims-against-abusers-spam-whining-30nov",
   "label": "victims-against-abusers: 30 Nov, anon ask \"Why are weird bitches spam whining…\"",
   "match": "victim",
@@ -1468,12 +1484,20 @@
     331,
     336,
     338,
-    340
+    340,
+    341,
+    342
    ]
   },
   "strict": true,
   "top": true,
-  "big": "🩸 VICTIMS-AGAINST-ABUSERS · publicar solo lo que falta"
+  "big": "🩸 VICTIMS-AGAINST-ABUSERS · publicar solo lo que falta",
+  "hold": {
+   "choco-export-27oct-plus/index.html": [
+    330,
+    338
+   ]
+  }
  },
  {
   "name": "chomorphine-dr1p-entero",
