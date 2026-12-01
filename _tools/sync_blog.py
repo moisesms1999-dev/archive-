@@ -108,7 +108,7 @@ if __name__=='__main__':
                 K[k2]=[i for i in K[k2] if not(T.get(str(i),{}).get('b')==blog and str(i)!=pid)]
                 if pid not in map(str,K[k2]): K[k2].append(pid);add+=1
             T[pid]={'b':blog,'own':True,'wb':None}
-        live=set(mp)
+        live=set(mp)|{str(p['id']) for p in B}
         for i in [i for i,v in T.items() if v.get('b')==blog and i not in live]: del T[i]
         json.dump(L,open(R+'links.json','w'),ensure_ascii=False)
         print('links.json: new ids written for',len(me),'entries;',add,'key links')

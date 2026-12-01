@@ -103,7 +103,7 @@ def main():
         try: V=sb.read_blog(blog)
         except SystemExit: out['blogs'][blog]='unknown';continue
         out['blogs'][blog]=f'up, {len(V)} posts'
-        L,E=sb.load_entries();mp,me=sb.match(V,E);known=set(L['t'])
+        L,E=sb.load_entries();mp,me=sb.match(V,E);known=set(L['t'])|{str(i) for v in L['k'].values() for i in v}|set(EST.get('_no',[]))
         new=[p for p in sorted(V,key=lambda p:p['unix-timestamp']) if p['id'] not in mp and p['id'] not in known]
         for p in new:
             if p.get('reblogged-from-name'): out['skipped'].append({'blog':blog,'id':p['id'],'why':'es un reblog'});continue
