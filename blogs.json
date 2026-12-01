@@ -1,5 +1,13 @@
 [
  {
+  "name": "psychlcreapermonolith-lolcows-1dec",
+  "label": "psychlcreapermonolith: 1 Dec, \"Lolcows in the Proship community.\"",
+  "match": "psychlcreaper",
+  "pages": [
+   "psychlcreapermonolith-lolcows-1dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-drlp-part-of-the-reason-1dec",
   "label": "chomorphine-drlp: 1 Dec, \"Morphine is part of the reason that real predators aren't taken seriously…\"",
   "match": "chomorphine",
