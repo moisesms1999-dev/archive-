@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-i-have-a-q-1dec",
+  "label": "Choco: anon ask \"I have a q\" (1 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-i-have-a-q-1dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-lolcows-reblog-1dec",
   "label": "victimsagainstabusers: 1 Dec, reblog of \"Lolcows in the Proship community.\" (no comment)",
   "match": "victim",

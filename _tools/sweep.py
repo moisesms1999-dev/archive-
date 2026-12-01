@@ -91,11 +91,14 @@ def main():
     MY=json.load(open(R+'/misblogs.json'));est_p=T+'/estado.json';EST=json.load(open(est_p)) if os.path.exists(est_p) else {}
     out={'blogs':{},'fell':[],'back':[],'added':[],'skipped':[],'apply':APPLY}
     for fam,blog in MY.items():
-        if not blog: continue
+        if not blog or fam.startswith('_'): continue
         st=status(blog);prev=(EST.get(blog) or {}).get('st');out['blogs'][blog]=st
         if st=='down' and prev!='down': out['fell'].append({'blog':blog,'family':fam})
         if st=='up' and prev=='down': out['back'].append(blog)
         if st!='unknown': EST[blog]={'st':st,'t':int(time.time())}
+        else:
+            e=EST.setdefault(blog,{});e['unk']=e.get('unk',0)+1
+            if e['unk']==3: out.setdefault('unreadable',[]).append(blog)
         if st!='up': continue
         try: V=sb.read_blog(blog)
         except SystemExit: out['blogs'][blog]='unknown';continue
@@ -116,6 +119,8 @@ def main():
             r=sh('python3',T+'/sync_blog.py',blog,'--apply')
             try: json.load(open(R+'/links.json'))
             except Exception: sh('git','checkout','--','links.json')
+    seen=set(EST.get('_avisados',[]));out['skipped_before']=len([x for x in out['skipped'] if x['id'] in seen]);out['skipped']=[x for x in out['skipped'] if x['id'] not in seen]
+    EST['_avisados']=sorted(seen|{x['id'] for x in out['skipped']})[-400:]
     if APPLY: json.dump(EST,open(est_p,'w'),indent=1)
     if APPLY:
         sh('git','add','-A')
