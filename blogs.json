@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-painfully-obvious-1dec",
+  "label": "victimsagainstabusers: 1 Dec, anon ask \"painfully obvious you're just Morphine lmao…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-painfully-obvious-1dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-million-alts-1dec",
   "label": "victimsagainstabusers: 1 Dec, anon ask \"Maybe people would give a shit about your pedo ass if you didn't have a million alts…\"",
   "match": "victim",
@@ -1529,7 +1537,8 @@
     342,
     345,
     346,
-    347
+    347,
+    348
    ]
   },
   "strict": true,
