@@ -95,7 +95,8 @@ def main():
         st=status(blog);prev=(EST.get(blog) or {}).get('st');out['blogs'][blog]=st
         if st=='down' and prev!='down': out['fell'].append({'blog':blog,'family':fam})
         if st=='up' and prev=='down': out['back'].append(blog)
-        if st!='unknown': EST[blog]={'st':st,'t':int(time.time())}
+        if st!='unknown':
+            if prev!=st or (EST.get(blog) or {}).get('unk'): EST[blog]={'st':st,'t':int(time.time())}
         else:
             e=EST.setdefault(blog,{});e['unk']=e.get('unk',0)+1
             if e['unk']==3: out.setdefault('unreadable',[]).append(blog)
