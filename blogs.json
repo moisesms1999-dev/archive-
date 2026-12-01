@@ -1,5 +1,69 @@
 [
  {
+  "name": "victimsagainstabusers-lolcows-reblog-1dec",
+  "label": "victimsagainstabusers: 1 Dec, reblog of \"Lolcows in the Proship community.\" (no comment)",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-lolcows-reblog-1dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-hes-a-cow-1dec",
+  "label": "victimsagainstabusers: 1 Dec, Choco's ask \"Guess everyone agrees he's a cow.\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-hes-a-cow-1dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-caps-hyped-1dec",
+  "label": "victimsagainstabusers: 1 Dec, anon ask \"Do you think they'll ever realize Choco writing in caps isn't them being pissed…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-caps-hyped-1dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-bully-mcguire-1dec",
+  "label": "victimsagainstabusers: 1 Dec, Choco's ask \"My favorite thing is how autistic the cult is…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-bully-mcguire-1dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-cow-grave-1dec",
+  "label": "victimsagainstabusers: 1 Dec, anon ask \"Cow Grave is one and it's obvious…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-cow-grave-1dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-isff-burner-1dec",
+  "label": "victimsagainstabusers: 1 Dec, anon ask on the psychicreapermonolith burner, \"Obviously fuck off instead…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-isff-burner-1dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-backpedaling-1dec",
+  "label": "victimsagainstabusers: 1 Dec, anon ask \"NAH FR 🤣 THE BACKPEDALING IS CRAZYYYY salfishersleftpigtail…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-backpedaling-1dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-script-thing-1dec",
+  "label": "victimsagainstabusers: 1 Dec, anon ask \"Did Choco give you the script thing to get your posts back?\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-script-thing-1dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-painfully-obvious-1dec",
   "label": "victimsagainstabusers: 1 Dec, anon ask \"painfully obvious you're just Morphine lmao…\"",
   "match": "victim",
@@ -33,8 +97,8 @@
  },
  {
   "name": "psychlcreapermonolith-lolcows-1dec",
-  "label": "psychlcreapermonolith: 1 Dec, \"Lolcows in the Proship community.\"",
-  "match": "psychlcreaper",
+  "label": "isuggestkillingpedophiles (antes psychlcreapermonolith): 1 Dec, \"Lolcows in the Proship community.\"",
+  "match": "psychlcreaper|isuggestkilling",
   "pages": [
    "psychlcreapermonolith-lolcows-1dec/index.html"
   ]
@@ -1538,7 +1602,15 @@
     345,
     346,
     347,
-    348
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356
    ]
   },
   "strict": true,
@@ -1547,7 +1619,9 @@
   "hold": {
    "choco-export-27oct-plus/index.html": [
     330,
-    338
+    338,
+    353,
+    355
    ]
   }
  },

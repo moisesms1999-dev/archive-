@@ -3,11 +3,6 @@
  "blog": "infinito-ship-choco",
  "es": "Quita de infinito-ship-choco tu reblog \"Oi, anon!\", que ahora enseña el ask de victims como texto, sin cajita. Volverá a salir solo, como reblog con cajita, cuando el ask \"TW : vent\" esté en victimsagainstabusers con su cajita. No toca nada más.",
  "pairs": [],
- "solo": [
-  {
-   "del": "834791034367213568",
-   "tail": "edleavetheuglysituationstomeitswhatimfor",
-   "label": "reblog \"Oi, anon!\""
-  }
- ]
+ "solo": [],
+ "done2": "1 Dec 2026: he removed the \"Oi, anon!\" reblog"
 }
