@@ -89,6 +89,7 @@ def add(blog,fam,pid):
     return N,desc
 def main():
     MY=json.load(open(R+'/misblogs.json'));est_p=T+'/estado.json';EST=json.load(open(est_p)) if os.path.exists(est_p) else {}
+    EST.setdefault('_desde',int(time.time()))
     out={'blogs':{},'fell':[],'back':[],'added':[],'skipped':[],'apply':APPLY}
     for fam,blog in MY.items():
         if not blog or fam.startswith('_'): continue
@@ -107,6 +108,7 @@ def main():
         L,E=sb.load_entries();mp,me=sb.match(V,E);known=set(L['t'])|{str(i) for v in L['k'].values() for i in v}|set(EST.get('_no',[]))
         new=[p for p in sorted(V,key=lambda p:p['unix-timestamp']) if p['id'] not in mp and p['id'] not in known]
         for p in new:
+            if int(p['unix-timestamp'])<=EST['_desde']: out['skipped'].append({'blog':blog,'id':p['id'],'why':'es anterior a la ronda y no casa con nada del archivo: no lo toco'});continue
             if p.get('reblogged-from-name'): out['skipped'].append({'blog':blog,'id':p['id'],'why':'es un reblog'});continue
             if not APPLY: out['skipped'].append({'blog':blog,'id':p['id'],'why':'sin --apply'});continue
             try: N,info=add(blog,fam,p['id'])
