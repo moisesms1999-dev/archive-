@@ -80,6 +80,21 @@ async function parentOf(P,it){if(it&&it.parent&&it.parent.parent_post_id&&it.par
   if(!key&&same)key=P.reblog_key||P.reblogKey||null;
   parentOf.miss=[!id&&'id',!uuid&&'blog',!key&&'clave'].filter(Boolean).join(', ');
   return (id&&uuid&&key)?{parent_tumblelog_uuid:uuid,parent_post_id:String(id),reblog_key:key}:null;}
+const akbox=$('div',{style:'background:#10243a;border:3px solid #3aa0ff;border-radius:16px;padding:14px;margin:0 0 14px;display:none'});const akst=$('div',{style:'color:#9be59b;font-size:15px;white-space:pre-wrap;margin-top:8px'});
+{const AW=()=>(LS.get('rnc_ask_wait',[])||[]).filter(e=>e&&e.st==='wait');const bA=$('button',{textContent:'📮 Mandar mis asks con nombre',style:'display:block;width:100%;background:#3aa0ff;color:#06121f;border:0;border-radius:14px;padding:20px 14px;font-weight:900;font-size:20px;text-align:center'});
+ const paint=()=>{const w=AW();akbox.style.display=w.length?'block':'none';bA.textContent='📮 Mandar mis asks con nombre ('+w.length+') a '+[...new Set(w.map(e=>e.to))].join(', ');};
+ akbox.append($('div',{textContent:'📮 ASKS CON TU NOMBRE',style:'color:#8fd0ff;font-weight:900;font-size:20px'}),$('p',{textContent:'Púlsalo estando en tu cuenta de Choco y con tu blog de Choco elegido abajo. Manda los asks al otro blog con tu nombre. Luego vuelve a la otra cuenta y pulsa otra vez su botón gordo: los contesta solo.',style:'color:#cfe6ff;margin:4px 0 8px;font-size:14px'}),bA,akst);setTimeout(()=>{try{box.prepend(akbox);paint();}catch(e){}},0);
+ bA.onclick=async()=>{const from=sel.value;const w=AW();if(!w.length){paint();return;}if(w.some(e=>e.to===from)){akst.textContent='Ahora tienes elegido '+from+', que es el blog que recibe los asks. Entra en tu cuenta de Choco, elige tu blog de Choco abajo y pulsa otra vez.';return;}
+  bA.disabled=true;akst.textContent='Leyendo '+from+'…';const bi=await api('/blog/'+from+'/info');const BI=bi&&(bi.response||bi);const U=BI&&BI.blog&&BI.blog.uuid;if(!U){akst.textContent='✗ No pude leer el blog '+from+'.';bA.disabled=false;return;}
+  const raw=x=>{try{return JSON.stringify(x&&(x.body||x.detail||x)).slice(0,220);}catch(e){return '';}};let out='';
+  for(const e of w){const Q=e.q||[];const QT=Q.filter(b=>b&&b.type==='text');const hasI=QT.length<Q.length;
+   const at1={type:'blog',url:'https://'+from+'.tumblr.com/',blog:{name:from,uuid:U}};const at2={type:'blog',blog:{uuid:U}};
+   const send=(C,at)=>api('/blog/'+e.to+'/posts',{method:'POST',body:{content:C,layout:[{type:'ask',blocks:C.map((_,k)=>k),attribution:at}],send_to_facebook:false,send_to_twitter:false,context:'Blog',state:'ask'}});
+   akst.textContent=out+'Mandando a '+e.to+': '+e.label.slice(0,60)+'…';let r=null,how='';const tries=[[Q,at1,hasI?'con sus capturas':''],[Q,at2,hasI?'con sus capturas':'']];if(hasI&&QT.length){tries.push([QT,at1,'sin las capturas (irán en la respuesta)'],[QT,at2,'sin las capturas (irán en la respuesta)']);}
+   const errs=[];for(const [C,at,h] of tries){r=await send(C,at);if(r&&!r.error&&!(r.meta&&r.meta.status>=400)){how=h;break;}errs.push(why(r||{}).trim()+' '+raw(r));if(LIMRE.test(why(r||{})))break;r=null;}
+   const all=LS.get('rnc_ask_wait',[])||[];const me=all.find(x=>x.key===e.key&&x.to===e.to);if(me){me.st=r?'sent':'failed';me.from=from;LS.set('rnc_ask_wait',all);}
+   out+=(r?'✓ mandado a '+e.to+(how?' '+how:'')+': ':'✗ Tumblr no dejó mandarlo (saldrá con cajita anónima): ')+e.label.slice(0,70)+(r?'':'\n   '+errs.slice(0,2).join('\n   '))+'\n';}
+  akst.textContent=out+'Ahora entra en la otra cuenta, abre el Renacer y pulsa otra vez su botón gordo.';bA.disabled=false;bA.textContent='📮 Hecho';};}
 const fxbox=$('div',{style:'background:#3a1408;border:3px solid #ff5a2a;border-radius:16px;padding:14px;margin:0 0 14px'});const fxst=$('div',{style:'color:#9be59b;font-size:15px;white-space:pre-wrap;margin-top:8px'});
 fxbox.append($('div',{textContent:'✏️ CORREGIR POSTS YA PUBLICADOS',style:'color:#ffb066;font-weight:900;font-size:20px'}),$('p',{textContent:'Cambia solo las frases corregidas, en el post de Tumblr tal como está. No borra nada: ni imágenes, ni tags, ni el orden.',style:'color:#f3c99a;margin:4px 0 8px;font-size:14px'}),fxst);box.prepend(fxbox);
 (async()=>{let FXL=null;const S0=await rawSha();for(const b of [S0,RAWB,ARCH].filter(Boolean)){try{const r=await fetch(b+'fixes.json?'+Date.now(),{cache:'no-store'});if(r.ok){FXL=await r.json();break;}}catch(e){}}
@@ -460,6 +475,18 @@ async function findMine(blog,sg,since,tags,lim){const g=await api('/blog/'+blog+
     const id=p.id_string||p.idString||(p.id&&String(p.id));if(id)return {id:String(id),key:p.reblog_key||p.reblogKey||null};}
   return null;}
 const PT=120000;
+async function askNamed(blog,Hh,tags,date,say){const sp=askSplit(Hh,true);if(!sp)return null;const QF=toNPF(sp.q);let A=toNPF(sp.rest);if(!QF.length||!A.length)return null;
+  const nt=C=>(C||[]).map(b=>(b&&b.type==='text'&&b.text)||'').join(' ').toLowerCase().replace(/[^a-z0-9]/g,'');const qt=nt(QF).slice(0,80);if(qt.length<8)return null;
+  let f=null;for(let k=0;k<2&&!f;k++){if(k)await sleep(1500);const g=await api('/user/inbox/'+blog);const G=g&&(g.response||g);const L=(G&&(G.posts||G.submissions||G.items))||[];const C=L.filter(p=>p&&nt(p.content).startsWith(qt));f=C.find(p=>((p.layout||[]).find(l=>l&&l.type==='ask')||{}).attribution)||C[0]||null;}
+  if(!f)return null;const sid=String(f.id_string||f.id);const lay=(f.layout||[]).find(l=>l&&l.type==='ask');let QQ=(lay&&lay.blocks&&lay.blocks.length&&lay.blocks.every(i=>f.content[i]))?lay.blocks.map(i=>f.content[i]):(f.content||[]);if(!QQ.length)return null;
+  const ni=C=>C.filter(b=>b&&b.type==='image').length;if(ni(QQ)<ni(QF))A=QF.filter(b=>b&&b.type==='image').concat(A);
+  const L1=Object.assign({},lay||{type:'ask'},{blocks:QQ.map((_,k)=>k)});const L0={type:'ask',blocks:QQ.map((_,k)=>k)};
+  const put=(l,d)=>{const b={content:QQ.concat(A),layout:[l],state:'published',tags};if(d)b.date=d;return api('/blog/'+blog+'/posts/'+sid,{method:'PUT',body:b});};
+  let r=await put(L1,date);if(r&&r.error&&date)r=await put(L1,null);if(r&&r.error)r=await put(L0,null);
+  if(r&&r.error){const AT=A.map(b=>b&&b.type==='video'&&b.url&&!b.media?{type:'text',text:b.url,formatting:[{type:'link',start:0,end:b.url.length,url:b.url}]}:b);A=AT;r=await put(L0,null);}
+  if(r&&r.error){say('  (el ask estaba en el buzón pero Tumblr no dejó contestarlo: '+why(r).trim()+')');return null;}
+  const R=r.response||r;const nid=String((R&&(R.id_string||R.id))||sid);const PN=await getPost(blog,nid,2);const LN=PN&&(PN.layout||[]).find(l=>l&&l.type==='ask');
+  return {r:{response:{id_string:nid,reblog_key:(PN&&PN.reblog_key)||null}},named:!!(LN?LN.attribution:(lay&&lay.attribution))};}
 async function askInbox(blog,AK,tags,date,say){
   const nq=AK.layout[0].blocks.length,Q=AK.content.slice(0,nq),A=AK.content.slice(nq);
   if(!Q.length||!A.length||Q.some(b=>!b||b.type!=='text'))return null;
@@ -535,7 +562,6 @@ async function publishOne0(blog,html,TAGS,label,key,chain,date,first,G){
     if(!PB||!PB.reblog_key||!pu){if(new RegExp('^\\s*<p>(?:<a [^>]*>)?'+em[1]+'(?:</a>)?:</p>\\s*<blockquote>').test(html)){say('  (el post '+em[2]+' de '+em[1]+' ya no se puede leer: lo publico suelto, con su cita dentro'+(em[3]?' y la captura de su post delante':'')+')');if(em[3])html='<p><img src="'+em[3]+'"/></p>'+html;}else{const W=(LS.get('rnc_rb_wait',[])||[]).filter(e=>!(e.key===key&&e.blog===blog));W.push({pid:String(em0id),blog,html:H0,TAGS,label,key,date});LS.set('rnc_rb_wait',W);log.textContent+=pre+'⏳ '+label+' · su post de arriba ('+em0id+' de '+em0b+') todavía no está publicado: lo dejo esperando y saldrá solo, como reblog, en cuanto publiques ese post con su botón\n';return {skip:true};}}
     else{html=dropTrail(html,em[1]);chain={uuid:pu,prev:{id:em[2],key:PB.reblog_key}};say('  ↻ reblog de '+em[1]+'/'+em[2]);}}
   {const own=(((LK&&LK.k)||{})[key]||[]).some(x=>{const t=((LK&&LK.t)||{})[x];return t&&t.b===blog;});const cm=own&&html.match(CARDRE);if(cm){html=html.slice(cm[0].length);say('  (es de este mismo blog: va sin la tarjeta de delante)');}}
-  if(key&&HOLDK.has(key)&&!chain){log.textContent+=pre+'⏳ '+label+' · es un ask tuyo con nombre: lo dejo sin publicar hasta que esté lista su cajita con nombre\n';log.scrollTop=1e9;return {skip:true};}
   const rl=relink(html,blog);let Hh=rl.html;if(rl.n)say('  🔗 '+rl.n+' enlace(s) llevados a una copia viva');
   {const XT=await pinExtra(key);if(XT.length){const low=XT.map(x=>x.toLowerCase());TAGS=[...TAGS.filter(x=>!low.includes(String(x).toLowerCase())).slice(0,30-XT.length),...XT];}}
   const tags=TAGS.slice(0,30).join(',');let isRe=!!chain,restart=false;let AK=null;ASKNAMED=false;
@@ -565,6 +591,11 @@ async function publishOne0(blog,html,TAGS,label,key,chain,date,first,G){
   let r=null,viaInbox=false;
   if(first){const f=await findMine(blog,mine(),0,tags,3);if(f){say('  (ya estaba en el blog de la vez anterior, aunque Tumblr no llegó a contestar: no lo repito)');r={response:{id_string:f.id,reblog_key:f.key}};}}
   const TXOK=()=>atx.checked&&!UPX&&!RD;let ASTX=false,vOff=false,cOff=false;const mkText=()=>{ASKOFF=true;VIDOFF=vOff;CARDOFF=cOff;const b=mk();ASKOFF=false;VIDOFF=false;CARDOFF=false;return b;};
+  if(!r&&key&&HOLDK.has(key)&&!isRe&&askSplit(Hh,true)){const WL=()=>LS.get('rnc_ask_wait',[])||[];const mine2=e=>e.key===key&&e.to===blog;const ent=WL().find(mine2);const drop=()=>LS.set('rnc_ask_wait',WL().filter(e=>!mine2(e)));
+    const q=await askNamed(blog,Hh,tags,date,say);
+    if(q){r=q.r;viaInbox=true;drop();say(q.named?'  📮 tu ask con nombre estaba en el buzón de '+blog+': contestado, con su cajita y tu nombre':'  📮 el ask estaba en el buzón de '+blog+' pero Tumblr lo trajo sin nombre: contestado con cajita anónima');}
+    else if(ent&&(ent.st==='failed'||ent.st==='sent')){say(ent.st==='failed'?'  (Tumblr no dejó mandar el ask con tu nombre: va con cajita anónima)':'  (el ask con tu nombre no ha llegado al buzón de '+blog+': va con cajita anónima)');drop();ASKNAMED=true;body=mk();}
+    else{if(!ent){const sp=askSplit(Hh,true);const W=WL();W.push({key,to:blog,label,q:toNPF(sp.q),st:'wait',t:Date.now()});LS.set('rnc_ask_wait',W);}await askOpen(blog,say);log.textContent+=pre+'⏳ '+label+' · es un ask tuyo con nombre. Para que salga con tu nombre: entra en tu cuenta de Choco, abre el Renacer y pulsa «📮 Mandar mis asks con nombre». Luego vuelve a esta cuenta y pulsa otra vez este botón\n';log.scrollTop=1e9;return {skip:true};}}
   if(G)await G.wait;if(!r&&AK&&!isRe&&NOINBOX<3){const q=await askInbox(blog,AK,tags,date,say);if(q){r=q;viaInbox=true;NOINBOX=0;say('  📮 ask mandado al buzón de '+blog+' y contestado');}else NOINBOX++;}
   if(!r&&AK&&NODIRECT>=3&&NOINBOX>=3&&!TXOK()){log.textContent+=pre+'✗ '+label+' · la cajita del ask no sale en este blog por ninguna de las dos vías: lo dejo sin publicar\n';log.scrollTop=1e9;return {skip:true,failed:true,why:'la cajita del ask no sale en este blog'};}
   if(!r&&AK&&NODIRECT>=3&&TXOK()){say('  (la cajita no sale en este blog por ninguna de las dos vías: entra como texto, con la pregunta citada)');body=mkText();ASTX=true;}
