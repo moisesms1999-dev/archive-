@@ -473,7 +473,13 @@ function quoteBlocks(el){const out=[];const kids=el.children.length?[...el.child
     if(img){const t=textBlocks(c,'indented');out.push(...t);c.querySelectorAll('img').forEach(im=>out.push({type:'image',media:[{url:im.getAttribute('src')}]}));continue;}
     out.push(...textBlocks(c,'indented'));}
   return out;}
-let VIDN=0,VIDOFF=false;
+let VIDN=0,VIDOFF=false;let POLLOFF=false;
+const uu=()=>{try{return crypto.randomUUID();}catch(e){return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return (c==='x'?r:(r&3|8)).toString(16);});}};
+const pollAns=b=>(b.answers||[]).map(a=>String((a&&(a.answer_text||a.answerText))||''));
+const pollTxt=C=>(C||[]).reduce((o,b)=>{if(b&&b.type==='poll'){const q='Poll: '+String(b.question||'');o.push({type:'text',text:q,formatting:[{type:'bold',start:0,end:Array.from(q).length}]});pollAns(b).forEach(t=>o.push({type:'text',subtype:'unordered-list-item',text:t}));}else o.push(b);return o;},[]);
+const hasPoll=b=>!!(b&&(b.content||[]).some(x=>x&&x.type==='poll'));
+function pollBlock(el){let A=[];try{A=JSON.parse(el.getAttribute('data-a')||'[]');}catch(e){}const q=el.getAttribute('data-q')||'';A=A.map(x=>String(x||'').trim()).filter(Boolean);if(!q||A.length<2)return null;const ex=+(el.getAttribute('data-exp')||0)||604800;
+  const b={type:'poll',client_id:uu(),question:q,answers:A.map(t=>({client_id:uu(),answer_text:t})),settings:{multiple_choice:false,close_status:'closed-after',expire_after:ex,source:'tumblr'}};return POLLOFF?pollTxt([b]):[b];}
 function vidBlock(v){const s=v.getAttribute('src')||(v.querySelector('source')&&v.querySelector('source').getAttribute('src'))||'';if(!/^https?:/.test(s))return null;
   if(VIDOFF)return /moisesms1999-dev/i.test(s)?null:{type:'link',url:s};return {type:'video',media:{type:'video/mp4',identifier:'video'+(++VIDN)},_src:s};}
 const hasVid=b=>!!(b&&b.content&&b.content.some(x=>x&&x._src));
@@ -484,6 +490,7 @@ function toNPF(h){
   const doc=new DOMParser().parseFromString('<div>'+h+'</div>','text/html');const root=doc.body.firstChild;const C=[];
   for(const el of root.children){
     const tag=el.tagName;
+    if(tag==='DIV'&&el.classList.contains('npf_poll')){const pb=pollBlock(el);if(pb){pb.forEach(x=>C.push(x));continue;}}
     if(tag==='FIGURE'){const url=el.getAttribute('data-url')||((el.querySelector('iframe')||{}).src||'');if(url)C.push({type:'video',provider:'youtube',url:url.replace('/embed/','/watch?v=').replace(/\?feature=oembed/,'')});continue;}
     const as=el.querySelectorAll?el.querySelectorAll('a'):[];
     if(tag==='P'&&!el.classList.contains('npf_text')&&as.length===1&&!el.querySelector('img')&&el.textContent.trim()===as[0].textContent.trim()&&/^https?:/.test(as[0].getAttribute('href')||'')){C.push(cardOf(as[0].getAttribute('href'),{type:'link',url:as[0].getAttribute('href'),title:as[0].textContent.trim()}));continue;}
@@ -579,7 +586,7 @@ async function askInbox(blog,AK,tags,date,say){
         const lt=(u,t)=>{const x=String(t||u);return {type:'text',text:x,formatting:[{type:'link',start:0,end:Array.from(x).length,url:u}]};};
         const A1=A.map(b=>b&&b.type==='video'&&b.url&&!b.media?lt(b.url):b);const A2=A1.map(b=>b&&b.type==='link'&&b.url?lt(b.url,b.title||b.url):b);
         let r2=await put(A);let how='';if(r2&&r2.error&&A1.some((b,k)=>b!==A[k])){r2=await put(A1);how='los vídeos de YouTube van como enlace';}
-        if(r2&&r2.error&&A2.some((b,k)=>b!==A1[k])){r2=await put(A2);how='los vídeos y las tarjetas de enlace van como enlace';}
+        if(r2&&r2.error&&A2.some((b,k)=>b!==A1[k])){r2=await put(A2);how='los vídeos y las tarjetas de enlace van como enlace';}if(r2&&r2.error&&A2.some(b=>b&&b.type==='poll')){r2=await put(pollTxt(A2));how='la encuesta va escrita, con su pregunta y sus opciones';}
         if(r2&&!r2.error){if(how)say('  ('+how+': Tumblr no los aceptó dentro del ask)');return {response:{id_string:nid,reblog_key:null}};}
         say('  (tampoco dejó ponerle el resto: '+why(r2||{}).trim()+'; lo quito)');await api('/blog/'+blog+'/post/delete',{method:'POST',body:{id:nid}});return null;}}}
   if(!r||r.error){CAJWHY=CAJWHY||('no dejó contestar el ask del buzón: '+why(r||{}).trim());say('  (no pude contestar el ask del buzón: '+why(r||{}).trim()+'; lo quito del buzón)');await api('/blog/'+blog+'/post/delete',{method:'POST',body:{id:sid}});return null;}
@@ -702,7 +709,7 @@ async function publishOne0(blog,html,TAGS,label,key,chain,date,first,G){
   if(!r&&RDO&&isRe){const bp=Object.assign({},body);const rr=await api('/blog/'+blog+'/posts/'+RDO.old,{method:'PUT',body:bp},PT);let PV=null;if(rr&&!rr.error)PV=await getPost(blog,RDO.old,2);
     if(PV&&((PV.trail||[]).length||PV.parent_post_id)){r={response:{id_string:String(RDO.old),reblog_key:PV.reblog_key||null}};say('  ✏️ corregido en su sitio: el mismo post ahora es reblog, sin publicar nada nuevo');}
     else say('  (Tumblr no deja convertir un post suelto en reblog editándolo'+(rr&&rr.error?' ['+why(rr).trim()+']':'')+': lo cambio por el reblog, con su misma fecha, y borro el suelto)');}
-  const TXOK=()=>atx.checked&&!UPX&&!RD&&!(RDO&&RDO.ask);let ASTX=false,vOff=false,cOff=false;const mkText=()=>{ASKOFF=true;VIDOFF=vOff;CARDOFF=cOff;const b=mk();ASKOFF=false;VIDOFF=false;CARDOFF=false;return b;};
+  const TXOK=()=>atx.checked&&!UPX&&!RD&&!(RDO&&RDO.ask);let ASTX=false,vOff=false,cOff=false,pOff=false;const mkText=()=>{ASKOFF=true;VIDOFF=vOff;CARDOFF=cOff;POLLOFF=pOff;const b=mk();ASKOFF=false;VIDOFF=false;CARDOFF=false;POLLOFF=false;return b;};
   if(!r&&key&&HOLDK.has(key)&&!isRe&&askSplit(Hh,true)){const WL=()=>LS.get('rnc_ask_wait',[])||[];const mine2=e=>e.key===key&&e.to===blog;const ent=WL().find(mine2);const drop=()=>LS.set('rnc_ask_wait',WL().filter(e=>!mine2(e)));
     const q=await askNamed(blog,Hh,tags,date,say);
     if(q){r=q.r;viaInbox=true;drop();say(q.named?'  📮 tu ask con nombre estaba en el buzón de '+blog+': contestado, con su cajita y tu nombre':'  📮 el ask estaba en el buzón de '+blog+' pero Tumblr lo trajo sin nombre: contestado con cajita anónima');}
@@ -712,7 +719,7 @@ async function publishOne0(blog,html,TAGS,label,key,chain,date,first,G){
   if(!r&&RDO&&RDO.ask){log.textContent+='= '+label+' · Tumblr no dio la cajita'+(CAJWHY?' ('+CAJWHY.replace(/\s+/g,' ').slice(0,120)+')':'')+': sigue en el blog como texto, sin tocar\n';log.scrollTop=1e9;return {skip:true};}
   if(!r&&AK&&NODIRECT>=3&&NOINBOX>=3&&!TXOK()){log.textContent+=pre+'✗ '+label+' · la cajita del ask no sale en este blog por ninguna de las dos vías: lo dejo sin publicar\n';log.scrollTop=1e9;return {skip:true,failed:true,why:'la cajita del ask no sale en este blog'};}
   if(!r&&AK&&NODIRECT>=3&&TXOK()){say('  (la cajita no sale en este blog por ninguna de las dos vías: entra como texto, con la pregunta citada)');body=mkText();ASTX=true;}
-  if(!r)r=await post();if(r&&r.error&&!r.timeout&&hasCard(body)&&!LIMRE.test(why(r)+' '+String(r.error))){say('  (Tumblr no aceptó la tarjeta del documento con su vista previa ['+why(r).trim()+']: va el enlace como antes)');cOff=true;CARDOFF=true;body=mk();CARDOFF=false;r=await post();}if(G)G.release();
+  if(!r)r=await post();if(r&&r.error&&!r.timeout&&hasPoll(body)&&!LIMRE.test(why(r)+' '+String(r.error))){say('  (Tumblr no aceptó la encuesta ['+why(r).trim()+']: va escrita, con su pregunta y sus opciones)');pOff=true;POLLOFF=true;body=mk();POLLOFF=false;r=await post();}if(r&&r.error&&!r.timeout&&hasCard(body)&&!LIMRE.test(why(r)+' '+String(r.error))){say('  (Tumblr no aceptó la tarjeta del documento con su vista previa ['+why(r).trim()+']: va el enlace como antes)');cOff=true;CARDOFF=true;body=mk();CARDOFF=false;r=await post();}if(G)G.release();
   if(r&&r.error&&!r.timeout&&hasVid(body)&&!LIMRE.test(why(r)+' '+String(r.error))){const f=await look(1);if(f){say('  (Tumblr dio error pero el post con vídeo sí quedó publicado: no lo repito)');r={response:{id_string:f.id,reblog_key:f.key}};}else{log.textContent+=pre+'✗ '+label+' · Tumblr no aceptó el vídeo ['+why(r).trim()+']: no lo publico con un enlace a la vista; queda pendiente\n';log.scrollTop=1e9;return {skip:true,failed:true,why:why(r)};}}
   for(let tryN=1;r&&r.timeout;tryN++){log.textContent+=pre+'  (Tumblr lleva 2 min sin contestar con este post: miro si ya está en el blog)\n';pre='';log.scrollTop=1e9;
     const f=await look(6);if(f){say('  (Tumblr lo publicó aunque no contestó)');r={response:{id_string:f.id,reblog_key:f.key}};break;}
