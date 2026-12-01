@@ -1433,14 +1433,63 @@
  },
  {
   "name": "chocomegainffinite-export-27oct-plus",
-  "label": "Choco: el export gordo (27 oct + lo nuevo), sin la morralla",
+  "label": "Choco: su blog entero (export gordo + cadena de Dovelytea), sin la morralla",
   "match": "choco|finity|infinit|survivor|choclship",
   "pages": [
-   "choco-export-27oct-plus/index.html"
+   "choco-export-27oct-plus/index.html",
+   "dove-chain/index.html"
   ],
   "strict": true,
   "top": true,
-  "big": "🍪 EXPORT GORDO · publicar solo lo que falta"
+  "big": "🍪 BLOG DE CHOCO · publicar solo lo que falta"
+ },
+ {
+  "name": "victims-against-abusers-entero",
+  "label": "victims-against-abusers: el blog entero",
+  "match": "victim",
+  "pages": [
+   "choco-export-27oct-plus/index.html"
+  ],
+  "only": {
+   "choco-export-27oct-plus/index.html": [
+    311,
+    314,
+    316,
+    317,
+    318,
+    319,
+    323,
+    324,
+    325,
+    327,
+    328,
+    329,
+    330,
+    331,
+    336,
+    338,
+    340
+   ]
+  },
+  "strict": true,
+  "top": true,
+  "big": "🩸 VICTIMS-AGAINST-ABUSERS · publicar solo lo que falta"
+ },
+ {
+  "name": "chomorphine-dr1p-entero",
+  "label": "chomorphine-dr1p: el blog entero",
+  "match": "chomorphine",
+  "pages": [
+   "choco-export-27oct-plus/index.html"
+  ],
+  "only": {
+   "choco-export-27oct-plus/index.html": [
+    326
+   ]
+  },
+  "strict": true,
+  "top": true,
+  "big": "💊 CHOMORPHINE-DR1P · publicar solo lo que falta"
  },
  {
   "name": "copium-loser-3nov",
