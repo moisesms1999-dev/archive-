@@ -1,7 +1,13 @@
 {
- "about": "Posts published twice on 1 Dec 2026 10:50-10:53 (Madrid) because the blog listing came back with short pages. del = the new copy, keep = the copy that was already there.",
+ "about": "Posts the user asked to remove from the blog. pairs: repeated copies (del = new copy, keep = the one that stays). solo: single posts removed at his request; they come back through the big button when their conditions are met.",
  "blog": "infinito-ship-choco",
- "es": "El 1 dic a las 10:50 el Renacer publicó otra vez 33 posts que ya estaban en infinito-ship-choco. Este botón borra solo esas 33 copias nuevas, comprobando una a una que el post de antes sigue en el blog. No toca nada más.",
+ "es": "Quita de infinito-ship-choco tu reblog \"Oi, anon!\", que ahora enseña el ask de victims como texto, sin cajita. Volverá a salir solo, como reblog con cajita, cuando el ask \"TW : vent\" esté en victimsagainstabusers con su cajita. No toca nada más.",
  "pairs": [],
- "done": "1 Dec 2026: he ran it, the 33 copies are gone"
+ "solo": [
+  {
+   "del": "834791034367213568",
+   "tail": "edleavetheuglysituationstomeitswhatimfor",
+   "label": "reblog \"Oi, anon!\""
+  }
+ ]
 }
