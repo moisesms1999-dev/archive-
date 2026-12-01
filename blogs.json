@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-drlp-part-of-the-reason-1dec",
+  "label": "chomorphine-drlp: 1 Dec, \"Morphine is part of the reason that real predators aren't taken seriously…\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-drlp-part-of-the-reason-1dec/index.html"
+  ]
+ },
+ {
   "name": "victims-against-abusers-screen-reader-id-30nov",
   "label": "victims-against-abusers: 30 Nov, the ID for screen readers (reblog)",
   "match": "victim",
@@ -1508,7 +1516,8 @@
   ],
   "only": {
    "choco-export-27oct-plus/index.html": [
-    326
+    326,
+    343
    ]
   },
   "strict": true,
