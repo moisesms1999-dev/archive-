@@ -12,7 +12,10 @@ function relink(h,blog){const T=(LK&&LK.t)||{},M=(LS.get('rnc_links',{})[blog])|
   const out=h.replace(/href="([^"]*)"/g,(s,u)=>{const m=u.replace(/&amp;/g,'&').match(TRX);if(!m)return s;const id=m[3],x=T[id]||{},c=M[id];
     const to=x.own===false?(x.wb||c):(c||x.wb);if(!to||to===u)return s;n++;return 'href="'+to.replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'"';});
   return {html:out,n:n};}
-function remember(blog,key,url){const ids=((LK&&LK.k)||{})[key]||[];if(!ids.length)return 0;const all=LS.get('rnc_links',{});all[blog]=all[blog]||{};ids.forEach(x=>{all[blog][x]=url;});LS.set('rnc_links',all);return ids.length;}
+const RBQ=[];
+function remember(blog,key,url){const ids=((LK&&LK.k)||{})[key]||[];if(!ids.length)return 0;const all=LS.get('rnc_links',{});all[blog]=all[blog]||{};ids.forEach(x=>{all[blog][x]=url;});LS.set('rnc_links',all);
+  {const W=LS.get('rnc_rb_wait',[])||[];const S=new Set(ids.map(String));const go=W.filter(e=>S.has(String(e.pid)));if(go.length){LS.set('rnc_rb_wait',W.filter(e=>!S.has(String(e.pid))));go.forEach(e=>{if(!RBQ.some(q=>q.key===e.key&&q.blog===e.blog))RBQ.push(e);});}}
+  return ids.length;}
 const copy=async s=>{try{await navigator.clipboard.writeText(s);return true;}catch(e){const a=document.createElement('textarea');a.value=s;a.setAttribute('readonly','');a.style.cssText='position:fixed;left:-9999px;opacity:0';document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy');}catch(_){}a.remove();return ok;}};
 const dl=async(url,name)=>{try{const b=await (await fetch(url)).blob();const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},5000);return true;}catch(e){window.open(url,'_blank');return false;}};
 const $=(t,p={},...k)=>{const e=document.createElement(t);Object.assign(e,p);if(p.style)e.setAttribute('style',p.style);k.flat().forEach(c=>e.append(c));return e;};
@@ -520,12 +523,16 @@ async function fixLinks(blog,oldId,newUrl){let n=0;const src='https?:\\/\\/(?:ww
       const body={content:p.content,tags:(p.tags||[]).join(','),state:'published'};if(p.layout&&p.layout.length)body.layout=p.layout;const r=await api('/blog/'+bn+'/posts/'+pid,{method:'PUT',body});if(r&&!r.error)n++;else log.textContent+='  ⚠️ no pude cambiar el enlace en '+bn+'/'+pid+': '+why(r||{}).trim()+'\n';}
     if(!P.length)break;}}
   return n;}
-async function publishOne(blog,html,TAGS,label,key,chain,date,first,G){
-  const T0=Date.now();let pre='';const say=s=>{pre+=s+'\n';};
+async function publishOne(...A){const r=await publishOne0(...A);
+  while(RBQ.length){const e=RBQ.shift();log.textContent+='↪ ya está publicado su post de arriba: ahora sale el reblog que esperaba, '+e.label+'\n';log.scrollTop=1e9;try{await publishOne0(e.blog,e.html,e.TAGS,e.label,e.key,null,e.date,false,null);}catch(err){log.textContent+='✗ '+e.label+' · '+err+'\n';}}
+  return r;}
+async function publishOne0(blog,html,TAGS,label,key,chain,date,first,G){
+  const T0=Date.now();let pre='';const say=s=>{pre+=s+'\n';};const H0=html;
   const em=html.match(/^\s*<!--reblog ([\w-]+) (\d+)-->(?:<!--shot (https:[^\s<>"]+)-->)?/);
+  const em0id=em&&em[2],em0b=em&&em[1];
   if(em){html=html.slice(em[0].length);let bi=await api('/blog/'+em[1]+'/info');let BI=bi&&(bi.response||bi);let pu=BI&&BI.blog&&BI.blog.uuid;let PB=pu?await getPost(em[1],em[2]):null;
     if(!PB||!PB.reblog_key||!pu){const AL=LS.get('rnc_links',{});for(const nb of [blog,...Object.keys(AL).filter(k=>k!==blog)]){const cu=(AL[nb]||{})[em[2]];const cm=String(cu||'').match(/\/(\d{15,})(?:[\/?#]|$)/);if(!cm)continue;const b2=await api('/blog/'+nb+'/info');const B2=b2&&(b2.response||b2);const u2=B2&&B2.blog&&B2.blog.uuid;const P2=u2?await getPost(nb,cm[1]):null;if(P2&&P2.reblog_key){say('  (el post de arriba ya no existe: rebloggeo su copia nueva, '+nb+'/'+cm[1]+')');em[1]=nb;em[2]=cm[1];pu=u2;PB=P2;break;}}}
-    if(!PB||!PB.reblog_key||!pu){if(new RegExp('^\\s*<p>(?:<a [^>]*>)?'+em[1]+'(?:</a>)?:</p>\\s*<blockquote>').test(html)){say('  (el post '+em[2]+' de '+em[1]+' ya no se puede leer: lo publico suelto, con su cita dentro'+(em[3]?' y la captura de su post delante':'')+')');if(em[3])html='<p><img src="'+em[3]+'"/></p>'+html;}else{log.textContent+=pre+'✗ '+label+' · no pude leer el post '+em[2]+' de '+em[1]+' para reblogarlo (¿borrado o privado?): lo salto y sigo. Si es de otro blog tuyo, publica antes ese blog con su botón y vuelve a pulsar este\n';return {skip:true};}}
+    if(!PB||!PB.reblog_key||!pu){if(new RegExp('^\\s*<p>(?:<a [^>]*>)?'+em[1]+'(?:</a>)?:</p>\\s*<blockquote>').test(html)){say('  (el post '+em[2]+' de '+em[1]+' ya no se puede leer: lo publico suelto, con su cita dentro'+(em[3]?' y la captura de su post delante':'')+')');if(em[3])html='<p><img src="'+em[3]+'"/></p>'+html;}else{const W=(LS.get('rnc_rb_wait',[])||[]).filter(e=>!(e.key===key&&e.blog===blog));W.push({pid:String(em0id),blog,html:H0,TAGS,label,key,date});LS.set('rnc_rb_wait',W);log.textContent+=pre+'⏳ '+label+' · su post de arriba ('+em0id+' de '+em0b+') todavía no está publicado: lo dejo esperando y saldrá solo, como reblog, en cuanto publiques ese post con su botón\n';return {skip:true};}}
     else{html=dropTrail(html,em[1]);chain={uuid:pu,prev:{id:em[2],key:PB.reblog_key}};say('  ↻ reblog de '+em[1]+'/'+em[2]);}}
   {const own=(((LK&&LK.k)||{})[key]||[]).some(x=>{const t=((LK&&LK.t)||{})[x];return t&&t.b===blog;});const cm=own&&html.match(CARDRE);if(cm){html=html.slice(cm[0].length);say('  (es de este mismo blog: va sin la tarjeta de delante)');}}
   const rl=relink(html,blog);let Hh=rl.html;if(rl.n)say('  🔗 '+rl.n+' enlace(s) llevados a una copia viva');
