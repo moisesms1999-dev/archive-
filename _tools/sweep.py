@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+"""sweep.py [--apply]
+Hourly housekeeping for the archive, read-only towards Tumblr (public pages only, no login, no token):
+ 1. checks that each blog in misblogs.json is up; remembers the last state in _tools/estado.json
+ 2. finds posts on those blogs that are not in the archive yet and, with --apply, archives the simple ones
+    (text, asks, images, polls) exactly as published; reblogs and posts with video are only reported
+ 3. writes the new post ids into links.json
+Prints one JSON summary on the last line."""
+import json,re,os,sys,subprocess,time,html
+T=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(T);sys.path.insert(0,T)
+import sync_blog as sb
+EX='choco-export-27oct-plus/index.html';APPLY='--apply' in sys.argv
+MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];MON=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec']
+def sh(*a,**k): return subprocess.run(list(a),capture_output=True,text=True,cwd=R,**k)
+def status(blog):
+    """'up' / 'down' (Tumblr says the blog does not exist) / 'unknown' (network trouble)"""
+    seen=[]
+    for i in range(3):
+        r=subprocess.run(['curl','-sSL','-m','30','-A','Mozilla/5.0','-o','/tmp/sweep_st.txt','-w','%{http_code}',f'https://{blog}.tumblr.com/api/read/json?num=1'],capture_output=True,text=True)
+        body=open('/tmp/sweep_st.txt',errors='replace').read() if os.path.exists('/tmp/sweep_st.txt') else ''
+        if body.lstrip().startswith('var tumblr_api_read'): return 'up'
+        seen.append(r.stdout.strip());time.sleep(4)
+    return 'down' if all(c=='404' for c in seen) else 'unknown'
+def live(blog,pid):
+    for a in range(4):
+        r=subprocess.run(['curl','-sSL','-m','30','-A','Mozilla/5.0',f'https://www.tumblr.com/{blog}/{pid}?nc={a}'],capture_output=True,text=True)
+        if 'Checking your browser' in r.stdout: return None
+        m=re.search(r'<script[^>]*id="___INITIAL_STATE___"[^>]*>(.*?)</script>',r.stdout,re.S)
+        if not m: continue
+        f=[]
+        def w(o):
+            if isinstance(o,dict):
+                if o.get('idString')==pid and 'content' in o: f.append(o)
+                for v in o.values(): w(v)
+            elif isinstance(o,list):
+                for v in o: w(v)
+        w(json.loads(m.group(1)))
+        if f: return f[0]
+    return None
+def esc(x): return json.dumps(x,ensure_ascii=False)[1:-1].replace('</','<\\/')
+def add(blog,fam,pid):
+    P=live(blog,pid)
+    if not P: return None,'no pude leer el post'
+    if P.get('trail'): return None,'es un reblog'
+    if any(b.get('type') in('video','audio') for b in P['content']): return None,'lleva vídeo o audio'
+    if not any(b.get('type')=='text' and (b.get('text') or '').strip() for b in P['content']): return None,'no tiene texto'
+    polls=[b for b in P['content'] if b.get('type')=='poll'];C=[]
+    for b in P['content']:
+        if b.get('type')=='poll':
+            q='Poll: '+b['question'];C.append({'type':'text','text':q,'formatting':[{'type':'bold','start':0,'end':len(q)}]})
+            for a in b['answers']: C.append({'type':'text','subtype':'unordered-list-item','text':a['answerText']})
+        else: C.append(b)
+    P['content']=C;P['trail']=[]
+    lay=P.get('layout') or [];ask=next((l for l in lay if l.get('type')=='ask'),None);who=(((ask or {}).get('attribution') or {}).get('blog') or {}).get('name')
+    first=' '.join(next(b['text'] for b in C if b.get('type')=='text' and b['text'].strip()).split())
+    short=first if len(first)<=60 else first[:60].rstrip()+'…'
+    desc=((who+"'s ask " if who else 'anon ask ') if ask else '')+'"'+short.replace('"',"'")+'"'
+    ts=time.gmtime(int(P['timestamp'])+3600);dd=f'{ts.tm_mday}{MON[ts.tm_mon-1]}';dl=f'{ts.tm_mday} {MES[ts.tm_mon-1]}'
+    slug='-'.join(re.sub(r'[^a-z0-9-]','',(P.get('slug') or '').lower()).split('-')[:6]).strip('-') or pid[-8:]
+    base={'choco':'choco','victims':'victimsagainstabusers'}.get(fam,blog);folder=f'{base}-{slug}-{dd}'
+    if os.path.exists(R+'/'+folder): folder+='-'+pid[-6:]
+    src=f'/tmp/sweep_{pid}.json';json.dump({pid:P},open(src,'w'))
+    name='Choco' if fam=='choco' else blog
+    r=sh('python3',T+'/add_one.py',src,folder,folder,f'{name}, {desc} ({dl})',f'{name}, {dl} 2026: {desc}. Kept as evidence.',f'The {dl} post of the blog {name} {desc}.')
+    if r.returncode or not r.stdout.strip(): return None,'add_one falló: '+r.stderr[-200:]
+    N=int(r.stdout.split()[0])
+    for path in (EX,folder+'/index.html'):
+        h=open(R+'/'+path).read()
+        if fam!='choco':
+            m=re.search(r'(<button type="button" class="go" data-i="'+str(N-1 if path==EX else 0)+r'"><span class="n">\d+</span><span class="t">)Choco, ',h)
+            if m: h=h[:m.end(1)]+blog+', '+h[m.end():]
+        for b in polls:
+            old='<p><b>Poll: '+html.escape(b['question'],quote=False)+'</b></p><ul>'+''.join('<li>'+html.escape(a['answerText'],quote=False)+'</li>' for a in b['answers'])+'</ul>'
+            new='<div class="npf_poll" data-q="'+html.escape(b['question'])+'" data-a="'+html.escape(json.dumps([a['answerText'] for a in b['answers']],ensure_ascii=False))+'" data-exp="'+str((b.get('settings') or {}).get('expireAfter') or 604800)+'">'+old+'</div>'
+            if h.count(esc(old))==1: h=h.replace(esc(old),esc(new))
+        open(R+'/'+path,'w').write(h)
+    B=json.load(open(R+'/blogs.json'))
+    if fam!='choco':
+        B[0]={'name':folder,'label':f'{blog}: {dl}, {desc}','match':{'victims':'victim','chomorphine':'chomorphine'}.get(fam,re.escape(blog)),'pages':[folder+'/index.html']}
+        ent={'victims':'victims-against-abusers-entero','chomorphine':'chomorphine-dr1p-entero'}.get(fam)
+        for b in B:
+            if ent and b['name']==ent:
+                b['only'][EX]=sorted(set(b['only'][EX])|{N-1})
+                if who: b.setdefault('hold',{});b['hold'][EX]=sorted(set(b['hold'].get(EX,[]))|{N-1})
+        F=json.load(open(R+'/fuera.json'));F[EX]=sorted(set(F[EX])|{N-1});g=F['grupos'][EX];k=[x for x in g if x.startswith('otros blogs')][0];g[k].append(N)
+        open(R+'/fuera.json','w').write(json.dumps(F,ensure_ascii=False,indent=1))
+    json.dump(B,open(R+'/blogs.json','w'),ensure_ascii=False,indent=1)
+    for f in ('blogs.json','fuera.json','links.json','index.json'): json.load(open(R+'/'+f))
+    return N,desc
+def main():
+    MY=json.load(open(R+'/misblogs.json'));est_p=T+'/estado.json';EST=json.load(open(est_p)) if os.path.exists(est_p) else {}
+    out={'blogs':{},'fell':[],'back':[],'added':[],'skipped':[],'apply':APPLY}
+    for fam,blog in MY.items():
+        if not blog: continue
+        st=status(blog);prev=(EST.get(blog) or {}).get('st');out['blogs'][blog]=st
+        if st=='down' and prev!='down': out['fell'].append({'blog':blog,'family':fam})
+        if st=='up' and prev=='down': out['back'].append(blog)
+        if st!='unknown': EST[blog]={'st':st,'t':int(time.time())}
+        if st!='up': continue
+        try: V=sb.read_blog(blog)
+        except SystemExit: out['blogs'][blog]='unknown';continue
+        out['blogs'][blog]=f'up, {len(V)} posts'
+        L,E=sb.load_entries();mp,me=sb.match(V,E);known=set(L['t'])
+        new=[p for p in sorted(V,key=lambda p:p['unix-timestamp']) if p['id'] not in mp and p['id'] not in known]
+        for p in new:
+            if p.get('reblogged-from-name'): out['skipped'].append({'blog':blog,'id':p['id'],'why':'es un reblog'});continue
+            if not APPLY: out['skipped'].append({'blog':blog,'id':p['id'],'why':'sin --apply'});continue
+            try: N,info=add(blog,fam,p['id'])
+            except Exception as e: N,info=None,'error: '+str(e)[:160]
+            if N: out['added'].append({'blog':blog,'id':p['id'],'n':N,'what':info})
+            if N: sh('git','add','-A');sh('git','commit','-qm',f'Post {N}: {blog} {p["id"]} (guardado por la ronda de cada hora)')
+            else:
+                sh('git','checkout','--','.');sh('git','clean','-fdq','--','.',':!_tools')
+                out['skipped'].append({'blog':blog,'id':p['id'],'why':info})
+        if APPLY:
+            r=sh('python3',T+'/sync_blog.py',blog,'--apply')
+            try: json.load(open(R+'/links.json'))
+            except Exception: sh('git','checkout','--','links.json')
+    if APPLY: json.dump(EST,open(est_p,'w'),indent=1)
+    if APPLY:
+        sh('git','add','-A')
+        if sh('git','status','--porcelain').stdout.strip(): sh('git','commit','-qm','Ronda de cada hora: estado e ids al día');out['commit']=True
+    print(json.dumps(out,ensure_ascii=False))
+main()
