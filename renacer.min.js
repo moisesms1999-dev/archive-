@@ -84,6 +84,19 @@ async function parentOf(P,it){if(it&&it.parent&&it.parent.parent_post_id&&it.par
   if(!key&&same)key=P.reblog_key||P.reblogKey||null;
   parentOf.miss=[!id&&'id',!uuid&&'blog',!key&&'clave'].filter(Boolean).join(', ');
   return (id&&uuid&&key)?{parent_tumblelog_uuid:uuid,parent_post_id:String(id),reblog_key:key}:null;}
+(async()=>{let CL=null;try{const r=await ffetch('limpiar.json?'+Date.now());if(r.ok)CL=await r.json();}catch(e){}if(!CL||!CL.blog||!CL.pairs||!CL.pairs.length)return;
+ const cb=$('div',{style:'background:#3a1010;border:4px solid #ff5a5a;border-radius:16px;padding:16px;margin:0 0 16px'});const cst=$('div',{style:'color:#ffd9b0;font-size:16px;white-space:pre-wrap;margin-top:10px'});
+ const bt=$('button',{textContent:'🧹 QUITAR LOS '+CL.pairs.length+' POSTS REPETIDOS de '+CL.blog,style:'display:block;width:100%;background:#ff5a5a;color:#1a0b05;border:0;border-radius:14px;padding:20px 14px;font-weight:900;font-size:20px'});
+ cb.append($('div',{textContent:'🧹 POSTS REPETIDOS',style:'color:#ff9a9a;font-weight:900;font-size:22px'}),$('p',{textContent:CL.es||'',style:'color:#ffd9b0;font-size:16px;margin:6px 0 10px'}),bt,cst);let armed=false;
+ bt.onclick=async()=>{let mine=[];try{mine=[...sel.options].map(o=>o.value);}catch(e){}if(!mine.includes(CL.blog)){cst.textContent='✗ Entra en la cuenta de Tumblr donde está '+CL.blog+' y vuelve a abrir el Renacer.';return;}
+  if(!armed){armed=true;bt.textContent='Pulsa otra vez para confirmar: se borran '+CL.pairs.length+' posts repetidos de '+CL.blog+'. No se puede deshacer';return;}
+  bt.disabled=true;let ok=0,no=0,gn=0;const tail=C=>sigX(C||[]).t.slice(-40);
+  for(const p of CL.pairs){cst.textContent='Quitando repetidos… '+(ok+gn+no)+' de '+CL.pairs.length;
+   const D=await getPost(CL.blog,p.del,1);if(!D||!D.content){gn++;continue;}
+   const K=await getPost(CL.blog,p.keep,2);if(!K||!K.content||tail(D.content)!==tail(K.content)){no++;continue;}
+   const r=await api('/blog/'+CL.blog+'/post/delete',{method:'POST',body:{id:String(p.del)}});if(r&&r.error)no++;else ok++;await sleep(400);}
+  HV=null;cst.textContent='✓ Hecho: '+ok+' repetidos quitados'+(gn?', '+gn+' ya no estaban':'')+(no?', '+no+' sin tocar (su original no está o Tumblr no dejó)':'')+'. Tus posts de antes siguen en su sitio.';if(no){bt.disabled=false;armed=false;bt.textContent='🧹 Probar otra vez con los '+no+' que faltan';}else bt.textContent='✓ Repetidos quitados';};
+ setTimeout(()=>{try{box.prepend(cb);}catch(e){}},60);})();
 const akbox=$('div',{style:'background:#10243a;border:4px solid #3aa0ff;border-radius:16px;padding:16px;margin:0 0 16px'});const akst=$('div',{style:'color:#9be59b;font-size:16px;white-space:pre-wrap;margin-top:10px'});
 {const AWL=()=>LS.get('rnc_ask_wait',[])||[];const owned=()=>{try{return [...sel.options].map(o=>o.value);}catch(e){return [];}};
  const guessTo=()=>{if(MYB&&MYB.victims)return MYB.victims;const w=AWL().find(e=>e&&e.to);if(w)return w.to;const sv=LS.get('rnc_ask_to','');if(sv)return sv;const k=Object.keys(LS.get('rnc_links',{})||{}).find(n=>/victim/i.test(n));return k||owned().find(n=>/victim/i.test(n))||'';};
@@ -569,16 +582,19 @@ async function findExisting(blog,key,sg){const ids=((LK&&LK.k)||{})[key]||[];con
 let SOLO=false,HV=null,HADN=0;let NOINBOX=0,NODIRECT=0,ASTEXT=0,CAJWHY='';let RASAID=false;const ASKON={};
 const astSave=(blog,key,id)=>{ASTEXT++;const a=LS.get('rnc_astext',[]);a.push({blog,key,id:String(id),t:Date.now()});LS.set('rnc_astext',a.slice(-600));};
 async function askOpen(blog,say){if(ASKON[blog])return false;ASKON[blog]=1;const r=await api('/blog/'+blog+'/settings',{method:'POST',body:{ask:true,ask_anon:true}});const okk=!!r&&!r.error&&!(r.meta&&r.meta.status>=400);say(okk?'  (he abierto los asks, también los anónimos, en '+blog+' para poder meter la cajita)':'  (no pude abrir los asks anónimos de '+blog+': '+why(r||{}).trim()+')');return okk;}
+const hvO=p=>{const id=String((p&&(p.id_string||p.idString||p.id))||'');return {id,key:p.reblog_key||p.reblogKey||null,re:!!((p.trail&&p.trail.length)||p.parent_post_id||p.parentPostId),sig:p.content?sigX(p.content):null,ts:+(p.timestamp||0),ask:!!(p.layout||[]).find(l=>l&&l.type==='ask'),raw:{tags:p.tags||[],content:p.content||[],layout:p.layout||[],trail:(p.trail||[]).map(t=>({b:t&&t.blog&&t.blog.name,id:t&&t.post&&t.post.id,content:t&&t.content,layout:t&&t.layout}))}};};
 async function haveIndex(blog){if(HV&&HV.blog===blog)return HV;const ids=new Map(),list=[];let full=true,emp=0;
-  for(let k=0,off=0;k<80;k++,off+=20){const g=await api('/blog/'+blog+'/posts?npf=true&limit=20&offset='+off,{},30000);const G=g&&(g.response||g);const P=G&&G.posts;if(!Array.isArray(P)){full=false;break;}
-    let fresh=0;P.forEach(p=>{if(!p)return;const id=String(p.id_string||p.idString||p.id||'');if(!id||ids.has(id))return;fresh++;const o={id,key:p.reblog_key||p.reblogKey||null,re:!!((p.trail&&p.trail.length)||p.parent_post_id),sig:p.content?sigX(p.content):null,ts:+(p.timestamp||0),ask:!!(p.layout||[]).find(l=>l&&l.type==='ask'),raw:{tags:p.tags||[],content:p.content||[],layout:p.layout||[],trail:(p.trail||[]).map(t=>({b:t&&t.blog&&t.blog.name,id:t&&t.post&&t.post.id,content:t&&t.content,layout:t&&t.layout}))}};ids.set(id,o);list.push(o);});
-    const tot=+((G&&(G.total_posts||G.totalPosts))||0);if(!P.length){if(++emp>=3||!tot||off+20>=tot)break;continue;}emp=0;if(!fresh)break;if(k===79)full=false;}
-  HV={blog,ids,list,full};return HV;}
+  let tot=0;for(let k=0,off=0;k<400;k++){const g=await api('/blog/'+blog+'/posts?npf=true&limit=20&offset='+off,{},30000);const G=g&&(g.response||g);const P=G&&G.posts;if(!Array.isArray(P)){full=false;break;}
+    let fresh=0;P.forEach(p=>{if(!p)return;const o=hvO(p);const id=o.id;if(!id||ids.has(id))return;fresh++;ids.set(id,o);list.push(o);});
+    const t1=+((G&&(G.total_posts||G.totalPosts))||0);if(t1)tot=t1;if(!P.length){if(++emp>=3||!tot||off>=tot)break;off+=1;continue;}emp=0;off+=P.length;if(tot&&ids.size>=tot)break;if(!fresh&&(!tot||off>=tot))break;if(k===399)full=false;}
+  if(tot&&ids.size<tot){for(let off=0,k=0;off<tot+20&&k<250&&ids.size<tot;off+=10,k++){const g=await api('/blog/'+blog+'/posts?npf=true&limit=20&offset='+off,{},30000);const G=g&&(g.response||g);const P=G&&G.posts;if(!Array.isArray(P))break;P.forEach(p=>{if(!p)return;const o=hvO(p);if(!o.id||ids.has(o.id))return;ids.set(o.id,o);list.push(o);});}}
+  if(tot&&ids.size<tot)full=false;HV={blog,ids,list,full,tot};return HV;}
 const sigX=C=>{let t='',n=0;(C||[]).forEach(b=>{if(!b)return;if(b.type==='text')t+=' '+(b.text||'');else if(b.type==='image')n++;});return {t:t.replace(/https?:\/\/[^\s]+/gi,' ').toLowerCase().replace(/[^a-z0-9]/g,''),n};};
 const sigHave=(a,b)=>{if(a.t.length<20||b.t.length<20)return a.t.length<20&&b.t.length<20&&(a.t.length>0||a.n>0)&&a.n===b.n&&a.t===b.t;const k=Math.min(100,a.t.length,b.t.length);if(a.t.slice(0,k)!==b.t.slice(0,k))return false;if(a.t.slice(-60)===b.t.slice(-60))return true;const q=a.t.length/b.t.length;return a.n===b.n&&q>=0.97&&q<=1.03;};
 async function findHave(blog,key,C){const sg=C?sigX(C):null;const H=await haveIndex(blog);const ids=((LK&&LK.k)||{})[key]||[];const T=(LK&&LK.t)||{};const M=(LS.get('rnc_links',{})[blog])||{};const cand=[];
   ids.forEach(id=>{const x=T[id];if(x&&x.b===blog)cand.push(String(id));const u=M[id];if(u){const m=String(u).match(/\/(\d{15,})(?:[\/?#]|$)/);if(m)cand.push(m[1]);}});
   for(const id of cand){const o=H.ids.get(id);if(o)return {id,key:o.key};}
+  for(const id of [...new Set(cand)].slice(0,4)){const PP=await getPost(blog,id,1);if(PP&&(PP.reblog_key||PP.reblogKey)){const o=hvO(PP);if(o.id&&!H.ids.has(o.id)){H.ids.set(o.id,o);H.list.push(o);}return {id:String(id),key:PP.reblog_key||PP.reblogKey};}}
   if(sg&&typeof sg.t==='string'){let best=null;for(const o of H.list){if(o.re||!o.sig||!sigHave(sg,o.sig))continue;if(USED.has(o.id)&&!(sg.t.length>=20&&o.sig.t===sg.t&&o.sig.n===sg.n))continue;const df=Math.abs(o.sig.t.length-sg.t.length)+1000*Math.abs(o.sig.n-sg.n);if(!best||df<best.df)best={o,df};}if(best)return {id:best.o.id,key:best.o.key,bySig:true};}
   if(!H.full)return findExisting(blog,key,C?sigC(C):null);
   return null;}
@@ -757,7 +773,7 @@ const wst0=$('div',{style:'color:#9be59b;font-size:14px;min-height:1.2em;margin-
       groups.forEach(g=>g.items.forEach((x,j)=>{x.gprev=j?g.items[j-1]:null;}));
       const W=x=>String(x||'').padStart(20,'0');const units=solo.map(x=>({w:x.w,seq:x.seq,items:[x]})).concat(groups.map(g=>({w:g.items[0].w,seq:g.items[0].seq,items:g.items})));
       units.sort((a,b)=>W(a.w)<W(b.w)?-1:W(a.w)>W(b.w)?1:a.seq-b.seq);const order=[];units.forEach(u=>order.push(...u.items));
-      const PK='rnc_whole_'+bl.name+'_'+blog;const done=new Set(LS.get(PK,[]));const HERE=(LS.get('rnc_links',{})[blog])||{};const KK=(LK&&LK.k)||{};let nHere=0;let HT=null;if(TOP){wst.textContent='Mirando qué hay ya en '+blog+'…';HV=null;HT=await haveIndex(blog);}const TT=(LK&&LK.t)||{};let nBack=0,nFix=0,nSig=0,nAsk=0;const RDB={};const HOLDX=new Set();if(bl.hold)Object.keys(bl.hold).forEach(p=>(bl.hold[p]||[]).forEach(i=>HOLDX.add(p+'#'+i)));
+      const PK='rnc_whole_'+bl.name+'_'+blog;const done=new Set(LS.get(PK,[]));const HERE=(LS.get('rnc_links',{})[blog])||{};const KK=(LK&&LK.k)||{};let nHere=0;let HT=null;if(TOP){wst.textContent='Mirando qué hay ya en '+blog+'…';HV=null;HT=await haveIndex(blog);}const TT=(LK&&LK.t)||{};let nBack=0,nFix=0,nSig=0,nAsk=0,nLost=0;const RDB={};const HOLDX=new Set();if(bl.hold)Object.keys(bl.hold).forEach(p=>(bl.hold[p]||[]).forEach(i=>HOLDX.add(p+'#'+i)));
       if(TOP&&HT&&HT.full){const AL=LS.get('rnc_links',{});const M=AL[blog]||{};const nidOf=id=>{const u=M[id];const m=u&&String(u).match(/\/(\d{15,})(?:[\/?#]|$)/);return m?m[1]:null;};const live=id=>{const n=nidOf(id);return !!((n&&HT.ids.has(n))||(TT[id]&&TT[id].b===blog&&HT.ids.has(String(id))));};let ch=false;
         const gone=x=>{const ids=KK[x.key]||[];return ids.length&&!ids.some(live);};const undo=x=>{(KK[x.key]||[]).forEach(id=>{if(M[id]){delete M[id];ch=true;}delete HERE[id];});if(done.has(x.key)){done.delete(x.key);nBack++;}};
         const ORIGK=new Set();Object.values(KK).forEach(v=>(v||[]).forEach(id=>ORIGK.add(String(id))));
@@ -769,6 +785,7 @@ const wst0=$('div',{style:'color:#9be59b;font-size:14px;min-height:1.2em;margin-
         {const claimed=new Set();order.forEach(x=>{const n=liveN(x);if(n)claimed.add(n);});
           order.forEach(x=>{if(liveN(x))return;const ids=KK[x.key]||[];const best=sigPick(sigsOfHtml(x.html,(x.chain&&x.gprev)?2:0),HT.list,claimed);
             if(best){if(best.bad)BADQ[x.key]=1;claimed.add(best.o.id);nSig++;const u='https://www.tumblr.com/'+blog+'/'+best.o.id;if(ids.length){ids.forEach(id=>{M[id]=u;HERE[id]=u;});ch=true;}else if(!done.has(x.key)){done.add(x.key);nBack=nBack||0;LS.set(PK,Array.from(done));}}});}
+        {const cg=order.filter(x=>gone(x));let hit=0;for(let q=0;q<cg.length;q++){if(q>=12&&!hit)break;const x=cg[q];for(const id of (KK[x.key]||[])){const n=nidOf(id)||((TT[id]&&TT[id].b===blog)?String(id):null);if(!n||HT.ids.has(n))continue;const PP=await getPost(blog,n,1);if(PP&&PP.content&&(PP.reblog_key||PP.reblogKey)){const o=hvO(PP);o.id=o.id||n;if(!HT.ids.has(o.id)){HT.ids.set(o.id,o);HT.list.push(o);}hit++;break;}}}if(hit)nLost=hit;}
         solo.forEach(x=>{if(gone(x))undo(x);else if(wrong(x))mark(x);else if(wrongAsk(x))mark(x,1);});
         groups.forEach(g=>{const j=g.items.findIndex(x=>gone(x)||wrong(x));if(j<0)return;g.items.slice(j).forEach(x=>{if(gone(x))undo(x);else mark(x);});let pv=null;if(j>0){const p=g.items[j-1];const n=liveN(p);if(n)pv={id:n,key:(HT.ids.get(n)||{}).key||null,next:g.items[j].i};}LS.set('rnc_chain_'+g.path+'_'+blog,pv);});
         if(ch){AL[blog]=M;LS.set('rnc_links',AL);}if(nBack||nFix||nAsk)LS.set(PK,Array.from(done));{const RA=LS.get('rnc_redo',{})||{};RA[blog]=Object.assign({},RA[blog]||{});order.forEach(x=>{delete RA[blog][x.key];});Object.assign(RA[blog],RDB);LS.set('rnc_redo',RA);}}
@@ -789,6 +806,7 @@ const wst0=$('div',{style:'color:#9be59b;font-size:14px;min-height:1.2em;margin-
           rs.textContent=ok?'Copiado: '+R.n+' posts en el blog, '+Object.keys(map).length+' del export encontrados, '+R.skip.length+' quitados por ti'+(extras.length?', '+extras.length+' que no son del export':'')+'. Pégaselo a Claude en el chat.':'No me dejó copiar solo. Mantén pulsado el cuadro de abajo, «Seleccionar todo», «Copiar», y pégaselo a Claude.';
           if(!ok&&!rep.querySelector('textarea')){const ta=$('textarea',{value:txt,readOnly:true,style:'width:100%;height:120px;font-size:12px;margin-top:8px'});rep.append(ta);try{ta.focus();ta.select();}catch(_){}}};
         rep.append(rb,rs);wl.append(rep);}
+      if(TOP&&HT&&!HT.full)wst.textContent+=' ⚠️ Tumblr no me ha dejado leer el blog entero ('+HT.list.length+(HT.tot?' de '+HT.tot:'')+' posts): esta vez no doy nada por borrado y cada post se comprueba por su número antes de publicarlo.';if(nLost)wst.textContent+=' ('+nLost+' posts que Tumblr no enseñaba en la lista están en el blog: comprobados uno a uno, no se repiten)';
       if(LSFULL)wst.textContent+=' ⚠️ La memoria del navegador para Tumblr está llena: esta vez funciona igual, pero díselo a Claude.';
       if(!todo.length){b.disabled=false;wst.textContent+=' Nada pendiente.';return;}
       const go=$('button',{textContent:'Publicar todo lo que falta ('+todo.length+' de '+order.length+') en '+blog+' · lo que ya esté en el blog se salta, sin tocarlo',style:'display:block;width:100%;background:#ff9a3c;color:#1a120b;border:0;border-radius:12px;padding:'+(TOP?'20px 14px;font-size:20px':'13px')+';font-weight:800;margin:8px 0'});
