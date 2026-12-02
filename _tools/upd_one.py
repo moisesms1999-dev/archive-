@@ -14,6 +14,10 @@ md=R+'/'+FOLDER+'/media';os.makedirs(md,exist_ok=True)
 for f in os.listdir(md):
     if f.startswith(pid+'_'): os.remove(md+'/'+f)
 H,ni,isask=post_html(p,md)
+if p.get('trail'):
+    t=p['trail'][0];tb=t['blog']['name'];tid=t['post']['id']
+    TH,tn,task=post_html({'idString':tid,'content':t['content'],'layout':t.get('layout') or []},md)
+    H=f'<!--reblog {tb} {tid}--><p><a href="https://www.tumblr.com/{tb}/{tid}">{tb}</a>:</p><blockquote>'+TH+'</blockquote>'+H
 js=lambda s:json.dumps(s,ensure_ascii=False).replace('</','<\\/')
 def page_H(folder): return H.replace('VIDBASE/','https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/'+folder+'/media/')
 nimg=len(re.findall(r'<img ',H));nv=len(re.findall(r'<video ',H));cnt=f'{nimg} img'+(f' · {nv} vídeo' if nv else '')
