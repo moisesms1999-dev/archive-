@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-get-a-life-reblog-2dec",
+  "label": "Choco: reblog \"This is all I have to say, get a life…\" (2 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-get-a-life-reblog-2dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-blocked-and-reported-2dec",
   "label": "victimsagainstabusers: 2 dic, infinito-ship-choco's ask \"LMFAOOOO?!?!?! GET CAUGHT PEDO! THE ONLY FREAK HERE IS YOU N…\"",
   "match": "victim",
