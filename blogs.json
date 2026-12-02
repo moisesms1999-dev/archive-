@@ -1,5 +1,13 @@
 [
  {
+  "name": "parody-wastedsection5322-crossposted-3dec",
+  "label": "Choco: parody post of wastedsection5322 \"Crossposted from Reddit.\" (3 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "parody-wastedsection5322-crossposted-3dec/index.html"
+  ]
+ },
+ {
   "name": "choco-always-got-time-for-lessons-reblog-2dec",
   "label": "Choco: reblog \"They really should've learned by now…\" (2 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
