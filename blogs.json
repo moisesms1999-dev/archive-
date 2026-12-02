@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-classic-choco-w-3dec",
+  "label": "victimsagainstabusers: 3 dic, anon ask \"CLASSIC CHOCO W LESSGOOOO\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-classic-choco-w-3dec/index.html"
+  ]
+ },
+ {
   "name": "parody-wastedsection5322-crossposted-3dec",
   "label": "Choco: parody post of wastedsection5322 \"Crossposted from Reddit.\" (3 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -1722,7 +1730,8 @@
     362,
     363,
     365,
-    367
+    367,
+    370
    ]
   },
   "strict": true,
