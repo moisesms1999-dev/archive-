@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-chocos-opps-2dec",
+  "label": "victimsagainstabusers: 2 dic, anon ask \"I love how Choco's opps are nothing more than forever BORED…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-chocos-opps-2dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-accusations-in-a-mirror-2dec",
   "label": "victimsagainstabusers: 2 dic, anon ask \"Question what is accusations in a mirror?\"",
   "match": "victim",
@@ -1654,7 +1662,8 @@
     357,
     359,
     360,
-    361
+    361,
+    362
    ]
   },
   "strict": true,
