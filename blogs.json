@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-the-account-is-one-day-old-reblog-2dec",
+  "label": "Choco: reblog \"Yeah, ik that. It's the fact they talk like they're someone…\" (2 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-the-account-is-one-day-old-reblog-2dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-the-account-is-one-day-old-2dec",
   "label": "victimsagainstabusers: 2 dic, infinito-ship-choco's ask \"I absolutely adore this there's a new spazz every fucking da…\"",
   "match": "victim",
