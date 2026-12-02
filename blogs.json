@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-why-is-froggo-harassing-another-minor-2dec",
+  "label": "victimsagainstabusers: 2 dic, anon ask \"WHY IS FROGGO HARASSING ANOTHER MINOR!!!\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-why-is-froggo-harassing-another-minor-2dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-morphine-is-back-again-2dec",
   "label": "victimsagainstabusers: 2 dic, anon ask \"Of course Morphine the pedophile is back again, trying to ps…\"",
   "match": "victim",
@@ -1636,7 +1644,8 @@
     355,
     356,
     357,
-    359
+    359,
+    360
    ]
   },
   "strict": true,
