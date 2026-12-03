@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-https-www-tumblr-comthine-chocofinity-super8-3dec",
+  "label": "Choco: anon ask \"https:​//www.​tumblr.​com/thine-chocofinity-super/8295611391…\" (3 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-https-www-tumblr-comthine-chocofinity-super8-3dec/index.html"
+  ]
+ },
+ {
   "name": "choco-fuck-around-and-find-out-reblog-3dec",
   "label": "Choco: reblog \"I told that lolcow fuck around and find out existed…\" (3 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
