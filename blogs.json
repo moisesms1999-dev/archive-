@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-have-you-ezra-reblog-3dec",
+  "label": "Choco: reblog \"Have you, Ezra?\" (3 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-have-you-ezra-reblog-3dec/index.html"
+  ]
+ },
+ {
   "name": "choco-you-bet-my-fairy-dusted-butt-reblog-3dec",
   "label": "Choco: reblog \"You bet my fairy dusted butt I am\" (3 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
