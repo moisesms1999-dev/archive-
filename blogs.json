@@ -1,5 +1,21 @@
 [
  {
+  "name": "choco-you-bet-my-fairy-dusted-butt-reblog-3dec",
+  "label": "Choco: reblog \"You bet my fairy dusted butt I am\" (3 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-you-bet-my-fairy-dusted-butt-reblog-3dec/index.html"
+  ]
+ },
+ {
+  "name": "choco-op-youre-right-hipaa-reblog-3dec",
+  "label": "Choco: reblog \"OP you're right they fucked up the writing…\" (3 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-op-youre-right-hipaa-reblog-3dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-teachers-get-aggravated-charges-online-3dec",
   "label": "victims-agalnst-all-abusers: 3 dic, anon ask on bloemrijk's \"Education Vent\" post, \"Teachers get aggravated charges online if they sexually harass minors brw.\"",
   "match": "victim",
