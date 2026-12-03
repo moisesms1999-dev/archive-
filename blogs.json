@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-bro-if-choco-gave-u-the-3dec",
+  "label": "victims-agalnst-all-abusers: 3 dic, anon ask \"Bro if Choco gave u the script to get ur posts I want that s…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-bro-if-choco-gave-u-the-3dec/index.html"
+  ]
+ },
+ {
   "name": "choco-fuck-around-and-find-out-reblog-3dec",
   "label": "Choco: reblog \"I told that lolcow fuck around and find out existed…\" (3 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -1739,7 +1747,8 @@
     363,
     365,
     367,
-    370
+    370,
+    372
    ]
   },
   "strict": true,
