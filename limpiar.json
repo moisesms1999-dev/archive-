@@ -1,8 +1,14 @@
 {
  "about": "Posts the user asked to remove from the blog. pairs: repeated copies (del = new copy, keep = the one that stays). solo: single posts removed at his request; they come back through the big button when their conditions are met.",
- "blog": "infinito-ship-choco",
- "es": "Quita de infinito-ship-choco tu reblog \"Oi, anon!\", que ahora enseña el ask de victims como texto, sin cajita. Volverá a salir solo, como reblog con cajita, cuando el ask \"TW : vent\" esté en victimsagainstabusers con su cajita. No toca nada más.",
+ "blog": "infiniteeeproshipchoco",
+ "es": "Quita de infiniteeeproshipchoco tu reblog del post de paris-philly («Least delusional ragebait…», 7 nov), porque no quieres rebloguear a su blog. Sale del botón de Choco y no vuelve a publicarse. No toca nada más.",
  "pairs": [],
- "solo": [],
+ "solo": [
+  {
+   "del": "834981525460287488",
+   "tail": "elltomakeupforhavingnoargumentwhatsoever",
+   "label": "tu reblog de paris-philly (7 nov)"
+  }
+ ],
  "done2": "1 Dec 2026: he removed the \"Oi, anon!\" reblog"
 }
