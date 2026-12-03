@@ -127,6 +127,9 @@ def main():
     EST['_avisados']=sorted(seen|{x['id'] for x in out['skipped']})[-400:]
     if APPLY: json.dump(EST,open(est_p,'w'),indent=1)
     if APPLY:
+        try:
+            if open(R+'/renacer.js','rb').read()!=open(R+'/renacer.min.js','rb').read(): open(R+'/renacer.min.js','wb').write(open(R+'/renacer.js','rb').read())
+        except Exception: pass
         sh('git','add','-A')
         if sh('git','status','--porcelain').stdout.strip(): sh('git','commit','-qm','Ronda de cada hora: estado e ids al día');out['commit']=True
     print(json.dumps(out,ensure_ascii=False))
