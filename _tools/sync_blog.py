@@ -11,7 +11,7 @@ def getP(path):
     h=open(path).read();i=h.index('const P=')+8 if 'const P=' in h else h.index('const D=')+8
     return json.JSONDecoder().raw_decode(h[i:])[0]
 def norm(h):
-    h=re.sub(r'<!--.*?-->','',h,flags=re.S);t=html.unescape(re.sub(r'<[^>]+>',' ',h))
+    h=re.sub(r'<!--.*?-->','',h,flags=re.S);t=re.sub('[\u200b\u200c\u200d\ufeff]','',html.unescape(re.sub(r'<[^>]+>',' ',h)))
     return re.sub(r'[^a-z0-9]','',re.sub(r'https?://\S+',' ',t).lower())
 def nimg(h): return len(re.findall(r'<img\b',h))
 def yts(h): return frozenset(re.findall(r'(?:youtu\.be/|youtube\.com/(?:watch\?v=|embed/))([\w-]{11})',h))
