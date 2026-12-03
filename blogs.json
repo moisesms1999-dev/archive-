@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-fuck-around-and-find-out-reblog-3dec",
+  "label": "Choco: reblog \"I told that lolcow fuck around and find out existed…\" (3 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-fuck-around-and-find-out-reblog-3dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-classic-choco-w-3dec",
   "label": "victimsagainstabusers: 3 dic, anon ask \"CLASSIC CHOCO W LESSGOOOO\"",
   "match": "victim",
