@@ -110,6 +110,7 @@ def main():
         for p in new:
             if int(p['unix-timestamp'])<=EST['_desde']: out['skipped'].append({'blog':blog,'id':p['id'],'why':'es anterior a la ronda y no casa con nada del archivo: no lo toco'});continue
             if p.get('reblogged-from-name'): out['skipped'].append({'blog':blog,'id':p['id'],'why':'es un reblog'});continue
+            if len(re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',' '.join(str(p.get(k) or '') for k in ('regular-title','regular-body','photo-caption','question','answer','quote-text','link-description')))).strip())<40: out['skipped'].append({'blog':blog,'id':p['id'],'why':'texto muy corto para casarlo con el archivo: no lo guardo solo'});continue
             if not APPLY: out['skipped'].append({'blog':blog,'id':p['id'],'why':'sin --apply'});continue
             try: N,info=add(blog,fam,p['id'])
             except Exception as e: N,info=None,'error: '+str(e)[:160]
