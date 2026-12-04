@@ -336,9 +336,9 @@ bP.onclick=async()=>{const blog=sel.value;const S=PROF&&PROF.sets[+psel.value];i
 pbox.append($('b',{textContent:'🪪 Perfil',style:'color:#ffb066'}),psel,phsel,$('div',{},lT,lB,lA,lH,lC,lP),pnote,bP,pst,plog);box.append(pbox);
 /* Revisar un blog: con tu sesión lee los posts de un blog y saca los que pueden ir contra las normas de Tumblr (o solo los que te nombran), para revisarlos antes de denunciar */
 const rvbox=$('div',{style:'background:#2a1a0e;border:1px solid #5a3a1e;border-radius:12px;padding:10px;margin:0 0 12px'});
-const rvin=$('input',{value:'https://www.tumblr.com/iknowwhatahorseis/822440607185240064',placeholder:'nombre del blog o enlace de un post',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
+const rvin=$('input',{value:'proship-froggo',placeholder:'nombre del blog o enlace de un post',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
 const rvme=$('input',{type:'checkbox'});const rvmel=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvme,document.createTextNode(' Solo lo que me nombra'));
-const rvall=$('input',{type:'checkbox',checked:true});const rvalll=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvall,document.createTextNode(' Para el espejo: su bio, sus números y el texto entero de sus posts (y de un post concreto con sus comentarios, si pegas su enlace)'));
+const rvall=$('input',{type:'checkbox',checked:false});const rvalll=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvall,document.createTextNode(' Para el espejo: su bio, sus números y el texto entero de sus posts (y de un post concreto con sus comentarios, si pegas su enlace)'));
 const rvst=$('div',{style:'color:#9be59b;min-height:1.2em;margin:6px 0'});
 const rvout=$('textarea',{readOnly:true,style:'width:100%;box-sizing:border-box;height:30vh;font-size:12px;display:none'});
 const rvb=$('button',{textContent:'🔎 Revisar el blog',style:bstyle});
