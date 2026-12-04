@@ -1721,7 +1721,7 @@
  },
  {
   "name": "chocomegainffinite-export-27oct-plus",
-  "label": "Choco: su blog entero (export gordo + cadena de Dovelytea), sin la morralla",
+  "label": "Choco: su blog entero (export gordo + cadena de Dovelytea), todos los posts",
   "match": "choco|finity|infinit|survivor|choclship",
   "pages": [
    "choco-export-27oct-plus/index.html",
@@ -1729,7 +1729,8 @@
   ],
   "strict": true,
   "top": true,
-  "big": "🍪 BLOG DE CHOCO · publicar solo lo que falta"
+  "big": "🍪 BLOG DE CHOCO · publicar solo lo que falta",
+  "quitv": 1
  },
  {
   "name": "victims-against-abusers-entero",
