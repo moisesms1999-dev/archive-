@@ -336,7 +336,7 @@ bP.onclick=async()=>{const blog=sel.value;const S=PROF&&PROF.sets[+psel.value];i
 pbox.append($('b',{textContent:'🪪 Perfil',style:'color:#ffb066'}),psel,phsel,$('div',{},lT,lB,lA,lH,lC,lP),pnote,bP,pst,plog);box.append(pbox);
 /* Revisar un blog: con tu sesión lee los posts de un blog y saca los que pueden ir contra las normas de Tumblr (o solo los que te nombran), para revisarlos antes de denunciar */
 const rvbox=$('div',{style:'background:#2a1a0e;border:1px solid #5a3a1e;border-radius:12px;padding:10px;margin:0 0 12px'});
-const rvin=$('input',{value:'iknowwhatahorseis/822440607185240064',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
+const rvin=$('input',{value:'',placeholder:'nombre del blog o enlace de un post',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
 const rvme=$('input',{type:'checkbox'});const rvmel=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvme,document.createTextNode(' Solo lo que me nombra'));
 const rvall=$('input',{type:'checkbox',checked:true});const rvalll=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvall,document.createTextNode(' Para el espejo: su bio, sus números y el texto entero de sus posts (y de un post concreto con sus comentarios, si pegas su enlace)'));
 const rvst=$('div',{style:'color:#9be59b;min-height:1.2em;margin:6px 0'});
@@ -385,7 +385,7 @@ rvb.onclick=async()=>{const items=rvin.value.split(/[\s,;]+/).map(x=>x.trim().re
         out.push('COMENTARIOS Y REBLOGS DEL POST ('+nl.length+')\n'+(nl.join('\n')||'ninguno visible'));}
       else out.push('EL POST '+pid+': ✗ no lo puedo abrir ('+why(r2)+')');}}
   for(let off=0;off<1000;off+=50){const r=await api('/blog/'+name+'/posts?npf=true&reblog_info=true&limit=50&offset='+off);
-    if(!r||r.error){err=r;break;}const R=r.response||r;const ps=R.posts||[];if(!ps.length)break;
+    if(!r||r.error){err=r;break;}const R=r.response||r;const ps=(R.posts||[]).filter(p=>/^\d+$/.test(String(p.id_string||p.idString||p.id||'')));if(!ps.length)break;
     for(const p of ps){n++;const t=rvtxt(p);const cats=[];
       if(all){const isR=p.trail&&p.trail.length,ownC=(p.content||[]).length;if(isR){S.reb++;if(ownC)S.rebtxt++;const w=rvwho(p.trail[0]);S.src[w]=(S.src[w]||0)+1;}else S.orig++;
         const L=rvlinks(p);if(L.length){S.lkp++;S.lk+=L.length;L.forEach(u=>{const d=rvdom(u);S.dom[d]=(S.dom[d]||0)+1;});}
@@ -397,7 +397,7 @@ rvb.onclick=async()=>{const items=rvin.value.split(/[\s,;]+/).map(x=>x.trim().re
       const nm=cats.map(c=>c[0]);if(onlyMe?!nm.includes('Te nombra'):!nm.some(x=>x!=='Te nombra'))continue;
       nm.forEach(x=>cnt[x]=(cnt[x]||0)+1);
       hits.push('['+(p.date||'').slice(0,16)+'] '+rvurl(p,name)+(p.trail&&p.trail.length?' (reblog)':'')+'\n'+cats.map(c=>'  ⚠ '+c[0]+': '+c[1].join(' | ')).join('\n'));}
-    rvst.textContent=name+': leídos '+n+' posts, '+hits.length+' marcados…';await sleep(400);if(ps.length<50)break;}
+    rvst.textContent=name+': leídos '+n+' posts, '+hits.length+' marcados…';await sleep(400);}
   if(err&&!n&&!out.length){parts.push('Blog '+name+': ✗ no puedo leerlo con tu sesión ('+why(err)+'). Si te tiene bloqueado, Tumblr no te lo enseña.');continue;}
   if(all&&n){const days=Object.values(S.day);const mx=Object.entries(S.day).sort((a,b)=>b[1]-a[1])[0]||['',0];
     out.push('NÚMEROS (de los '+n+' posts más recientes, del '+S.first+' al '+S.last+')\noriginales: '+S.orig+'\nreblogs: '+S.reb+' ('+Math.round(100*S.reb/n)+' %), de ellos con texto suyo: '+S.rebtxt+', reblogs pelados: '+(S.reb-S.rebtxt)+'\nde quién rebloguea más (autor original): '+rvtop(S.src,15)+'\nposts con enlaces: '+S.lkp+' ('+S.lk+' enlaces), a dónde: '+rvtop(S.dom,12)+'\ndías con posts: '+days.length+', día con más: '+mx[0]+' ('+mx[1]+'), días con 20 o más: '+days.filter(v=>v>=20).length+'\ntags que más usa: '+rvtop(S.tag,20));
