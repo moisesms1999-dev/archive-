@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-oh-it-very-much-still-is-a-thing-4dec",
+  "label": "Choco: reblog \"Oh it very much still is a thing…\" (4 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-oh-it-very-much-still-is-a-thing-4dec/index.html"
+  ]
+ },
+ {
   "name": "choco-teacher-running-a-cult-4dec",
   "label": "Choco: \"You are a teacher running a cult of minors…\" (4 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
