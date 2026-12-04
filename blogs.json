@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-teacher-running-a-cult-4dec",
+  "label": "Choco: \"You are a teacher running a cult of minors…\" (4 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-teacher-running-a-cult-4dec/index.html"
+  ]
+ },
+ {
   "name": "choco-have-you-ezra-reblog-3dec",
   "label": "Choco: reblog \"Have you, Ezra?\" (3 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
