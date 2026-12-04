@@ -336,9 +336,9 @@ bP.onclick=async()=>{const blog=sel.value;const S=PROF&&PROF.sets[+psel.value];i
 pbox.append($('b',{textContent:'🪪 Perfil',style:'color:#ffb066'}),psel,phsel,$('div',{},lT,lB,lA,lH,lC,lP),pnote,bP,pst,plog);box.append(pbox);
 /* Revisar un blog: con tu sesión lee los posts de un blog y saca los que pueden ir contra las normas de Tumblr (o solo los que te nombran), para revisarlos antes de denunciar */
 const rvbox=$('div',{style:'background:#2a1a0e;border:1px solid #5a3a1e;border-radius:12px;padding:10px;margin:0 0 12px'});
-const rvin=$('input',{value:'proship-froggo',placeholder:'nombre del blog o enlace de un post',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
+const rvin=$('input',{value:'proship-froggo/834416749035339776, proship-froggo/830703747265118208, proship-froggo/826383020955222016, proship-froggo/833288487485784064, proship-froggo/834521684371456000',placeholder:'nombre del blog o enlace de un post',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
 const rvme=$('input',{type:'checkbox'});const rvmel=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvme,document.createTextNode(' Solo lo que me nombra'));
-const rvall=$('input',{type:'checkbox',checked:false});const rvalll=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvall,document.createTextNode(' Para el espejo: su bio, sus números y el texto entero de sus posts (y de un post concreto con sus comentarios, si pegas su enlace)'));
+const rvall=$('input',{type:'checkbox',checked:true});const rvalll=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvall,document.createTextNode(' Para el espejo: su bio, sus números y el texto entero de sus posts (y de un post concreto con sus comentarios, si pegas su enlace)'));
 const rvst=$('div',{style:'color:#9be59b;min-height:1.2em;margin:6px 0'});
 const rvout=$('textarea',{readOnly:true,style:'width:100%;box-sizing:border-box;height:30vh;font-size:12px;display:none'});
 const rvb=$('button',{textContent:'🔎 Revisar el blog',style:bstyle});
@@ -373,7 +373,7 @@ rvb.onclick=async()=>{const items=rvin.value.split(/[\s,;]+/).map(x=>x.trim().re
   for(const [name,pid] of items){rvst.textContent='Leyendo '+name+'…';
   const hits=[];const cnt={};let n=0,err=null;const out=[];
   const S={orig:0,reb:0,rebtxt:0,src:{},dom:{},lk:0,lkp:0,day:{},tag:{},first:'',last:''};let full=[],flen=0;
-  if(all){const r=await api('/blog/'+name+'/info');const B=r&&(r.response||r)&&((r.response||r).blog);
+  if(all){const r=pid?null:await api('/blog/'+name+'/info');const B=r&&(r.response||r)&&((r.response||r).blog);
     if(B)out.push('PERFIL\nnombre: '+B.name+'\ntítulo: '+rvstrip(B.title)+'\nbio: '+rvstrip(B.description)+'\nposts en total: '+(B.posts||B.total_posts||'?')+(B.updated?'\núltimo post: '+new Date(B.updated*1000).toISOString().slice(0,16):''));
     if(pid){const r2=await api('/blog/'+name+'/posts?id='+pid+'&npf=true&reblog_info=true');const P=r2&&(r2.response||r2)&&(r2.response||r2).posts&&(r2.response||r2).posts[0];
       if(P){out.push('EL POST\n['+(P.date||'').slice(0,16)+'] '+rvurl(P,name)+' · '+rvkind(P)+' · notas '+(P.note_count||0)+'\n'+rvfull(P,name));
@@ -384,6 +384,7 @@ rvb.onclick=async()=>{const items=rvin.value.split(/[\s,;]+/).map(x=>x.trim().re
           const bt=N._links&&N._links.next&&N._links.next.query_params&&N._links.next.query_params.before_timestamp;q=bt?'/blog/'+name+'/notes?id='+pid+'&mode=conversation&before_timestamp='+bt:'';await sleep(300);}
         out.push('COMENTARIOS Y REBLOGS DEL POST ('+nl.length+')\n'+(nl.join('\n')||'ninguno visible'));}
       else out.push('EL POST '+pid+': ✗ no lo puedo abrir ('+why(r2)+')');}}
+  if(all&&pid){parts.push('Post '+name+'/'+pid+'\n\n'+out.join('\n\n----------\n\n'));continue;}
   for(let off=0;off<1000;off+=50){const r=await api('/blog/'+name+'/posts?npf=true&reblog_info=true&limit=50&offset='+off);
     if(!r||r.error){err=r;break;}const R=r.response||r;const ps=(R.posts||[]).filter(p=>/^\d+$/.test(String(p.id_string||p.idString||p.id||'')));if(!ps.length)break;
     for(const p of ps){n++;const t=rvtxt(p);const cats=[];
