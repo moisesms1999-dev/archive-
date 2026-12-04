@@ -477,7 +477,30 @@ rbb.onclick=async()=>{const it=rvin.value.trim().replace(/^@/,'').replace(/^http
   add('\nSUMMARY\nMeets '+mm+' of '+vals.length+' criteria; partly meets '+pp+'.\n'+(mm>=5?'On this evidence, the blog shows the pattern of an automated or disposable account.':(mm>=3||mm+pp>=5)?'On this evidence, the blog shows part of that pattern; the criteria above say which part.':'On this evidence, the blog does not show the pattern of an automated account.')+(res.c2==='M'?'\nIts claims about other blogs come without sources: by its own standard, that is the part that cannot be checked.':''));
   rvout.value=L.join('\n');rvout.style.display='block';rvc.style.display='block';rvst.textContent='Hecho: '+n+' posts leídos. Dale a Copiar y pégamelo, o úsalo tal cual.';rbb.disabled=rvb.disabled=false;};
 rvc.onclick=async()=>{const ok=await copy(rvout.value);rvst.textContent=ok?'✓ Copiado. Pégalo en el chat.':'No pude copiar: mantén pulsado el texto y cópialo.';};
-rvbox.append($('b',{textContent:'🔎 Revisar un blog',style:'color:#ffb066'}),$('p',{textContent:'Pon el nombre de cualquier blog (o varios, separados por comas, o el enlace de un post suyo). Con tu sesión lee sus posts (hasta 1.000) y marca los que pueden ir contra las normas de Tumblr: datos personales, acusaciones graves, animar a hacerse daño, amenazas, pedir que acosen o denuncien en masa, y menores mezclados con contenido sexual. También dice si te nombran. Luego copias el informe y me lo pegas.',style:'font-size:14px;margin:4px 0'}),rvin,rvmel,rvalll,rvql,rvq,rvb,rbb,rvst,rvout,rvc);box.append(rvbox);
+const rtb=$('button',{textContent:'🏷️ Lo último de choco situation y choco evidence',style:bstyle});
+rtb.onclick=async()=>{rtb.disabled=true;rvout.style.display='none';rvc.style.display='none';rvst.textContent='Leyendo los dos tags con tu sesión…';
+ const lc={};const isLog=async n=>{if(n in lc)return lc[n];let v=null;try{const rr=await fetch('https://www.tumblr.com/'+n,{credentials:'omit',redirect:'follow'});v=/login_required/.test(rr.url);}catch(e){}return lc[n]=v;};
+ const pid=p=>String(p.idString||p.id_string||p.id||'');const pbl=p=>p.blogName||p.blog_name||(p.blog&&p.blog.name)||'?';
+ const ptx=p=>{const f=c=>(c||[]).filter(b=>b&&b.type==='text').map(b=>b.text||'').join(' ');let t=f(p.content);if(!t)t=(p.trail||[]).map(x=>f(x.content)).join(' ');if(!t)t=rvstrip(p.body||p.summary||'');return t.replace(/\s+/g,' ').trim();};
+ const hora=ts=>new Date(ts*1000).toLocaleString('es-ES',{timeZone:'Europe/Madrid',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+ const out=[];const res=[];
+ for(const tag of ['choco situation','choco evidence']){
+  let ps=[];const a=await api('/hubs/'+encodeURIComponent(tag)+'/timeline?sort=recent&limit=20');const A=a&&(a.response||a);
+  const el=(A&&A.timeline&&A.timeline.elements)||(A&&A.elements)||[];ps=el.filter(e=>e&&(e.objectType==='post'||e.object_type==='post')&&/^\d+$/.test(pid(e)));
+  if(!ps.length){const b=await api('/tagged?tag='+encodeURIComponent(tag)+'&npf=true&limit=20');const B=b&&(b.response||b);ps=(Array.isArray(B)?B:(B&&B.posts)||[]).filter(e=>/^\d+$/.test(pid(e)));}
+  let pub=null;try{const rr=await fetch('https://www.tumblr.com/tagged/'+encodeURIComponent(tag)+'?sort=recent',{credentials:'omit'});const h=await rr.text();const m=h.match(/id="___INITIAL_STATE___"[^>]*>([\s\S]*?)<\/script>/);
+   if(m){pub=new Set();let old=Infinity;const walk=o=>{if(Array.isArray(o))o.forEach(walk);else if(o&&typeof o==='object'){if(o.objectType==='post'&&o.blogName&&o.timestamp){pub.add(String(o.idString||o.id));if(o.timestamp<old)old=o.timestamp;}for(const v of Object.values(o))walk(v);}};walk(JSON.parse(m[1]));pub.old=old;}}catch(e){}
+  ps.sort((x,y)=>(y.timestamp||0)-(x.timestamp||0));ps=ps.slice(0,15);
+  out.push('TAG "'+tag+'": lo último que ves con tu sesión ('+ps.length+' posts)'+(pub?'':' (no pude leer la versión sin sesión)'));
+  if(!ps.length)out.push('  (no pude leer el tag: '+JSON.stringify(a&&a.error||'')+')');
+  for(const p of ps){const n=pbl(p),id=pid(p);const lg=await isLog(n);const lab=p.communityLabels||p.community_labels;const hasLab=!!(lab&&(lab.hasCommunityLabel||lab.has_community_label||(lab.categories&&lab.categories.length)));
+   const oculto=pub&&p.timestamp>=pub.old&&!pub.has(id);const marks=[oculto?'👻 NO SE VE SIN SESIÓN':'',lg?'🔒 blog solo con sesión':'',hasLab?'⚠️ con etiqueta de contenido':''].filter(Boolean).join(' · ');
+   if(oculto)res.push(tag+': '+n+' ('+hora(p.timestamp)+')');
+   out.push('· '+hora(p.timestamp)+' · '+n+(marks?' · '+marks:'')+'\n  "'+ptx(p).slice(0,220)+'"\n  https://www.tumblr.com/'+n+'/'+id);}
+  out.push('');}
+ rvout.value=out.join('\n');rvout.style.display='block';rvc.style.display='block';
+ rvst.textContent=res.length?'👻 No se ven sin sesión: '+res.join(' | ')+'. Abajo tienes el post entero.':'✓ Todo lo último de los dos tags se ve también sin sesión (lo tienes abajo).';rtb.disabled=false;};
+rvbox.append($('b',{textContent:'🔎 Revisar un blog',style:'color:#ffb066'}),$('p',{textContent:'Pon el nombre de cualquier blog (o varios, separados por comas, o el enlace de un post suyo). Con tu sesión lee sus posts (hasta 1.000) y marca los que pueden ir contra las normas de Tumblr: datos personales, acusaciones graves, animar a hacerse daño, amenazas, pedir que acosen o denuncien en masa, y menores mezclados con contenido sexual. También dice si te nombran. Luego copias el informe y me lo pegas.',style:'font-size:14px;margin:4px 0'}),rvin,rvmel,rvalll,rvql,rvq,rvb,rbb,rtb,rvst,rvout,rvc);box.append(rvbox);
 
 const fupd=()=>{fnote.textContent='Tope: '+CAP+' follows cada 24 horas por blog, contadas hora a hora (no se reinicia a medianoche), el límite de Tumblr. Llevas '+ftoday()+' en '+sel.value+(ftoday()>=CAP?'; puedes seguir otra vez '+fwhen():'')+'. Del 201 en adelante Tumblr dice OK pero no sigue a nadie. Los que ya sigues se saltan solos. Con el blog recién hecho, pon foto y cabecera y publica algo antes de seguir.';};
 fupd();sel.addEventListener('change',fupd);
