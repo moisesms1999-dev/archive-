@@ -336,8 +336,9 @@ bP.onclick=async()=>{const blog=sel.value;const S=PROF&&PROF.sets[+psel.value];i
 pbox.append($('b',{textContent:'🪪 Perfil',style:'color:#ffb066'}),psel,phsel,$('div',{},lT,lB,lA,lH,lC,lP),pnote,bP,pst,plog);box.append(pbox);
 /* Revisar un blog: con tu sesión lee los posts de un blog y saca los que pueden ir contra las normas de Tumblr (o solo los que te nombran), para revisarlos antes de denunciar */
 const rvbox=$('div',{style:'background:#2a1a0e;border:1px solid #5a3a1e;border-radius:12px;padding:10px;margin:0 0 12px'});
-const rvin=$('input',{value:'proship-froggo',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
+const rvin=$('input',{value:'iknowwhatahorseis/822440607185240064',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
 const rvme=$('input',{type:'checkbox'});const rvmel=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvme,document.createTextNode(' Solo lo que me nombra'));
+const rvall=$('input',{type:'checkbox',checked:true});const rvalll=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvall,document.createTextNode(' Para el espejo: su bio, sus números y el texto entero de sus posts (y de un post concreto con sus comentarios, si pegas su enlace)'));
 const rvst=$('div',{style:'color:#9be59b;min-height:1.2em;margin:6px 0'});
 const rvout=$('textarea',{readOnly:true,style:'width:100%;box-sizing:border-box;height:30vh;font-size:12px;display:none'});
 const rvb=$('button',{textContent:'🔎 Revisar el blog',style:bstyle});
@@ -355,26 +356,57 @@ const rvtxt=p=>{const t=[];const add=(who,c)=>{for(const b of (c||[]))if(b&&b.te
   add('',p.content);for(const tr of (p.trail||[]))add(((tr.blog||{}).name)||'?',tr.content);if(p.tags&&p.tags.length)t.push('#'+p.tags.join(' #'));
   for(const l of (p.layout||[]))if(l.type==='ask'&&l.attribution&&l.attribution.blog)t.unshift('ask de '+l.attribution.blog.name);return t.join('\n');};
 const rvsnip=(t,re,k)=>{const out=[];let m;const r=new RegExp(re.source,'ig');while((m=r.exec(t))&&out.length<(k||2)){const a=Math.max(0,m.index-90),b=Math.min(t.length,m.index+m[0].length+90);out.push('…'+t.slice(a,b).replace(/\s+/g,' ')+'…');r.lastIndex=Math.max(b,r.lastIndex+1);}return out;};
-rvb.onclick=async()=>{const names=rvin.value.split(/[\s,;]+/).map(x=>x.trim().replace(/^@/,'').replace(/^https?:\/\/(www\.)?tumblr\.com\//,'').replace(/^https?:\/\//,'').split(/[\/?.]/)[0]).filter(Boolean);if(!names.length)return;
-  const onlyMe=rvme.checked;rvb.disabled=true;rvout.style.display='none';rvc.style.display='none';const parts=[];
-  for(const name of names){rvst.textContent='Leyendo '+name+'…';
-  const hits=[];const cnt={};let n=0,err=null;
+const rvstrip=h=>String(h||'').replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;|&#x27;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').trim();
+const rvlinks=p=>{const L=[];const scan=c=>{for(const b of (c||[])){if(!b)continue;if(b.type==='link'&&b.url)L.push(b.url);for(const f of (b.formatting||[]))if(f&&f.type==='link'&&f.url)L.push(f.url);}};scan(p.content);for(const tr of (p.trail||[]))scan(tr.content);return L;};
+const rvdom=u=>{try{const U=new URL(u);let h=U.hostname.replace(/^www\./,'');if(h==='t.umblr.com'){const z=U.searchParams.get('z');if(z)h=new URL(z).hostname.replace(/^www\./,'');}return h;}catch(e){return '?';}};
+const rvwho=tr=>((tr&&tr.blog&&tr.blog.name)||(tr&&tr.broken_blog_name)||'(blog borrado)');
+const rvblk=c=>(c||[]).map(b=>!b?'':b.text?b.text:b.type==='image'?'[imagen]':b.type==='link'?'[enlace '+(b.url||'')+']':b.type==='video'?'[vídeo]':b.type==='audio'?'[audio]':b.type==='poll'?'[encuesta: '+(b.question||'')+']':'').filter(Boolean).join('\n');
+const rvfull=(p,name)=>{const t=[];for(const tr of (p.trail||[])){const x=rvblk(tr.content);if(x)t.push(rvwho(tr)+': '+x);}const own=rvblk(p.content);if(own)t.push(name+': '+own);
+  for(const l of (p.layout||[]))if(l.type==='ask'&&l.attribution&&l.attribution.blog)t.unshift('(ask de '+l.attribution.blog.name+')');
+  const L=rvlinks(p);let x=t.join('\n');if(x.length>3000)x=x.slice(0,3000)+'… [cortado]';
+  return x+(p.tags&&p.tags.length?'\n#'+p.tags.join(' #'):'')+(L.length?'\nenlaces: '+L.join(' '):'');};
+const rvurl=(p,name)=>p.post_url||p.postUrl||('https://www.tumblr.com/'+name+'/'+(p.id_string||p.idString||p.id));
+const rvkind=p=>(p.trail&&p.trail.length)?'REBLOG de '+rvwho(p.trail[0])+((p.content||[]).length?' (con texto suyo)':''):'ORIGINAL';
+const rvtop=(o,k)=>Object.entries(o).sort((a,b)=>b[1]-a[1]).slice(0,k).map(([x,v])=>x+' ('+v+')').join(', ')||'ninguno';
+rvb.onclick=async()=>{const items=rvin.value.split(/[\s,;]+/).map(x=>x.trim().replace(/^@/,'').replace(/^https?:\/\/(www\.)?tumblr\.com\//,'').replace(/^https?:\/\//,'')).filter(Boolean).map(x=>{let m=x.match(/^([\w-]+)\.tumblr\.com\/post\/(\d+)/);if(m)return [m[1],m[2]];m=x.match(/^([\w-]+)(?:\.tumblr\.com)?(?:\/(\d+))?/);return m?[m[1],m[2]||'']:null;}).filter(Boolean);if(!items.length)return;
+  const onlyMe=rvme.checked,all=rvall.checked;rvb.disabled=true;rvout.style.display='none';rvc.style.display='none';const parts=[];
+  for(const [name,pid] of items){rvst.textContent='Leyendo '+name+'…';
+  const hits=[];const cnt={};let n=0,err=null;const out=[];
+  const S={orig:0,reb:0,rebtxt:0,src:{},dom:{},lk:0,lkp:0,day:{},tag:{},first:'',last:''};let full=[],flen=0;
+  if(all){const r=await api('/blog/'+name+'/info');const B=r&&(r.response||r)&&((r.response||r).blog);
+    if(B)out.push('PERFIL\nnombre: '+B.name+'\ntítulo: '+rvstrip(B.title)+'\nbio: '+rvstrip(B.description)+'\nposts en total: '+(B.posts||B.total_posts||'?')+(B.updated?'\núltimo post: '+new Date(B.updated*1000).toISOString().slice(0,16):''));
+    if(pid){const r2=await api('/blog/'+name+'/posts?id='+pid+'&npf=true&reblog_info=true');const P=r2&&(r2.response||r2)&&(r2.response||r2).posts&&(r2.response||r2).posts[0];
+      if(P){out.push('EL POST\n['+(P.date||'').slice(0,16)+'] '+rvurl(P,name)+' · '+rvkind(P)+' · notas '+(P.note_count||0)+'\n'+rvfull(P,name));
+        const nl=[];let q='/blog/'+name+'/notes?id='+pid+'&mode=conversation';
+        for(let k=0;k<15&&q;k++){const r3=await api(q);const N=r3&&(r3.response||r3);if(!N||!N.notes)break;
+          for(const x of N.notes){const tx=rvstrip(x.reply_text||x.added_text||'');const tg=(x.tags||[]).length?' #'+x.tags.join(' #'):'';
+            if(x.type==='like'&&!tx)continue;nl.push('['+(x.timestamp?new Date(x.timestamp*1000).toISOString().slice(0,16):'')+'] '+x.type+' · '+(x.blog_name||'?')+(x.post_id?' · https://www.tumblr.com/'+x.blog_name+'/'+x.post_id:'')+(tx?'\n  '+tx.replace(/\n/g,'\n  '):'')+tg);}
+          const bt=N._links&&N._links.next&&N._links.next.query_params&&N._links.next.query_params.before_timestamp;q=bt?'/blog/'+name+'/notes?id='+pid+'&mode=conversation&before_timestamp='+bt:'';await sleep(300);}
+        out.push('COMENTARIOS Y REBLOGS DEL POST ('+nl.length+')\n'+(nl.join('\n')||'ninguno visible'));}
+      else out.push('EL POST '+pid+': ✗ no lo puedo abrir ('+why(r2)+')');}}
   for(let off=0;off<1000;off+=50){const r=await api('/blog/'+name+'/posts?npf=true&reblog_info=true&limit=50&offset='+off);
     if(!r||r.error){err=r;break;}const R=r.response||r;const ps=R.posts||[];if(!ps.length)break;
     for(const p of ps){n++;const t=rvtxt(p);const cats=[];
+      if(all){const isR=p.trail&&p.trail.length,ownC=(p.content||[]).length;if(isR){S.reb++;if(ownC)S.rebtxt++;const w=rvwho(p.trail[0]);S.src[w]=(S.src[w]||0)+1;}else S.orig++;
+        const L=rvlinks(p);if(L.length){S.lkp++;S.lk+=L.length;L.forEach(u=>{const d=rvdom(u);S.dom[d]=(S.dom[d]||0)+1;});}
+        const d=(p.date||'').slice(0,10);if(d){S.day[d]=(S.day[d]||0)+1;if(!S.last||d>S.last)S.last=d;if(!S.first||d<S.first)S.first=d;}
+        (p.tags||[]).forEach(g=>{g=String(g).toLowerCase();S.tag[g]=(S.tag[g]||0)+1;});
+        if((!isR||ownC||RVN.test(t))&&flen<90000){const x='['+(p.date||'').slice(0,16)+'] '+rvurl(p,name)+' · '+rvkind(p)+' · notas '+(p.note_count||0)+'\n'+rvfull(p,name);full.push(x);flen+=x.length;}}
       for(const [k,re] of RVC){if(re.test(t))cats.push([k,rvsnip(t,re)]);}
       if(RVMIN.test(t)&&RVSEX.test(t))cats.push(['Menores y contenido sexual en el mismo post',rvsnip(t,RVMIN,1).concat(rvsnip(t,RVSEX,1))]);
       const nm=cats.map(c=>c[0]);if(onlyMe?!nm.includes('Te nombra'):!nm.some(x=>x!=='Te nombra'))continue;
       nm.forEach(x=>cnt[x]=(cnt[x]||0)+1);
-      const url=p.post_url||p.postUrl||('https://www.tumblr.com/'+name+'/'+(p.id_string||p.idString||p.id));const d=(p.date||'').slice(0,16);
-      hits.push('['+d+'] '+url+(p.trail&&p.trail.length?' (reblog)':'')+'\n'+cats.map(c=>'  ⚠ '+c[0]+': '+c[1].join(' | ')).join('\n'));}
+      hits.push('['+(p.date||'').slice(0,16)+'] '+rvurl(p,name)+(p.trail&&p.trail.length?' (reblog)':'')+'\n'+cats.map(c=>'  ⚠ '+c[0]+': '+c[1].join(' | ')).join('\n'));}
     rvst.textContent=name+': leídos '+n+' posts, '+hits.length+' marcados…';await sleep(400);if(ps.length<50)break;}
-  if(err&&!n){parts.push('Blog '+name+': ✗ no puedo leerlo con tu sesión ('+why(err)+'). Si te tiene bloqueado, Tumblr no te lo enseña.');continue;}
+  if(err&&!n&&!out.length){parts.push('Blog '+name+': ✗ no puedo leerlo con tu sesión ('+why(err)+'). Si te tiene bloqueado, Tumblr no te lo enseña.');continue;}
+  if(all&&n){const days=Object.values(S.day);const mx=Object.entries(S.day).sort((a,b)=>b[1]-a[1])[0]||['',0];
+    out.push('NÚMEROS (de los '+n+' posts más recientes, del '+S.first+' al '+S.last+')\noriginales: '+S.orig+'\nreblogs: '+S.reb+' ('+Math.round(100*S.reb/n)+' %), de ellos con texto suyo: '+S.rebtxt+', reblogs pelados: '+(S.reb-S.rebtxt)+'\nde quién rebloguea más (autor original): '+rvtop(S.src,15)+'\nposts con enlaces: '+S.lkp+' ('+S.lk+' enlaces), a dónde: '+rvtop(S.dom,12)+'\ndías con posts: '+days.length+', día con más: '+mx[0]+' ('+mx[1]+'), días con 20 o más: '+days.filter(v=>v>=20).length+'\ntags que más usa: '+rvtop(S.tag,20));
+    out.push('TEXTO ENTERO (originales, reblogs con texto suyo y todo lo que te nombra'+(flen>=90000?'; cortado al llegar a 90.000 caracteres':'')+': '+full.length+')\n\n'+full.join('\n\n'));}
   const sum=Object.entries(cnt).map(([k,v])=>'· '+k+': '+v).join('\n');
-  parts.push('Blog '+name+': '+n+' posts leídos, '+hits.length+' marcados'+(onlyMe?' (solo los que me nombran)':'')+'.\n'+sum+'\n\n'+hits.join('\n\n'));}
-  rvout.value='Marcado no quiere decir denunciable: hay que mirarlo.\n\n'+parts.join('\n\n==========\n\n');rvout.style.display='block';rvc.style.display='block';rvst.textContent='Hecho ('+names.length+' blog'+(names.length>1?'s':'')+'). Dale a Copiar y pégamelo en el chat.';rvb.disabled=false;};
+  parts.push('Blog '+name+': '+n+' posts leídos, '+hits.length+' marcados'+(onlyMe?' (solo los que me nombran)':'')+'.\n'+sum+(out.length?'\n\n'+out.join('\n\n----------\n\n'):'')+(hits.length?'\n\nMARCADOS\n'+hits.join('\n\n'):''));}
+  rvout.value='Marcado no quiere decir denunciable: hay que mirarlo.\n\n'+parts.join('\n\n==========\n\n');rvout.style.display='block';rvc.style.display='block';rvst.textContent='Hecho ('+items.length+' blog'+(items.length>1?'s':'')+', '+rvout.value.length+' caracteres). Dale a Copiar y pégamelo en el chat.';rvb.disabled=false;};
 rvc.onclick=async()=>{const ok=await copy(rvout.value);rvst.textContent=ok?'✓ Copiado. Pégalo en el chat.':'No pude copiar: mantén pulsado el texto y cópialo.';};
-rvbox.append($('b',{textContent:'🔎 Revisar un blog',style:'color:#ffb066'}),$('p',{textContent:'Pon el nombre de cualquier blog (o varios, separados por comas). Con tu sesión lee sus posts (hasta 1.000) y marca los que pueden ir contra las normas de Tumblr: datos personales, acusaciones graves, animar a hacerse daño, amenazas, pedir que acosen o denuncien en masa, y menores mezclados con contenido sexual. También dice si te nombran. Luego copias el informe y me lo pegas.',style:'font-size:14px;margin:4px 0'}),rvin,rvmel,rvb,rvst,rvout,rvc);box.append(rvbox);
+rvbox.append($('b',{textContent:'🔎 Revisar un blog',style:'color:#ffb066'}),$('p',{textContent:'Pon el nombre de cualquier blog (o varios, separados por comas, o el enlace de un post suyo). Con tu sesión lee sus posts (hasta 1.000) y marca los que pueden ir contra las normas de Tumblr: datos personales, acusaciones graves, animar a hacerse daño, amenazas, pedir que acosen o denuncien en masa, y menores mezclados con contenido sexual. También dice si te nombran. Luego copias el informe y me lo pegas.',style:'font-size:14px;margin:4px 0'}),rvin,rvmel,rvalll,rvb,rvst,rvout,rvc);box.append(rvbox);
 
 const fupd=()=>{fnote.textContent='Tope: '+CAP+' follows cada 24 horas por blog, contadas hora a hora (no se reinicia a medianoche), el límite de Tumblr. Llevas '+ftoday()+' en '+sel.value+(ftoday()>=CAP?'; puedes seguir otra vez '+fwhen():'')+'. Del 201 en adelante Tumblr dice OK pero no sigue a nadie. Los que ya sigues se saltan solos. Con el blog recién hecho, pon foto y cabecera y publica algo antes de seguir.';};
 fupd();sel.addEventListener('change',fupd);
