@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-maintenance-log-4dec",
+  "label": "victimsagainstabusers: 4 dic, ask de iknowwhatahorseshitis \"Maintenance log: unit iknowwhatahorseis\", con la respuesta",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-maintenance-log-4dec/index.html"
+  ]
+ },
+ {
   "name": "choco-oh-it-very-much-still-is-a-thing-4dec",
   "label": "Choco: reblog \"Oh it very much still is a thing…\" (4 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -1798,7 +1806,8 @@
     367,
     370,
     372,
-    373
+    373,
+    379
    ]
   },
   "strict": true,
