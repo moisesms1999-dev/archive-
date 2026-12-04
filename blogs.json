@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-yes-yes-lets-call-ask-4dec",
+  "label": "Choco: anon ask \"Yes yes let's call one of the most resilient people…\" (4 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-yes-yes-lets-call-ask-4dec/index.html"
+  ]
+ },
+ {
   "name": "choco-you-very-clearly-have-done-nothing-4dec",
   "label": "Choco: reblog \"You very clearly have done nothing to manage yours…\" (4 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
