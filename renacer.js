@@ -406,9 +406,9 @@ rvb.onclick=async()=>{const items=rvin.value.split(/[\s,;]+/).map(x=>x.trim().re
   parts.push('Blog '+name+': '+n+' posts leídos, '+hits.length+' marcados'+(onlyMe?' (solo los que me nombran)':'')+'.\n'+sum+(out.length?'\n\n'+out.join('\n\n----------\n\n'):'')+(hits.length?'\n\nMARCADOS\n'+hits.join('\n\n'):''));}
   rvout.value='Marcado no quiere decir denunciable: hay que mirarlo.\n\n'+parts.join('\n\n==========\n\n');rvout.style.display='block';rvc.style.display='block';rvst.textContent='Hecho ('+items.length+' blog'+(items.length>1?'s':'')+', '+rvout.value.length+' caracteres). Dale a Copiar y pégamelo en el chat.';rvb.disabled=false;};
 const rbb=$('button',{textContent:'🤖 Análisis de bot (informe en inglés)',style:bstyle});
-const RBALT=/\b(my (?:other|old|new|main|backup|previous|last|first) (?:blog|account|tumblr)s?|alt (?:blog|account)s?|my alts?\b|side ?blogs?|sockpuppets?|longest surviving|password (?:to|for) my\??\s*(?:other )?(?:tumblr|blog|account))/i;
+const RBALT=/\b((?:on|in|to|from) my main\b|my (?:other|old|new|main|backup|previous|last|first) (?:blog|account|tumblr)s?|alt (?:blog|account)s?|my alts?\b|side ?blogs?|sockpuppets?|longest surviving|password (?:to|for) my\??\s*(?:other )?(?:tumblr|blog|account))/i;
 const RBCALL=/\b(dni|do not interact|call[- ]?outs?|report(?:ed|ing|s)?|block(?:ed|ing)?|flagged|expos(?:e|ed|ing)|groomers?|pedo\w*|predators?|abusers?|bots?|spam|spammers?|burners?|ban evasion|block evasion)\b/i;
-const RBTGT=/@[\w-]{3,32}|\bblogs?\b|\baccounts?\b/i;
+const RBTGT=/@[\w-]{3,32}|\b(?:the|said|their|these|those|chain|latest|other) (?:[\w-]+ ){0,4}(?:blogs|accounts?)\b/i;
 const RBSHORT=/^(bit\.ly|tinyurl\.com|t\.co|goo\.gl|ow\.ly|is\.gd|cutt\.ly|rb\.gy|shorturl\.at|tiny\.cc)$/i;
 const rbown=p=>(p.content||[]).filter(b=>b&&b.text).map(b=>b.text).join('\n');
 const rbimgs=p=>{let k=0;const c=x=>(x||[]).forEach(b=>{if(b&&(b.type==='image'||b.type==='video'))k++;});c(p.content);(p.trail||[]).forEach(t=>c(t.content));return k;};
