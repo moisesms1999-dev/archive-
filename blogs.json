@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-d-deny-4dec",
+  "label": "chomorphine-rlp: 5 dic, \"D - DENY. Deny accusation, Deflect\", con las hojas del DARVO",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-d-deny-4dec/index.html"
+  ]
+ },
+ {
   "name": "choco-https-www-tumblr-comthine-chocofinity-super8-4dec",
   "label": "Choco: anon ask \"https:​//www.​tumblr.​com/thine-chocofinity-super/8295611391…\" (4 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -1868,7 +1876,8 @@
    "choco-export-27oct-plus/index.html": [
     326,
     343,
-    358
+    358,
+    384
    ]
   },
   "strict": true,
