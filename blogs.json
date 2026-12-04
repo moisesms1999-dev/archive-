@@ -1721,7 +1721,7 @@
  },
  {
   "name": "chocomegainffinite-export-27oct-plus",
-  "label": "Choco: su blog entero (export gordo + cadena de Dovelytea), todos los posts",
+  "label": "Choco: su blog entero (export gordo + cadena de Dovelytea), sin la morralla",
   "match": "choco|finity|infinit|survivor|choclship",
   "pages": [
    "choco-export-27oct-plus/index.html",
