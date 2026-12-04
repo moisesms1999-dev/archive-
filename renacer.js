@@ -339,7 +339,7 @@ const rvbox=$('div',{style:'background:#2a1a0e;border:1px solid #5a3a1e;border-r
 const rvin=$('input',{value:'proship-froggo',placeholder:'nombre del blog o enlace de un post',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
 const rvme=$('input',{type:'checkbox'});const rvmel=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvme,document.createTextNode(' Solo lo que me nombra'));
 const rvall=$('input',{type:'checkbox',checked:false});const rvalll=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvall,document.createTextNode(' Para el espejo: su bio, sus números y el texto entero de sus posts (y de un post concreto con sus comentarios, si pegas su enlace)'));
-const rvq=$('input',{value:'caleb, vent, suicid, kill yourself, kill himself, kill themselves, kill themself, kys, unalive, rope, 14',placeholder:'buscar palabras (opcional, separadas por comas)',style:'width:100%;box-sizing:border-box;padding:8px;font-size:16px;margin:4px 0'});const rvql=$('div',{style:'font-size:14px;color:#ccc;margin-top:6px'},document.createTextNode('🔍 Buscar palabras en todo el blog (si lo rellenas, solo saca los posts que las llevan, enteros y con sus comentarios):'));
+const rvq=$('input',{value:'caleb',placeholder:'buscar palabras (opcional, separadas por comas)',style:'width:100%;box-sizing:border-box;padding:8px;font-size:16px;margin:4px 0'});const rvql=$('div',{style:'font-size:14px;color:#ccc;margin-top:6px'},document.createTextNode('🔍 Buscar palabras en todo el blog (si lo rellenas, solo saca los posts que las llevan, enteros y con sus comentarios):'));
 const rvst=$('div',{style:'color:#9be59b;min-height:1.2em;margin:6px 0'});
 const rvout=$('textarea',{readOnly:true,style:'width:100%;box-sizing:border-box;height:30vh;font-size:12px;display:none'});
 const rvb=$('button',{textContent:'🔎 Revisar el blog',style:bstyle});
@@ -361,7 +361,7 @@ const rvstrip=h=>String(h||'').replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]+>/g,'
 const rvlinks=p=>{const L=[];const scan=c=>{for(const b of (c||[])){if(!b)continue;if(b.type==='link'&&b.url)L.push(b.url);for(const f of (b.formatting||[]))if(f&&f.type==='link'&&f.url)L.push(f.url);}};scan(p.content);for(const tr of (p.trail||[]))scan(tr.content);return L;};
 const rvdom=u=>{try{const U=new URL(u);let h=U.hostname.replace(/^www\./,'');if(h==='t.umblr.com'){const z=U.searchParams.get('z');if(z)h=new URL(z).hostname.replace(/^www\./,'');}return h;}catch(e){return '?';}};
 const rvwho=tr=>((tr&&tr.blog&&tr.blog.name)||(tr&&tr.broken_blog_name)||'(blog borrado)');
-const rvblk=c=>(c||[]).map(b=>!b?'':b.text?b.text:b.type==='image'?'[imagen]':b.type==='link'?'[enlace '+(b.url||'')+']':b.type==='video'?'[vídeo]':b.type==='audio'?'[audio]':b.type==='poll'?'[encuesta: '+(b.question||'')+']':'').filter(Boolean).join('\n');
+const rvblk=c=>(c||[]).map(b=>!b?'':b.text?b.text:b.type==='image'?'[imagen'+(b.alt_text?': '+b.alt_text:'')+(b.caption?' | pie: '+b.caption:'')+']':b.type==='link'?'[enlace '+(b.url||'')+']':b.type==='video'?'[vídeo]':b.type==='audio'?'[audio]':b.type==='poll'?'[encuesta: '+(b.question||'')+']':'').filter(Boolean).join('\n');
 const rvfull=(p,name)=>{const t=[];for(const tr of (p.trail||[])){const x=rvblk(tr.content);if(x)t.push(rvwho(tr)+': '+x);}const own=rvblk(p.content);if(own)t.push(name+': '+own);
   for(const l of (p.layout||[]))if(l.type==='ask'&&l.attribution&&l.attribution.blog)t.unshift('(ask de '+l.attribution.blog.name+')');
   const L=rvlinks(p);let x=t.join('\n');if(x.length>3000)x=x.slice(0,3000)+'… [cortado]';
@@ -372,7 +372,7 @@ const rvtop=(o,k)=>Object.entries(o).sort((a,b)=>b[1]-a[1]).slice(0,k).map(([x,v
 const rvnotes=async(name,pid)=>{const nl=[];let q='/blog/'+name+'/notes?id='+pid+'&mode=conversation';
   for(let k=0;k<15&&q;k++){const r3=await api(q);const N=r3&&(r3.response||r3);if(!N||!N.notes)break;
     for(const x of N.notes){const tx=rvstrip(x.reply_text||x.added_text||'');const tg=(x.tags||[]).length?' #'+x.tags.join(' #'):'';
-      if(x.type==='like'&&!tx)continue;if(x.type==='posted')continue;nl.push('['+(x.timestamp?new Date(x.timestamp*1000).toISOString().slice(0,16):'')+'] '+x.type+' · '+(x.blog_name||'?')+(x.post_id?' · https://www.tumblr.com/'+x.blog_name+'/'+x.post_id:'')+(tx?'\n  '+tx.replace(/\n/g,'\n  '):'')+tg);}
+      if(x.type==='like'&&!tx)continue;if(x.type==='posted')continue;if(x.type==='reblog'&&!tx&&!(x.tags||[]).length)continue;nl.push('['+(x.timestamp?new Date(x.timestamp*1000).toISOString().slice(0,16):'')+'] '+x.type+' · '+(x.blog_name||'?')+(x.post_id?' · https://www.tumblr.com/'+x.blog_name+'/'+x.post_id:'')+(tx?'\n  '+tx.replace(/\n/g,'\n  '):'')+tg);}
     const bt=N._links&&N._links.next&&N._links.next.query_params&&N._links.next.query_params.before_timestamp;q=bt?'/blog/'+name+'/notes?id='+pid+'&mode=conversation&before_timestamp='+bt:'';await sleep(300);}
   return nl;};
 rvb.onclick=async()=>{const items=rvin.value.split(/[\s,;]+/).map(x=>x.trim().replace(/^@/,'').replace(/^https?:\/\/(www\.)?tumblr\.com\//,'').replace(/^https?:\/\//,'')).filter(Boolean).map(x=>{let m=x.match(/^([\w-]+)\.tumblr\.com\/post\/(\d+)/);if(m)return [m[1],m[2]];m=x.match(/^([\w-]+)(?:\.tumblr\.com)?(?:\/(\d+))?/);return m?[m[1],m[2]||'']:null;}).filter(Boolean);if(!items.length)return;
