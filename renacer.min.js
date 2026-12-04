@@ -336,7 +336,7 @@ bP.onclick=async()=>{const blog=sel.value;const S=PROF&&PROF.sets[+psel.value];i
 pbox.append($('b',{textContent:'🪪 Perfil',style:'color:#ffb066'}),psel,phsel,$('div',{},lT,lB,lA,lH,lC,lP),pnote,bP,pst,plog);box.append(pbox);
 /* Revisar un blog: con tu sesión lee los posts de un blog y saca los que pueden ir contra las normas de Tumblr (o solo los que te nombran), para revisarlos antes de denunciar */
 const rvbox=$('div',{style:'background:#2a1a0e;border:1px solid #5a3a1e;border-radius:12px;padding:10px;margin:0 0 12px'});
-const rvin=$('input',{value:'thatsthewrongwallcraig',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
+const rvin=$('input',{value:'proship-froggo',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
 const rvme=$('input',{type:'checkbox'});const rvmel=$('label',{style:'display:block;margin:4px 0;font-size:15px'},rvme,document.createTextNode(' Solo lo que me nombra'));
 const rvst=$('div',{style:'color:#9be59b;min-height:1.2em;margin:6px 0'});
 const rvout=$('textarea',{readOnly:true,style:'width:100%;box-sizing:border-box;height:30vh;font-size:12px;display:none'});
@@ -355,25 +355,26 @@ const rvtxt=p=>{const t=[];const add=(who,c)=>{for(const b of (c||[]))if(b&&b.te
   add('',p.content);for(const tr of (p.trail||[]))add(((tr.blog||{}).name)||'?',tr.content);if(p.tags&&p.tags.length)t.push('#'+p.tags.join(' #'));
   for(const l of (p.layout||[]))if(l.type==='ask'&&l.attribution&&l.attribution.blog)t.unshift('ask de '+l.attribution.blog.name);return t.join('\n');};
 const rvsnip=(t,re,k)=>{const out=[];let m;const r=new RegExp(re.source,'ig');while((m=r.exec(t))&&out.length<(k||2)){const a=Math.max(0,m.index-90),b=Math.min(t.length,m.index+m[0].length+90);out.push('…'+t.slice(a,b).replace(/\s+/g,' ')+'…');r.lastIndex=Math.max(b,r.lastIndex+1);}return out;};
-rvb.onclick=async()=>{const name=rvin.value.trim().replace(/^@/,'').replace(/^https?:\/\/(www\.)?tumblr\.com\//,'').replace(/^https?:\/\//,'').split(/[\/?.]/)[0];if(!name)return;
-  const onlyMe=rvme.checked;rvb.disabled=true;rvout.style.display='none';rvc.style.display='none';rvst.textContent='Leyendo '+name+'…';
+rvb.onclick=async()=>{const names=rvin.value.split(/[\s,;]+/).map(x=>x.trim().replace(/^@/,'').replace(/^https?:\/\/(www\.)?tumblr\.com\//,'').replace(/^https?:\/\//,'').split(/[\/?.]/)[0]).filter(Boolean);if(!names.length)return;
+  const onlyMe=rvme.checked;rvb.disabled=true;rvout.style.display='none';rvc.style.display='none';const parts=[];
+  for(const name of names){rvst.textContent='Leyendo '+name+'…';
   const hits=[];const cnt={};let n=0,err=null;
   for(let off=0;off<1000;off+=50){const r=await api('/blog/'+name+'/posts?npf=true&reblog_info=true&limit=50&offset='+off);
     if(!r||r.error){err=r;break;}const R=r.response||r;const ps=R.posts||[];if(!ps.length)break;
     for(const p of ps){n++;const t=rvtxt(p);const cats=[];
       for(const [k,re] of RVC){if(re.test(t))cats.push([k,rvsnip(t,re)]);}
       if(RVMIN.test(t)&&RVSEX.test(t))cats.push(['Menores y contenido sexual en el mismo post',rvsnip(t,RVMIN,1).concat(rvsnip(t,RVSEX,1))]);
-      const names=cats.map(c=>c[0]);if(onlyMe?!names.includes('Te nombra'):!names.some(x=>x!=='Te nombra'))continue;
-      names.forEach(x=>cnt[x]=(cnt[x]||0)+1);
+      const nm=cats.map(c=>c[0]);if(onlyMe?!nm.includes('Te nombra'):!nm.some(x=>x!=='Te nombra'))continue;
+      nm.forEach(x=>cnt[x]=(cnt[x]||0)+1);
       const url=p.post_url||p.postUrl||('https://www.tumblr.com/'+name+'/'+(p.id_string||p.idString||p.id));const d=(p.date||'').slice(0,16);
       hits.push('['+d+'] '+url+(p.trail&&p.trail.length?' (reblog)':'')+'\n'+cats.map(c=>'  ⚠ '+c[0]+': '+c[1].join(' | ')).join('\n'));}
-    rvst.textContent='Leídos '+n+' posts, '+hits.length+' marcados…';await sleep(400);if(ps.length<50)break;}
-  if(err&&!n){rvst.textContent='✗ No puedo leer '+name+' con tu sesión: '+why(err)+'. Si te tiene bloqueado, Tumblr no te lo enseña.';rvb.disabled=false;return;}
+    rvst.textContent=name+': leídos '+n+' posts, '+hits.length+' marcados…';await sleep(400);if(ps.length<50)break;}
+  if(err&&!n){parts.push('Blog '+name+': ✗ no puedo leerlo con tu sesión ('+why(err)+'). Si te tiene bloqueado, Tumblr no te lo enseña.');continue;}
   const sum=Object.entries(cnt).map(([k,v])=>'· '+k+': '+v).join('\n');
-  const txt='Blog '+name+': '+n+' posts leídos, '+hits.length+' marcados'+(onlyMe?' (solo los que me nombran)':'')+'. Marcado no quiere decir denunciable: hay que mirarlo.\n'+sum+'\n\n'+hits.join('\n\n');
-  rvout.value=txt;rvout.style.display='block';rvc.style.display='block';rvst.textContent='Hecho: '+n+' posts leídos, '+hits.length+' marcados. Dale a Copiar y pégamelo en el chat.';rvb.disabled=false;};
+  parts.push('Blog '+name+': '+n+' posts leídos, '+hits.length+' marcados'+(onlyMe?' (solo los que me nombran)':'')+'.\n'+sum+'\n\n'+hits.join('\n\n'));}
+  rvout.value='Marcado no quiere decir denunciable: hay que mirarlo.\n\n'+parts.join('\n\n==========\n\n');rvout.style.display='block';rvc.style.display='block';rvst.textContent='Hecho ('+names.length+' blog'+(names.length>1?'s':'')+'). Dale a Copiar y pégamelo en el chat.';rvb.disabled=false;};
 rvc.onclick=async()=>{const ok=await copy(rvout.value);rvst.textContent=ok?'✓ Copiado. Pégalo en el chat.':'No pude copiar: mantén pulsado el texto y cópialo.';};
-rvbox.append($('b',{textContent:'🔎 Revisar un blog',style:'color:#ffb066'}),$('p',{textContent:'Pon el nombre de cualquier blog. Con tu sesión lee sus posts (hasta 1.000) y marca los que pueden ir contra las normas de Tumblr: datos personales, acusaciones graves, animar a hacerse daño, amenazas, pedir que acosen o denuncien en masa, y menores mezclados con contenido sexual. También dice si te nombran. Luego copias el informe y me lo pegas.',style:'font-size:14px;margin:4px 0'}),rvin,rvmel,rvb,rvst,rvout,rvc);box.append(rvbox);
+rvbox.append($('b',{textContent:'🔎 Revisar un blog',style:'color:#ffb066'}),$('p',{textContent:'Pon el nombre de cualquier blog (o varios, separados por comas). Con tu sesión lee sus posts (hasta 1.000) y marca los que pueden ir contra las normas de Tumblr: datos personales, acusaciones graves, animar a hacerse daño, amenazas, pedir que acosen o denuncien en masa, y menores mezclados con contenido sexual. También dice si te nombran. Luego copias el informe y me lo pegas.',style:'font-size:14px;margin:4px 0'}),rvin,rvmel,rvb,rvst,rvout,rvc);box.append(rvbox);
 
 const fupd=()=>{fnote.textContent='Tope: '+CAP+' follows cada 24 horas por blog, contadas hora a hora (no se reinicia a medianoche), el límite de Tumblr. Llevas '+ftoday()+' en '+sel.value+(ftoday()>=CAP?'; puedes seguir otra vez '+fwhen():'')+'. Del 201 en adelante Tumblr dice OK pero no sigue a nadie. Los que ya sigues se saltan solos. Con el blog recién hecho, pon foto y cabecera y publica algo antes de seguir.';};
 fupd();sel.addEventListener('change',fupd);
