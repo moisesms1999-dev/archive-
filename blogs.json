@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-at-this-point-ezra-ask-5dec",
+  "label": "Choco: anon ask \"at this point Ezra delete your entire account…\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-at-this-point-ezra-ask-5dec/index.html"
+  ]
+ },
+ {
   "name": "choco-back-again-with-more-darvo-5dec",
   "label": "Choco: \"Back again with more DARVO, aren't you, Morphine?…\" (5 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
