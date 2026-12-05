@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-how-morphine-fr-looked-trying-to-4dec",
+  "label": "chomorphine-rlp: 4 dic, \"how Morphine fr looked trying to claim the word DARVO belong…\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-how-morphine-fr-looked-trying-to-4dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-creepy-weird-fan-4dec",
   "label": "victimsagainstabusers: 4 dic, ask de infinite-ship-choco \"They as in this creepy weird fan keeps liking my posts??…\", con la respuesta",
   "match": "victim",
@@ -1895,7 +1903,8 @@
     326,
     343,
     358,
-    384
+    384,
+    387
    ]
   },
   "strict": true,
