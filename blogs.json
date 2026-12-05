@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-quiet-kid-ask-5dec",
+  "label": "Choco: anon ask \"You remind me of the quiet kid in front of the class clowns…\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-quiet-kid-ask-5dec/index.html"
+  ]
+ },
+ {
   "name": "choco-what-ezra-did-ask-5dec",
   "label": "Choco: anon ask \"WHAT EZRA DID? I LIVE UNDER A ROCK IT FEELS LIKE\" (5 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",

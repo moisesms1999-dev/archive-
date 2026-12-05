@@ -341,4 +341,5 @@ exclude:
   - "choco-rb-nightmaretour-epilepsy-5dec/media"
   - "choco-actual-legend-ask-5dec/media"
   - "choco-what-ezra-did-ask-5dec/media"
+  - "choco-quiet-kid-ask-5dec/media"
   - "shared.json"
