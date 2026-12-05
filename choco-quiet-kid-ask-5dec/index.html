@@ -6,4 +6,4 @@ const RL=h=>h.replace(/href="([^"]*)"/g,(s,u)=>{const m=u.match(/^https?:\/\/(?:
 async function put(t){try{await navigator.clipboard.writeText(t);return true;}catch(_){try{const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.left='-9999px';document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();return ok;}catch(__){return false;}}}
 document.querySelectorAll('.go').forEach(b=>b.onclick=async()=>{const i=+b.dataset.i;document.getElementById('s'+i).textContent=(await put(RL(P[i]).split('MEDIA/').join(O)))?'Copied':'Failed, tap again';});
 document.getElementById('tg').onclick=async()=>{document.getElementById('tst').textContent=(await put(TAGS))?'Tags copied':'Failed, tap again';};
-</script><script>const TG=[["Anonymous", "Ask", "Infinite-proship-choco", "Choco situation"]];</script></body></html>
+</script><script>const TG=[["Anonymous", "Ask", "Infinite-proship-choco", "Choco situation", "They are also braggarts and loudmouthed Mr Satan fraudster type bored internet troll but alas.", "Noise will be noise."]];</script></body></html>
