@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-creepy-weird-fan-4dec",
+  "label": "victimsagainstabusers: 4 dic, ask de infinite-ship-choco \"They as in this creepy weird fan keeps liking my posts??…\", con la respuesta",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-creepy-weird-fan-4dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-morphine-still-at-his-delusions-5dec",
   "label": "victimsagainstabusers: 5 dic, anon ask \"Morphine is still at his delusions?…\", con la respuesta",
   "match": "victim",
@@ -1856,7 +1864,8 @@
     372,
     373,
     379,
-    385
+    385,
+    386
    ]
   },
   "strict": true,
