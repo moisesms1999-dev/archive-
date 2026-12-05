@@ -1993,7 +1993,7 @@
  },
  {
   "name": "rehacer-choco-civility",
-  "label": "Choco: publicar lo que falta (y rehacer civility una vez)",
+  "label": "Choco: publicar lo que falta (y arreglar una vez la cadena de Gravekandy)",
   "match": "choco|finity|infinit|survivor|choclship",
   "pages": [
    "choco-export-27oct-plus/index.html",
@@ -2003,21 +2003,28 @@
   "top": true,
   "verde": true,
   "rehacer": {
-   "must": "owe anyone civility",
-   "ids": {
+   "v": 2,
+   "del": {
     "infinite-shipper-choco": [
-     "835128345093095425",
-     "835128347151433728"
-    ]
-   },
-   "only": {
-    "choco-export-27oct-plus/index.html": [
-     297,
-     304
+     {
+      "id": "835128380424863744",
+      "parent": "835128377677611008",
+      "must": "serial liar"
+     },
+     {
+      "id": "835128377677611008",
+      "parent": "835128370813616128",
+      "must": "f4ARGyZEHM"
+     },
+     {
+      "id": "835128370813616128",
+      "re": false,
+      "must": "youtu"
+     }
     ]
    }
   },
-  "big": "🟢 PUBLICAR LO QUE FALTA EN CHOCO · y, una sola vez, rehace «Choco doesn't owe anyone civility» con su reblog, sin los comentarios",
+  "big": "🟢 PUBLICAR LO QUE FALTA EN CHOCO · y, una sola vez, arregla la cadena de Gravekandy (walk of shame → bio → Dovelytea → «Morphine is a serial liar»)",
   "quitv": 1
  },
  {
