@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-how-morphine-fr-looks-when-they-4dec",
+  "label": "chomorphine-rlp: 4 dic, \"How Morphine fr looks when they use DARVO and call it DARVO…\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-how-morphine-fr-looks-when-they-4dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-how-morphine-looks-using-a-pedophile-4dec",
   "label": "chomorphine-rlp: 4 dic, \"How Morphine looks using a pedophile tag while being friends…\"",
   "match": "chomorphine",
@@ -2030,7 +2038,8 @@
     398,
     399,
     400,
-    401
+    401,
+    402
    ]
   },
   "strict": true,
