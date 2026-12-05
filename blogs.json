@@ -2067,6 +2067,18 @@
   "quitv": 1
  },
  {
+  "name": "pinned-cadena-gravekandy-5dec",
+  "label": "Choco: la cadena del pinned (Dovelytea 3/3 y «Morphine is a serial liar», como reblog, arriba del todo)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "pinned-cadena-5dec/index.html"
+  ],
+  "strict": true,
+  "top": true,
+  "fija": true,
+  "big": "📌 CADENA DEL PINNED · Dovelytea 3/3 y «Morphine is a serial liar» como reblog, arriba del todo, y fijar el pinned"
+ },
+ {
   "name": "chocomegainffinite-export-27oct-plus",
   "label": "Choco: su blog entero (export gordo + cadena de Dovelytea), sin la morralla",
   "match": "choco|finity|infinit|survivor|choclship",
