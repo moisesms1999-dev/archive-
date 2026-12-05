@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-the-jokes-literally-write-themselves-writing-4dec",
+  "label": "chomorphine-rlp: 4 dic, \"THe jokes literally write themselves writing themselves.\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-the-jokes-literally-write-themselves-writing-4dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-nah-but-lets-be-fr-a-4dec",
   "label": "chomorphine-rlp: 4 dic, \"nah but let’s be fr a minute, Morphine deflecting Choco clai…\"",
   "match": "chomorphine",
@@ -2084,7 +2092,8 @@
     404,
     405,
     406,
-    407
+    407,
+    408
    ]
   },
   "strict": true,
