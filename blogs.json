@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-nah-but-lets-be-fr-a-4dec",
+  "label": "chomorphine-rlp: 4 dic, \"nah but let’s be fr a minute, Morphine deflecting Choco clai…\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-nah-but-lets-be-fr-a-4dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-how-morphine-looks-not-giving-out-4dec",
   "label": "chomorphine-rlp: 4 dic, \"How Morphine looks not giving out his medical credentials or…\"",
   "match": "chomorphine",
@@ -2075,7 +2083,8 @@
     403,
     404,
     405,
-    406
+    406,
+    407
    ]
   },
   "strict": true,
