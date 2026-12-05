@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-how-morphine-looks-using-a-pedophile-4dec",
+  "label": "chomorphine-rlp: 4 dic, \"How Morphine looks using a pedophile tag while being friends…\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-how-morphine-looks-using-a-pedophile-4dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-how-morphine-looks-after-getting-caught-4dec",
   "label": "chomorphine-rlp: 4 dic, \"How Morphine looks after getting caught faking discord messa…\"",
   "match": "chomorphine",
@@ -2021,7 +2029,8 @@
     397,
     398,
     399,
-    400
+    400,
+    401
    ]
   },
   "strict": true,
