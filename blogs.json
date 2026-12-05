@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-how-morphine-looks-when-he-says-4dec",
+  "label": "chomorphine-rlp: 4 dic, \"How Morphine looks when he says Choco is victimsagalnstabuse…\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-how-morphine-looks-when-he-says-4dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-how-morphine-looks-after-claiming-not-4dec",
   "label": "chomorphine-rlp: 4 dic, \"How Morphine looks after claiming not to know pedophiles he'…\"",
   "match": "chomorphine",
@@ -2057,7 +2065,8 @@
     401,
     402,
     403,
-    404
+    404,
+    405
    ]
   },
   "strict": true,
