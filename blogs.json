@@ -1993,17 +1993,12 @@
  },
  {
   "name": "rehacer-choco-civility",
-  "label": "Rehacer: Choco doesn't owe anyone civility + su reblog",
+  "label": "Choco: publicar lo que falta (y rehacer civility una vez)",
   "match": "choco|finity|infinit|survivor|choclship",
   "pages": [
-   "choco-export-27oct-plus/index.html"
+   "choco-export-27oct-plus/index.html",
+   "dove-chain/index.html"
   ],
-  "only": {
-   "choco-export-27oct-plus/index.html": [
-    297,
-    304
-   ]
-  },
   "strict": true,
   "top": true,
   "verde": true,
@@ -2014,9 +2009,16 @@
      "835128345093095425",
      "835128347151433728"
     ]
+   },
+   "only": {
+    "choco-export-27oct-plus/index.html": [
+     297,
+     304
+    ]
    }
   },
-  "big": "🟢 REHACER «Choco doesn't owe anyone civility» + su reblog · borra los viejos con los comentarios y los vuelve a publicar limpios"
+  "big": "🟢 PUBLICAR LO QUE FALTA EN CHOCO · y, una sola vez, rehace «Choco doesn't owe anyone civility» con su reblog, sin los comentarios",
+  "quitv": 1
  },
  {
   "name": "chocomegainffinite-export-27oct-plus",
