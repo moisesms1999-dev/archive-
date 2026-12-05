@@ -1992,6 +1992,33 @@
   ]
  },
  {
+  "name": "rehacer-choco-civility",
+  "label": "Rehacer: Choco doesn't owe anyone civility + su reblog",
+  "match": "choco|finity|infinit|survivor|choclship",
+  "pages": [
+   "choco-export-27oct-plus/index.html"
+  ],
+  "only": {
+   "choco-export-27oct-plus/index.html": [
+    297,
+    304
+   ]
+  },
+  "strict": true,
+  "top": true,
+  "verde": true,
+  "rehacer": {
+   "must": "owe anyone civility",
+   "ids": {
+    "infinite-shipper-choco": [
+     "835128345093095425",
+     "835128347151433728"
+    ]
+   }
+  },
+  "big": "🟢 REHACER «Choco doesn't owe anyone civility» + su reblog · borra los viejos con los comentarios y los vuelve a publicar limpios"
+ },
+ {
   "name": "chocomegainffinite-export-27oct-plus",
   "label": "Choco: su blog entero (export gordo + cadena de Dovelytea), sin la morralla",
   "match": "choco|finity|infinit|survivor|choclship",
