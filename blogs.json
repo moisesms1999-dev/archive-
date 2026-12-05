@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-when-morphine-4dec",
+  "label": "chomorphine-rlp: 4 dic, \"When Morphine.\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-when-morphine-4dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-the-jokes-literally-write-themselves-writing-4dec",
   "label": "chomorphine-rlp: 4 dic, \"THe jokes literally write themselves writing themselves.\"",
   "match": "chomorphine",
@@ -2093,7 +2101,8 @@
     405,
     406,
     407,
-    408
+    408,
+    409
    ]
   },
   "strict": true,
