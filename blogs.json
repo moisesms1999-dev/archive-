@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-back-again-with-more-darvo-5dec",
+  "label": "Choco: \"Back again with more DARVO, aren't you, Morphine?…\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-back-again-with-more-darvo-5dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-when-morphine-4dec",
   "label": "chomorphine-rlp: 4 dic, \"When Morphine.\"",
   "match": "chomorphine",
