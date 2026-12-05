@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-ty-for-doing-something-ask-5dec",
+  "label": "Choco: anon ask \"Ty for actually doing something about predators.\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-ty-for-doing-something-ask-5dec/index.html"
+  ]
+ },
+ {
   "name": "choco-at-this-point-ezra-ask-5dec",
   "label": "Choco: anon ask \"at this point Ezra delete your entire account…\" (5 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
