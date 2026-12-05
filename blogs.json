@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-morphine-still-at-his-delusions-5dec",
+  "label": "victimsagainstabusers: 5 dic, anon ask \"Morphine is still at his delusions?…\", con la respuesta",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-morphine-still-at-his-delusions-5dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-d-deny-4dec",
   "label": "chomorphine-rlp: 5 dic, \"D - DENY. Deny accusation, Deflect\", con las hojas del DARVO",
   "match": "chomorphine",
@@ -1847,7 +1855,8 @@
     370,
     372,
     373,
-    379
+    379,
+    385
    ]
   },
   "strict": true,
