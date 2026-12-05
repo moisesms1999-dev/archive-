@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-how-morphine-fr-looks-copy-and-4dec",
+  "label": "chomorphine-rlp: 4 dic, \"how Morphine fr looks copy and pasting what you say and chan…\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-how-morphine-fr-looks-copy-and-4dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-how-morphine-fr-looks-being-jealous-4dec",
   "label": "chomorphine-rlp: 4 dic, \"how Morphine fr looks being jealous Choco has a “script” tha…\"",
   "match": "chomorphine",
@@ -1940,7 +1948,8 @@
     388,
     389,
     390,
-    391
+    391,
+    392
    ]
   },
   "strict": true,
