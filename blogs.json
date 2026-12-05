@@ -2011,28 +2011,19 @@
   "top": true,
   "verde": true,
   "rehacer": {
-   "v": 2,
+   "v": 3,
    "del": {
     "infinite-shipper-choco": [
      {
-      "id": "835128380424863744",
-      "parent": "835128377677611008",
-      "must": "serial liar"
-     },
-     {
-      "id": "835128377677611008",
-      "parent": "835128370813616128",
-      "must": "f4ARGyZEHM"
-     },
-     {
-      "id": "835128370813616128",
+      "id": "835141057451851776",
+      "keep": "835128092472311809",
       "re": false,
-      "must": "youtu"
+      "must": "coinedbank/829762506857807872"
      }
     ]
    }
   },
-  "big": "🟢 PUBLICAR LO QUE FALTA EN CHOCO · y, una sola vez, arregla la cadena de Gravekandy (walk of shame → bio → Dovelytea → «Morphine is a serial liar»)",
+  "big": "🟢 PUBLICAR LO QUE FALTA EN CHOCO · y, una sola vez, quita el post de coinedbank que salió repetido",
   "quitv": 1
  },
  {
