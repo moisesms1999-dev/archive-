@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-how-morphine-will-deflect-stealing-this-4dec",
+  "label": "chomorphine-rlp: 4 dic, \"how Morphine will deflect stealing this meme format from Cho…\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-how-morphine-will-deflect-stealing-this-4dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-how-morphine-fr-looks-pretending-not-4dec",
   "label": "chomorphine-rlp: 4 dic, \"how Morphine fr looks pretending not to send asks to @Victim…\"",
   "match": "chomorphine",
@@ -1913,7 +1921,8 @@
     358,
     384,
     387,
-    388
+    388,
+    389
    ]
   },
   "strict": true,
