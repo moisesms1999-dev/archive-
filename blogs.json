@@ -2011,11 +2011,11 @@
   "top": true,
   "verde": true,
   "rehacer": {
-   "v": 3,
+   "v": 4,
    "del": {
     "infinite-shipper-choco": [
      {
-      "id": "835141057451851776",
+      "id": "835141866629529600",
       "keep": "835128092472311809",
       "re": false,
       "must": "coinedbank/829762506857807872"
@@ -2023,7 +2023,7 @@
     ]
    }
   },
-  "big": "🟢 PUBLICAR LO QUE FALTA EN CHOCO · y, una sola vez, quita el post de coinedbank que salió repetido",
+  "big": "🟢 PUBLICAR LO QUE FALTA EN CHOCO · y, una sola vez, quita la 2ª copia repetida del post de coinedbank",
   "quitv": 1
  },
  {
