@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-how-morphine-fr-looks-pretending-not-4dec",
+  "label": "chomorphine-rlp: 4 dic, \"how Morphine fr looks pretending not to send asks to @Victim…\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-how-morphine-fr-looks-pretending-not-4dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-how-morphine-fr-looked-trying-to-4dec",
   "label": "chomorphine-rlp: 4 dic, \"how Morphine fr looked trying to claim the word DARVO belong…\"",
   "match": "chomorphine",
@@ -1904,7 +1912,8 @@
     343,
     358,
     384,
-    387
+    387,
+    388
    ]
   },
   "strict": true,
