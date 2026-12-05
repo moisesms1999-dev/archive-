@@ -1,5 +1,21 @@
 [
  {
+  "name": "choco-what-ezra-did-ask-5dec",
+  "label": "Choco: anon ask \"WHAT EZRA DID? I LIVE UNDER A ROCK IT FEELS LIKE\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-what-ezra-did-ask-5dec/index.html"
+  ]
+ },
+ {
+  "name": "choco-actual-legend-ask-5dec",
+  "label": "Choco: anon ask \"Ur an actual legend.\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-actual-legend-ask-5dec/index.html"
+  ]
+ },
+ {
   "name": "choco-rb-nightmaretour-epilepsy-5dec",
   "label": "Choco: reblog of nightmaretour \"accommodations for people with epilepsy…\" (5 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
