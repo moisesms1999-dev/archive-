@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-tagging-anon-youre-so-right-bestie-5dec",
+  "label": "Choco: \"Tagging anon you're so right bestie.\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-tagging-anon-youre-so-right-bestie-5dec/index.html"
+  ]
+ },
+ {
   "name": "choco-quiet-kid-ask-5dec",
   "label": "Choco: anon ask \"You remind me of the quiet kid in front of the class clowns…\" (5 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
