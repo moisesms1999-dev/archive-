@@ -1,5 +1,13 @@
 [
  {
+  "name": "chomorphine-rlp-how-morphine-looks-claiming-choco-not-4dec",
+  "label": "chomorphine-rlp: 4 dic, \"how Morphine looks claiming Choco not to be epileptic while…\"",
+  "match": "chomorphine",
+  "pages": [
+   "chomorphine-rlp-how-morphine-looks-claiming-choco-not-4dec/index.html"
+  ]
+ },
+ {
   "name": "chomorphine-rlp-how-morphine-will-deflect-stealing-this-4dec",
   "label": "chomorphine-rlp: 4 dic, \"how Morphine will deflect stealing this meme format from Cho…\"",
   "match": "chomorphine",
@@ -1922,7 +1930,8 @@
     384,
     387,
     388,
-    389
+    389,
+    390
    ]
   },
   "strict": true,
