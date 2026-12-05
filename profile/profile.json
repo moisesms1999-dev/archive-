@@ -30,10 +30,21 @@
     "avatar_shape": "circle"
    },
    "pinned": {
-    "id": "835021334953213952",
+    "id": "834731089023172608",
     "page": "choco-export-27oct-plus/index.html",
-    "i": 376,
-    "whole": "chocomegainffinite-export-27oct-plus"
+    "i": 335,
+    "whole": "chocomegainffinite-export-27oct-plus",
+    "alt": [
+     {
+      "id": "834727200381157376",
+      "key": "dove-chain/index.html#2"
+     },
+     {
+      "id": "834727131622866944",
+      "key": "dove-chain/index.html#1"
+     }
+    ],
+    "about": "El pinned es el final de la cadena de Gravekandy: walk of shame → bio → Dovelytea 1/3, 2/3, 3/3 → \"Morphine is a serial liar\". Si el último aún no está, el anterior de la cadena."
    },
    "avatars": [
     {
