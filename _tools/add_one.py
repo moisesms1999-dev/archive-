@@ -15,7 +15,7 @@ if p.get('trail'):
     RB=(tb,tid,t['content'])
 tags=[t.replace('\\','') for t in p['tags']]
 dt=datetime.strptime(p['date'],'%Y-%m-%d %H:%M:%S GMT')+timedelta(hours=1)
-first=' '.join(next(b['text'] for b in p['content'] if b['type']=='text' and b['text'].strip() and not b['text'].strip().startswith('Anonymous asked')).split())
+first=' '.join(next((b['text'] for b in p['content']+[x for t in (p.get('trail') or [])[-1:] for x in t['content']] if b['type']=='text' and b['text'].strip() and not b['text'].strip().startswith('Anonymous asked')),'').split())
 _att=([l for l in p['layout'] if l['type']=='ask'] or [{}])[0].get('attribution');_who=((_att or {}).get('blog') or {}).get('name') or 'Anonymous'
 lab=(_who+' asked: ' if isask else '')+first
 if RB: lab='Reblog: '+first

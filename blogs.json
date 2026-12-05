@@ -1,5 +1,29 @@
 [
  {
+  "name": "choco-rb-nightmaretour-epilepsy-5dec",
+  "label": "Choco: reblog of nightmaretour \"accommodations for people with epilepsy…\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-rb-nightmaretour-epilepsy-5dec/index.html"
+  ]
+ },
+ {
+  "name": "choco-rb-kunaigirl-eyestrain-5dec",
+  "label": "Choco: reblog of kunaigirl, the guide to what counts as eyestrain (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-rb-kunaigirl-eyestrain-5dec/index.html"
+  ]
+ },
+ {
+  "name": "choco-rb-grey-worlds-epileptic-5dec",
+  "label": "Choco: reblog of grey-worlds \"So my best friend and I are both epileptic…\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-rb-grey-worlds-epileptic-5dec/index.html"
+  ]
+ },
+ {
   "name": "choco-remember-impersonate-5dec",
   "label": "Choco: reblog \"Remember they've gone as far as to impersonate fellow epileptic people…\" (5 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
