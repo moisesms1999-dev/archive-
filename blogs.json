@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-remember-impersonate-5dec",
+  "label": "Choco: reblog \"Remember they've gone as far as to impersonate fellow epileptic people…\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-remember-impersonate-5dec/index.html"
+  ]
+ },
+ {
   "name": "choco-ty-for-doing-something-ask-5dec",
   "label": "Choco: anon ask \"Ty for actually doing something about predators.\" (5 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",

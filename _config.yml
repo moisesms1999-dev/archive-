@@ -335,4 +335,5 @@ exclude:
   - "choco-back-again-with-more-darvo-5dec/media"
   - "choco-at-this-point-ezra-ask-5dec/media"
   - "choco-ty-for-doing-something-ask-5dec/media"
+  - "choco-remember-impersonate-5dec/media"
   - "shared.json"
