@@ -2056,7 +2056,6 @@
     372,
     373,
     379,
-    384,
     385
    ]
   },
@@ -2086,31 +2085,7 @@
    "choco-export-27oct-plus/index.html": [
     326,
     343,
-    358,
-    386,
-    387,
-    388,
-    389,
-    390,
-    391,
-    392,
-    393,
-    394,
-    395,
-    396,
-    397,
-    398,
-    399,
-    400,
-    401,
-    402,
-    403,
-    404,
-    405,
-    406,
-    407,
-    408,
-    409
+    358
    ]
   },
   "strict": true,
@@ -2901,5 +2876,79 @@
    "antichoco-from-gimmick/index.html"
   ],
   "strict": true
+ },
+ {
+  "name": "reserva-choco-burner",
+  "label": "Reserva Choco: la respuesta a la burner",
+  "match": "choco|finity|infinit|survivor|choclship",
+  "pages": [
+   "choco-export-27oct-plus/index.html"
+  ],
+  "only": {
+   "choco-export-27oct-plus/index.html": [
+    410
+   ]
+  },
+  "strict": true,
+  "top": true,
+  "reserva": true,
+  "big": "🗄️ RESERVA · CHOCO · solo si vuelve la burner (1 post)"
+ },
+ {
+  "name": "reserva-chomorphine-burner",
+  "label": "Reserva chomorphine: el blog espejo de la burner",
+  "match": "chomorphine",
+  "pages": [
+   "choco-export-27oct-plus/index.html"
+  ],
+  "only": {
+   "choco-export-27oct-plus/index.html": [
+    386,
+    387,
+    388,
+    389,
+    390,
+    391,
+    392,
+    393,
+    394,
+    395,
+    396,
+    397,
+    398,
+    399,
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409
+   ]
+  },
+  "strict": true,
+  "top": true,
+  "reserva": true,
+  "big": "🗄️ RESERVA · CHOMORPHINE · solo si vuelve la burner (24 posts)"
+ },
+ {
+  "name": "reserva-victims-burner",
+  "label": "Reserva victims: lo de Morphine",
+  "match": "victim",
+  "pages": [
+   "choco-export-27oct-plus/index.html"
+  ],
+  "only": {
+   "choco-export-27oct-plus/index.html": [
+    384
+   ]
+  },
+  "strict": true,
+  "top": true,
+  "reserva": true,
+  "big": "🗄️ RESERVA · VICTIMS · solo si vuelve la burner (1 post)"
  }
 ]
