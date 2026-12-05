@@ -16,7 +16,7 @@ function relink(h,blog){const T=(LK&&LK.t)||{},M=(LS.get('rnc_links',{})[blog])|
   const out=h.replace(/href="([^"]*)"/g,(s,u)=>{const m=u.replace(/&amp;/g,'&').match(TRX);if(!m)return s;const id=m[3],x=T[id]||{},c=M[id]||sibCopy(id,blog);
     const lc=liveCopy(id);const to=x.own===false?(x.wb||c||lc):(c||lc||x.wb);if(!to||to===u)return s;n++;PR.push([u,to]);return 'href="'+to.replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'"';});
   let o2=out.replace(/href="([^"]*)"/g,(s,u)=>{const v=u.replace(/&amp;/g,'&');if(TRX.test(v))return s;const r=v.match(/^https?:\/\/(?:www\.)?(?:tumblr\.com\/(?:blog\/view\/)?([\w-]+)|([\w-]+)\.tumblr\.com)\/?$/);if(!r)return s;const nb=liveRoot(r[1]||r[2]);if(!nb)return s;n++;const to='https://www.tumblr.com/'+nb;PR.push([u,to]);return 'href="'+to+'"';});
-  PR.forEach(p=>{o2=o2.split('>'+p[0]+'</a>').join('>'+p[1]+'</a>');});
+  PR.forEach(p=>{o2=o2.split('>'+p[0]+'</a>').join('>'+p[1]+'</a>');const ob=(p[0].match(/tumblr\.com\/(?:blog\/view\/)?([\w-]+)\//)||[])[1],nb=(p[1].match(/tumblr\.com\/(?:blog\/view\/)?([\w-]+)\//)||[])[1];if(ob&&nb&&ob!==nb){const hr='href="'+p[1].replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'"';o2=o2.split(hr).map((seg,k)=>k===0?seg:seg.replace(new RegExp('^([^>]*>)((?:Post|Reblog) by @)'+ob.replace(/-/g,'\\-')+'( · )'),'$1$2'+nb+'$3')).join(hr);}});
   return {html:o2,n:n};}
 const RBQ=[];const HOLDK=new Set();
 function remember(blog,key,url){const ids=((LK&&LK.k)||{})[key]||[];if(!ids.length)return 0;const all=LS.get('rnc_links',{});all[blog]=all[blog]||{};ids.forEach(x=>{all[blog][x]=url;});LS.set('rnc_links',all);{const T=LS.get('rnc_links_ts',{})||{};if(!T[blog]||Date.now()-T[blog]>6e5){T[blog]=Date.now();LS.set('rnc_links_ts',T);}}
