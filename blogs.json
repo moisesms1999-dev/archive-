@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-anti-rq-follow-ask-5dec",
+  "label": "Choco: anon ask \"CAN A ANTI RQ FOLLOW U ?\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-anti-rq-follow-ask-5dec/index.html"
+  ]
+ },
+ {
   "name": "choco-tagging-anon-youre-so-right-bestie-5dec",
   "label": "Choco: \"Tagging anon you're so right bestie.\" (5 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
