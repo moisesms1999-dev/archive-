@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-the-fact-a-proshipper-is-more-5dec",
+  "label": "Choco: anon ask \"THE FACT A PROSHIPPER IS MORE LIKELY TO HELP VICTIMS THAN AN…\" (5 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-the-fact-a-proshipper-is-more-5dec/index.html"
+  ]
+ },
+ {
   "name": "choco-anti-rq-follow-ask-5dec",
   "label": "Choco: anon ask \"CAN A ANTI RQ FOLLOW U ?\" (5 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
