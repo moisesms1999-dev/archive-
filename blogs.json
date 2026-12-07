@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-bitch-dont-even-7dec",
+  "label": "Choco: anon ask \"BITCH DON'T EVEN.\" (7 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-bitch-dont-even-7dec/index.html"
+  ]
+ },
+ {
   "name": "choco-mayday-laughing-stock-7dec",
   "label": "Choco: anon ask \"this nobody is in hot water with big content creators now…\" (Mayday) (7 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
