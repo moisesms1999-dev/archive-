@@ -1,5 +1,21 @@
 [
  {
+  "name": "choco-mayday-laughing-stock-7dec",
+  "label": "Choco: anon ask \"this nobody is in hot water with big content creators now…\" (Mayday) (7 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-mayday-laughing-stock-7dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-revenge-porn-lizzie-7dec",
+  "label": "victimagaiinstabusers: 7 dic, anon ask \"The user would later go on to say only one of those applied…\" (antiproship-lizzie, revenge porn)",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-revenge-porn-lizzie-7dec/index.html"
+  ]
+ },
+ {
   "name": "choco-the-fact-a-proshipper-is-more-5dec",
   "label": "Choco: anon ask \"THE FACT A PROSHIPPER IS MORE LIKELY TO HELP VICTIMS THAN AN…\" (5 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2191,7 +2207,8 @@
     372,
     373,
     379,
-    385
+    385,
+    423
    ]
   },
   "strict": true,
