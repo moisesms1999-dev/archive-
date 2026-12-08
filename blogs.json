@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-theyre-still-on-that-hello-victims-8dec",
+  "label": "victimsagainstabuserss: 8 dic, anon ask \"They're still on that?\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-theyre-still-on-that-hello-victims-8dec/index.html"
+  ]
+ },
+ {
   "name": "choco-celestialgluttony-crying-like-you-didnt-win-8dec",
   "label": "Choco: anon ask \"Celestialgluttony crying like you didn't win the DMCA situat…\" (8 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2281,7 +2289,8 @@
     379,
     385,
     423,
-    428
+    428,
+    434
    ]
   },
   "strict": true,
