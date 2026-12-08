@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-kyo-mie-clout-chaser-ask-8dec",
+  "label": "Choco: anon ask \"Still missing some clout chaser 🤣 also thank you very much…\" (kyo-mie) (8 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-kyo-mie-clout-chaser-ask-8dec/index.html"
+  ]
+ },
+ {
   "name": "choco-i-am-so-normal-guys-7dec",
   "label": "Choco: \"I am so normal guys :3\" (7 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
