@@ -5782,7 +5782,7 @@
    ]
   },
   {
-   "label": "victimsagainstabuserss · REPUBLICAR CORREGIDO el ask \"Antiship adults use a 14 year old girl…\" (sale como ask nuevo; luego borras el viejo)",
+   "label": "victimsagainstabuserss · REPUBLICAR CORREGIDO el ask \"Antiship adults use a 14 year old girl…\": publica el nuevo con su fecha y sus tags y BORRA el viejo",
    "blog": "victimsagainstabuserss",
    "id": "835465529597804544",
    "reask": {
@@ -5808,7 +5808,10 @@
     "tags": [
      "Infinite-proship-choco",
      "Antibraincells"
-    ]
+    ],
+    "ts": 1796762017,
+    "iso": "2026-12-08T20:33:37.000Z",
+    "date": "2026-12-08 20:33:37 GMT"
    }
   }
  ]
