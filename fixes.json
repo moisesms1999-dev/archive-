@@ -5778,75 +5778,310 @@
    ]
   },
   {
-   "label": "infinite-shippity-choco · \"Okay, I'm going to have fun…\" (8 dic): mete TODO lo que faltaba de su post (44 citas nuevas con su respuesta) + las 8 erratas",
+   "label": "infinite-shippity-choco · \"Okay, I'm going to have fun…\" (8 dic): enlaces dentro de palabras, tus respuestas en grande, negritas, el párrafo de badantitakes y el enlace en Projection",
    "blog": "infinite-shippity-choco",
    "id": "835440924619325440",
-   "edits": [
+   "rep": [
     [
-     "glorification,  sexualization",
-     "glorification, sexualization"
-    ],
-    [
-     "your side has s long history",
-     "your side has a long history"
-    ],
-    [
-     "Three capitalized denialsa and",
-     "Three capitalized denials and"
-    ],
-    [
-     "stereotype in people like you\n\nThe racism",
-     "stereotype in people like you.\n\nThe racism"
-    ],
-    [
-     "Their excuse I'd followed immediately",
-     "Their excuse is followed immediately"
-    ],
-    [
-     "- no need I am more Educated",
-     "- No need, I am more Educated"
-    ],
-    [
-     "I already respect victims, Hint:",
-     "I already respect victims. Hint:"
-    ],
-    [
-     "tangible harm society already does, ",
-     "tangible harm society already does."
-    ]
-   ],
-   "ins": [
-    [
-     "That is the side confusedgolden speaks for",
+     "Confusedgolden's reply runs for pages, sources almost nothing, and denies on behalf of the anti side every act that side has been recorded committing",
      [
       {
        "type": "text",
-       "text": "\"That person is big in the prononcon community, and is also known for harassment and harm attempts.\""
-      },
-      {
-       "type": "text",
-       "text": "\"Known\" by whom, where, with what link? A filthy accusation tossed into the opening lines with nothing underneath it, coming from a community whose own harm attempts have page numbers: creators pushed into hospital by suicide baiting (Aburime, 3.3), a fan artist stalked offline (TWC, 2022), CSAM mailed to fans (Drouin). Your side's harm attempts sit in university libraries. Your accusation is one lazy, unsourced sentence."
-      },
-      {
-       "type": "text",
-       "text": "\"No, this won't be exhaustive but it's still more than OP gave; I don't have twelve hours to dedicate to debunking Every. Single. Thing.\""
-      },
-      {
-       "type": "text",
-       "text": "You had the time to write pages and no time to open a single study. \"More than OP gave\" is a pathetic boast from a reply whose evidence is a tag, a pile of \"this, this, this\" and the phrase \"I haven't seen that\". Counting your own words is all that is left when there are no sources to count."
-      },
-      {
-       "type": "text",
-       "text": "\"I will NOT be sending you to google shits without forewarning (prononcons do this).\""
-      },
-      {
-       "type": "text",
-       "text": "A cheap promise, broken by your own reply, which tells readers there are \"lots of accounts for anyone to find if they want to look more\" and that therapy is somewhere \"around your area\". That is sending people to go look, with extra smugness. Every claim against your community here comes with an address a stranger can open."
+       "text": "Confusedgolden's reply runs for pages, sources almost nothing, and denies on behalf of the anti side every act that side has been recorded committing",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "The line being answered compared how each side treats mental health",
+     "What researchers and press have documented antis doing, with the place to check each one, is:",
+     [
+      {
+       "type": "text",
+       "text": "What researchers and press have documented antis doing, with the place to check each one, is:",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Sending CSAM to other fans, along with blackmail, stalking, doxxing and death threats, and abusing the cast and crew of the show. The researcher who documented it was then harassed by antis herself (Drouin, doctoral dissertation, Bowling Green State University, 2021, https://scholarworks.bgsu.edu/eng_diss/98).",
+     [
+      {
+       "type": "text",
+       "text": "Sending CSAM to other fans, along with blackmail, stalking, doxxing and death threats, and abusing the cast and crew of the show. The researcher who documented it was then harassed by antis herself (Drouin, doctoral dissertation, Bowling Green State University, 2021).",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://scholarworks.bgsu.edu/eng_diss/98",
+         "start": 199,
+         "end": 266
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Flooding the inboxes of pro-shippers and AO3 volunteers with gore, violent pornography and pedophilic images, and hijacking AO3 tags so that shock content shows up under a ship's name (Urbańczyk, Przegląd Kulturoznawczy no. 3 (53), 2022, https://doi.org/10.4467/20843860PK.22.027.16616).",
+     [
+      {
+       "type": "text",
+       "text": "Flooding the inboxes of pro-shippers and AO3 volunteers with gore, violent pornography and pedophilic images, and hijacking AO3 tags so that shock content shows up under a ship's name (Urbańczyk, Przegląd Kulturoznawczy no. 3 (53), 2022).",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://doi.org/10.4467/20843860PK.22.027.16616",
+         "start": 185,
+         "end": 236
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Telling sexual assault victims that their assault was deserved (Aburime, Transformative Works and Cultures no. 36, 2021, section 3.2, https://doi.org/10.3983/twc.2021.2147).",
+     [
+      {
+       "type": "text",
+       "text": "Telling sexual assault victims that their assault was deserved (Aburime, Transformative Works and Cultures no. 36, 2021, section 3.2).",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://doi.org/10.3983/twc.2021.2147",
+         "start": 64,
+         "end": 132
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Group harassment, doxxing and public shaming used as a policing method (Rosenberg, Electronic Literature Organization conference, 2021, https://elmcip.net/node/16301).",
+     [
+      {
+       "type": "text",
+       "text": "Group harassment, doxxing and public shaming used as a policing method (Rosenberg, Electronic Literature Organization conference, 2021).",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://elmcip.net/node/16301",
+         "start": 72,
+         "end": 134
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "A fan artist stalked offline by anti-shippers over a ship (Transformative Works and Cultures editorial, 2022, section 3.1, https://doi.org/10.3983/twc.2022.2277).",
+     [
+      {
+       "type": "text",
+       "text": "A fan artist stalked offline by anti-shippers over a ship (Transformative Works and Cultures editorial, 2022, section 3.1).",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://doi.org/10.3983/twc.2022.2277",
+         "start": 59,
+         "end": 121
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Death threats to a voice actor and their family over a shipping question (GeekDad, 2018, https://geekdad.com/2018/10/toxic-fandom-when-criticism-and-entitlement-go-too-far).",
+     [
+      {
+       "type": "text",
+       "text": "Death threats to a voice actor and their family over a shipping question (GeekDad, 2018).",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://geekdad.com/2018/10/toxic-fandom-when-criticism-and-entitlement-go-too-far",
+         "start": 74,
+         "end": 87
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Harassment justified by constant references to pedophilia, from an in-group versus out-group position (Stone, MA thesis in forensic psychology, John Jay College CUNY, 2023, https://academicworks.cuny.edu/jj_etds/297).",
+     [
+      {
+       "type": "text",
+       "text": "Harassment justified by constant references to pedophilia, from an in-group versus out-group position (Stone, MA thesis in forensic psychology, John Jay College CUNY, 2023).",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://academicworks.cuny.edu/jj_etds/297",
+         "start": 103,
+         "end": 171
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Distributing CSAM is a federal felony (18 U.S.C. § 2252A, https://www.law.cornell.edu/uscode/text/18/2252A). Unsolicited \"pornography\" is classed as online sexual abuse (Women's Media Center, https://womensmediacenter.com/speech-project/online-abuse-101). The largest contingent of the anti movement is in its early to mid teens ",
+     [
+      {
+       "type": "text",
+       "text": "Distributing CSAM is a federal felony (18 U.S.C. § 2252A). Unsolicited \"pornography\" is classed as online sexual abuse (Women's Media Center). The largest contingent of the anti movement is in its early to mid teens ",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://womensmediacenter.com/speech-project/online-abuse-101",
+         "start": 120,
+         "end": 140
+        },
+        {
+         "type": "link",
+         "url": "https://www.law.cornell.edu/uscode/text/18/2252A",
+         "start": 39,
+         "end": 56
+        },
+        {
+         "type": "link",
+         "url": "https://en.wikipedia.org/wiki/Shipping_discourse",
+         "start": 197,
+         "end": 215
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "(https://en.wikipedia.org/wiki/Shipping_discourse), and Aburime's article concludes that the ideology has pushed harmful, obsessive and dangerous behavior onto its own members, minors first.",
+     [
+      {
+       "type": "text",
+       "text": "And Aburime's article concludes that the ideology has pushed harmful, obsessive and dangerous behavior onto its own members, minors first.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "That is the side confusedgolden speaks for. Now the reply.",
+     [
+      {
+       "type": "text",
+       "text": "That is the side confusedgolden speaks for. Now the reply.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Correction, I am known in the community for CALLING OUT predators in BOTH communities and surviving Harassment and harm attempts, don't even try me your digital footprints are beyond horrendous.",
+     [
+      {
+       "type": "text",
+       "text": "Correction, I am known in the community for CALLING OUT predators in BOTH communities and surviving Harassment and harm attempts, don't even try me your digital footprints are beyond horrendous.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Your pitiful excuses coming from a community whose own harm attempts have page numbers: creators pushed into hospital by suicide baiting (Aburime, 3.3), a fan artist stalked offline (TWC, 2022), CSAM mailed to fans (Drouin). Your side's harm attempts sit in university libraries. Your babbling is one lazy fucking confession.",
+     [
+      {
+       "type": "text",
+       "text": "Your pitiful excuses coming from a community whose own harm attempts have page numbers: creators pushed into hospital by suicide baiting (Aburime, 3.3), a fan artist stalked offline (TWC, 2022), CSAM mailed to fans (Drouin). Your side's harm attempts sit in university libraries. Your babbling is one lazy fucking confession.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "No. That's not more than what i (op) gave, you didn't debunk, Any, Single, Thing. And it's going to get worse for you this time.",
+     [
+      {
+       "type": "text",
+       "text": "No. That's not more than what i (op) gave, you didn't debunk, Any, Single, Thing. And it's going to get worse for you this time.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "You had the time to write pages and no time to open a single study. \"More than OP gave\" is a pathetic boast from a reply whose evidence is a tag, a pile of \"this, this, this\" about blogs rambling and the phrase \"I haven't seen that\". Counting your own words is all that is left when there are no sources to count.",
+     [
+      {
+       "type": "text",
+       "text": "You had the time to write pages and no time to open a single study. \"More than OP gave\" is a pathetic boast from a reply whose evidence is a tag, a pile of \"this, this, this\" about blogs rambling and the phrase \"I haven't seen that\". Counting your own words is all that is left when there are no sources to count.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "A cheap promise broken by your own reply which tells readers there are \"lots of accounts for anyone to find if they want to look more\" and that therapy is somewhere \"around your area\". That is sending people to go look with extra smugness. Every claim against your community here comes with an address a stranger can open.",
+     [
+      {
+       "type": "text",
+       "text": "A cheap promise broken by your own reply which tells readers there are \"lots of accounts for anyone to find if they want to look more\" and that therapy is somewhere \"around your area\". That is sending people to go look with extra smugness. Every claim against your community here comes with an address a stranger can open.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "A slur coined for the occasion. Research uses \"anti-shipper\", and the journal that defined the word explains why it stays welded to \"harassment\": those spaces earned a reputation for doing harm (https://doi.org/10.3983/twc.2022.2277). One side gets a made-up insult that fits the person who coined it.",
+     [
+      {
+       "type": "text",
+       "text": "A slur coined for the occasion. Research uses \"anti-shipper\", and the journal that defined the word explains why it stays welded to \"harassment\": those spaces earned a reputation for doing harm. One side gets a made-up insult that fits the person who coined it.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://doi.org/10.3983/twc.2022.2277",
+         "start": 66,
+         "end": 99
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Personal observation, plus statements its own author labels alleged. The same reply demands peer review from everybody else, which is really funny.",
+     [
+      {
+       "type": "text",
+       "text": "Personal observation, plus statements its own author labels alleged. The same reply demands peer review from everybody else, which is really funny.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Sounds like calling 'Nazi' again.\" - If the shoe fits keep it on.",
+     [
+      {
+       "type": "text",
+       "text": "\"Sounds like calling 'Nazi' again.\""
+      },
+      {
+       "type": "text",
+       "text": "If the shoe fits keep it on.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "The line being answered compared how each side treats mental health. The word Nazi appears only in confusedgolden's response to it, and with how many antishippers regurgitate slurs like Degenerate, Godwin's law is peeking out to play.",
+     [
+      {
+       "type": "text",
+       "text": "The line being answered compared how each side treats mental health. The word Nazi appears only in confusedgolden's response to it, and with how many antishippers regurgitate slurs like Degenerate, Godwin's law is peeking out to play.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Very 'we're just victims! We're ostracised and oppressed because of you Nazi antis taking over everything!'\" What happened to that respectful framing of victims you claimed? Oh wait, I forgot it DOESN'T EXIST and your idea of respect is telling children to DIE.",
      [
       {
        "type": "text",
@@ -5854,12 +6089,113 @@
       },
       {
        "type": "text",
-       "text": "Nobody wrote that sentence. You invented it, put it in a whiny voice and mocked it, four lines into a reply that later claims to advocate for victims. The real line was about which mental disorders your side finds acceptable, and you had no answer for it, so you did an impression of a victim crying. Academic coverage already describes your movement's habit of pathologizing people (https://en.wikipedia.org/wiki/Shipping_discourse). You performed it on cue."
+       "text": "What happened to that respectful framing of victims you claimed? Oh wait, I forgot it DOESN'T EXIST and your idea of respect is telling children to DIE.",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "AO3 runs a mandatory rating and Archive Warning system",
+     "The real line was about which mental disorders your side finds acceptable, and you had no answer for it, so you did an impression of a victim crying.",
+     [
+      {
+       "type": "text",
+       "text": "The real line was about which mental disorders your side finds acceptable, and you had no answer for it, so you did an impression of a victim crying.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Academic coverage already describes your movement's habit of pathologizing people (https://en.wikipedia.org/wiki/Shipping_discourse). You performed it on cue.",
+     [
+      {
+       "type": "text",
+       "text": "Academic coverage already describes your movement's habit of pathologizing people. You performed it on cue.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://en.wikipedia.org/wiki/Shipping_discourse",
+         "start": 0,
+         "end": 17
+        },
+        {
+         "type": "bold",
+         "start": 83,
+         "end": 107
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "No. The ISSUE with Antibraincells is the fetishization, normalization, glorification, sexualization and romanticization of ABUSE VICTIMS.",
+     [
+      {
+       "type": "text",
+       "text": "No. The ISSUE with Antibraincells is the fetishization, normalization, glorification, sexualization and romanticization of ABUSE VICTIMS.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "That's the difference, your cult thinks of them as concepts, not people, and you EXPLOIT them using all five against REAL PEOPLE.",
+     [
+      {
+       "type": "text",
+       "text": "That's the difference, your cult thinks of them as concepts, not people, and you EXPLOIT them using all five against REAL PEOPLE.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Also. Ferguson and Hartley's 2022 meta-analysis found no association between nonviolent pornography and sexual aggression, and for violent pornography only a weak correlation that could not separate cause from pre-existing preference (https://pubmed.ncbi.nlm.nih.gov/32691692/). The APA's 2020 resolution found insufficient evidence for a causal link between violent games and violent behavior (https://www.apa.org/news/press/releases/2020/03/violent-video-games-behavior). Meanwhile the side making the accusation is the one on record distributing the real thing: child pornography sent to fans (Drouin), violent pornography and pedophilic images dumped in inboxes (Urbańczyk). Fiction gets five nouns. Actual sexual material forced on actual people gets silence and complicity.",
+     [
+      {
+       "type": "text",
+       "text": "Also. Ferguson and Hartley's 2022 meta-analysis found no association between nonviolent pornography and sexual aggression, and for violent pornography only a weak correlation that could not separate cause from pre-existing preference. The APA's 2020 resolution found insufficient evidence for a causal link between violent games and violent behavior. Meanwhile the side making the accusation is the one on record distributing the real thing: child pornography sent to fans (Drouin), violent pornography and pedophilic images dumped in inboxes (Urbańczyk). Fiction gets five nouns. Actual sexual material forced on actual people gets silence and complicity.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://www.apa.org/news/press/releases/2020/03/violent-video-games-behavior",
+         "start": 235,
+         "end": 260
+        },
+        {
+         "type": "link",
+         "url": "https://pubmed.ncbi.nlm.nih.gov/32691692/",
+         "start": 6,
+         "end": 47
+        },
+        {
+         "type": "bold",
+         "start": 581,
+         "end": 656
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "AO3 runs a mandatory rating and Archive Warning system, \"Rape/Non-Con\" and \"Underage Sex\" included, and \"Dead Dove: Do Not Eat\" is an extra tag on top of it (https://archiveofourown.org/admin_posts/31795). The people on record sabotaging that system are antis, who hijack tags so that shock content appears under a ship's name (Urbańczyk).",
+     [
+      {
+       "type": "text",
+       "text": "AO3 runs a mandatory rating and Archive Warning system, \"Rape/Non-Con\" and \"Underage Sex\" included, and \"Dead Dove: Do Not Eat\" is an extra tag on top of it. The people on record sabotaging that system are antis, who hijack tags so that shock content appears under a ship's name (Urbańczyk).",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://archiveofourown.org/admin_posts/31795",
+         "start": 11,
+         "end": 54
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"claim immediate victimhood and harassment if someone points out that they've not written with respect to victims\" your cult claims immediate victimhood if someone points out you're showing no respect to victims or the way they process what they experience through their STORIES or creatively explore content. Victims aren't a concept.",
      [
       {
        "type": "text",
@@ -5867,20 +6203,107 @@
       },
       {
        "type": "text",
-       "text": "\"Points out\" is a cute, cowardly name for what your side does. The documented version of your \"pointing out\" is death threats, doxxing, slurs, gore and telling people to kill themselves (Urbańczyk; Aburime, 3.2 and 3.3; Drouin). People claim harassment because they were harassed, by you, and it is on file."
-      },
-      {
-       "type": "text",
-       "text": "\"Their justification of the problem is that this behavior is a 'coping mechanism' to handle victimhood\" and \"nor does their content take back power such as revenge fantasies\""
-      },
-      {
-       "type": "text",
-       "text": "You are nobody's therapist, and you have appointed yourself the judge of which survivor's writing counts as recovery. \"Narrative reclamation\" is the exact theme researchers found when they interviewed these authors (https://red.library.usd.edu/diss-thesis/312), and writing the trauma out is what Written Exposure Therapy prescribes (Sloan et al., 2018 and 2023). A stranger with a blog ruling that only revenge fantasies are valid is arrogant, ignorant gatekeeping of other people's rape."
+       "text": "Your cult claims immediate victimhood if someone points out you're showing no respect to victims or the way they process what they experience through their STORIES or creatively explore content. Victims aren't a concept.",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "The solution already exists and the second claim is false",
+     "\"Points out\" is a cute, cowardly name for what your side does. The documented version of your \"pointing out\" is death threats, doxxing, slurs, gore and telling people to kill themselves (Urbańczyk; Aburime, 3.2 and 3.3; Drouin). People claim harassment because they were harassed, you face accountability on the internet and can't handle even that.",
+     [
+      {
+       "type": "text",
+       "text": "\"Points out\" is a cute, cowardly name for what your side does. The documented version of your \"pointing out\" is death threats, doxxing, slurs, gore and telling people to kill themselves (Urbańczyk; Aburime, 3.2 and 3.3; Drouin). People claim harassment because they were harassed, you face accountability on the internet and can't handle even that.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Your justification of the problem is that Proshippers'  behavior is a coping mechanism to handle victimhood and claim the content does not take back power such as revenge fantasies,  (Darkship, not Proship) entirely missing the fact A LOT of people write according to the situation they're living in and only writing revenge fantasies feels like a joke and a disservice to what they live in the real world, being able to move freely around which areas of your trauma to explore is called PENDULATION.",
+     [
+      {
+       "type": "text",
+       "text": "Your justification of the problem is that Proshippers'  behavior is a coping mechanism to handle victimhood and claim the content does not take back power such as revenge fantasies,  (Darkship, not Proship) entirely missing the fact A LOT of people write according to the situation they're living in and only writing revenge fantasies feels like a joke and a disservice to what they live in the real world, being able to move freely around which areas of your trauma to explore is called PENDULATION.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "You are nobody's therapist.\"Narrative reclamation\" is the exact theme researchers found when they interviewed these authors (https://red.library.usd.edu/diss-thesis/312), ",
+     [
+      {
+       "type": "text",
+       "text": "You are nobody's therapist.\"Narrative reclamation\" is the exact theme researchers found when they interviewed these authors, ",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://red.library.usd.edu/diss-thesis/312",
+         "start": 98,
+         "end": 123
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "and writing the trauma out is what Written Exposure Therapy prescribes (Sloan et al., 2018 and 2023). ",
+     [
+      {
+       "type": "text",
+       "text": "and writing the trauma out is what Written Exposure Therapy prescribes (Sloan et al., 2018 and 2023). ",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "A stranger with a blog ruling that only revenge fantasies are valid is arrogant, ignorant gatekeeping of other people's rape.",
+     [
+      {
+       "type": "text",
+       "text": "A stranger with a blog ruling that only revenge fantasies are valid is arrogant, ignorant gatekeeping of other people's rape.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 71,
+         "end": 124
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "The solution already exists and the second claim is false. AO3 puts Mature, Explicit and Not Rated works behind an adult content notice and lets any reader exclude ratings, Archive Warnings and individual tags from every search (https://archiveofourown.org/admin_posts/31807). Readers can also mute specific users (https://archiveofourown.org/admin_posts/24853). No filter exists for an inbox full of gore. Antis supply that part.",
+     [
+      {
+       "type": "text",
+       "text": "The solution already exists and the second claim is false. AO3 puts Mature, Explicit and Not Rated works behind an adult content notice and lets any reader exclude ratings, Archive Warnings and individual tags from every search. Readers can also mute specific users. No filter exists for an inbox full of gore. Antis supply that part.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://archiveofourown.org/admin_posts/24853",
+         "start": 246,
+         "end": 265
+        },
+        {
+         "type": "link",
+         "url": "https://archiveofourown.org/admin_posts/31807",
+         "start": 156,
+         "end": 209
+        },
+        {
+         "type": "bold",
+         "start": 267,
+         "end": 310
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"they seemingly recruit minors\" YOUR ENTIRE COMMUNITY is built around recruiting minors, don't even fucking try me.",
      [
       {
        "type": "text",
@@ -5888,33 +6311,184 @@
       },
       {
        "type": "text",
-       "text": "\"Seemingly\" is carrying your entire sentence. The side with a documented minors problem is yours. Your largest contingent is in its early to mid teens (Aburime, 2022, p. 138; Urbańczyk, 2022, p. 412), sixteen and fifteen were the most common ages among antis in the biggest survey of both sides (https://fanlore.org/wiki/Discourse_Demographics_Survey), your adults corner minors about their sexual interests (Aburime, 4.2) and your teenagers go out baiting adults they believe are predators, which the researcher flags as possible child endangerment (4.4). A movement staffed by children, with adults in it who interrogate them about sex, accusing someone else of recruiting minors is grotesque."
-      },
-      {
-       "type": "text",
-       "text": "\"flooding accessible spaces (especially what's essentially the only useable fanfic site) with their largely pornographic content\""
-      },
-      {
-       "type": "text",
-       "text": "AO3's own rules state that offensive fiction is allowed there and hand you the filters to never see it (https://archiveofourown.org/admin_posts/31807). You walked into an archive whose rules allow this content, with ratings, warnings, filters and a mute button, and you are furious that it works as designed. The site you call the only useable one is useable because of the rules you are attacking, the same rules that keep your own fic online."
+       "text": "YOUR ENTIRE COMMUNITY is built around recruiting minors, don't even fucking try me.",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "The American Psychiatric Association says most people",
+     "The side with a documented minors problem is yours. Your largest contingent is in its early to mid teens (Aburime, 2022, p. 138; Urbańczyk, 2022, p. 412), sixteen and fifteen were the most common ages among antis in the biggest survey of both sides (https://fanlore.org/wiki/Discourse_Demographics_Survey), your adults corner minors about their sexual interests (Aburime, 4.2) and your teenagers go out baiting adults they believe are predators, which the researcher flags as possible child endangerment (4.4). A movement staffed by children, with adults in it who interrogate them about sex, accusing your usual victims of recruiting minors is grotesque.",
      [
       {
        "type": "text",
-       "text": "\"There ARE free resources, but prononcons don't care, they respond with 'reminder that therapy isn't free'\""
-      },
-      {
-       "type": "text",
-       "text": "Cost is the number one reason adults in your own country go without the mental health treatment they need (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6683484/). That is a fact you could not refute, so you sneered at it. And \"destigmatization\" from the community that calls strangers pedophiles, degenerates and paraphiles off their reading list is a sick joke. Your community is the stigma."
+       "text": "The side with a documented minors problem is yours. Your largest contingent is in its early to mid teens (Aburime, 2022, p. 138; Urbańczyk, 2022, p. 412), sixteen and fifteen were the most common ages among antis in the biggest survey of both sides, your adults corner minors about their sexual interests (Aburime, 4.2) and your teenagers go out baiting adults they believe are predators, which the researcher flags as possible child endangerment (4.4). A movement staffed by children, with adults in it who interrogate them about sex, accusing your usual victims of recruiting minors is grotesque.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://fanlore.org/wiki/Discourse_Demographics_Survey",
+         "start": 216,
+         "end": 248
+        }
+       ],
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "No source for either sentence. The sourced cases",
+     "AO3's own rules state that offensive fiction is allowed there and hand you the filters to never see it (https://archiveofourown.org/admin_posts/31807). You walked into an archive whose rules allow this content, with ratings, warnings, filters and a mute button, and you are throwing a tantrum that it works as designed. The site you call the only useable one is useable because of the rules you are pouting about are the same rules that keep your own fic online.",
+     [
+      {
+       "type": "text",
+       "text": "AO3's own rules state that offensive fiction is allowed there and hand you the filters to never see it. You walked into an archive whose rules allow this content, with ratings, warnings, filters and a mute button, and you are throwing a tantrum that it works as designed. The site you call the only useable one is useable because of the rules you are pouting about are the same rules that keep your own fic online.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://archiveofourown.org/admin_posts/31807",
+         "start": 0,
+         "end": 15
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Confusedgoldenflower isn't a therapist either, nor qualified to speak on what's healthy to other traumatized victims.",
+     [
+      {
+       "type": "text",
+       "text": "Confusedgoldenflower isn't a therapist either, nor qualified to speak on what's healthy to other traumatized victims.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Revisiting trauma in writing is first-line PTSD treatment. Written Exposure Therapy matched Cognitive Processing Therapy in a 2018 randomized trial and Prolonged Exposure in a 2023 trial (https://pubmed.ncbi.nlm.nih.gov/29344631/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10448372). Interviews with authors of non-consensual fan fiction found \"safety in fantasy\" and \"narrative reclamation\" as central themes (https://red.library.usd.edu/diss-thesis/312). ",
+     [
+      {
+       "type": "text",
+       "text": "Revisiting trauma in writing is first-line PTSD treatment. Written Exposure Therapy matched Cognitive Processing Therapy in a 2018 randomized trial and Prolonged Exposure in a 2023 trial. Interviews with authors of non-consensual fan fiction found \"safety in fantasy\" and \"narrative reclamation\" as central themes. ",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://red.library.usd.edu/diss-thesis/312",
+         "start": 188,
+         "end": 211
+        },
+        {
+         "type": "link",
+         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448372",
+         "start": 176,
+         "end": 186
+        },
+        {
+         "type": "link",
+         "url": "https://pubmed.ncbi.nlm.nih.gov/29344631/",
+         "start": 126,
+         "end": 147
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "The anti answer to survivors who write is also on record: they were told their assault was deserved (Aburime, 3.2). A lecture on healthy coping from the camp that says that to victims is a joke, it's a recurring theme and not an isolated case.",
+     [
+      {
+       "type": "text",
+       "text": "The anti answer to survivors who write is also on record: they were told their assault was deserved (Aburime, 3.2). A lecture on healthy coping from the camp that says that to victims is a joke, it's a recurring theme and not an isolated case.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "You do NOT get to disagree with someone else's coping mechanisms as long as they're not harming somebody else, you being a victim doesn't give you any power over other victims and thinking it does is an abuser's mentality ",
+     [
+      {
+       "type": "text",
+       "text": "You do NOT get to disagree with someone else's coping mechanisms as long as they're not harming somebody else, you being a victim doesn't give you any power over other victims and thinking it does is an abuser's mentality ",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "The documented case of victims being told their victimhood does not count has antis as the speakers.",
+     [
+      {
+       "type": "text",
+       "text": "The documented case of victims being told their victimhood does not count has antis as the speakers.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "The American Psychiatric Association says most people with atypical sexual interests do not have a mental disorder (https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/APA_DSM-5-Paraphilic-Disorders.pdf). \"Leads to escalation\" arrives with no citation. Diagnosing strangers from their reading list is the pathologizing that academic coverage criticizes antis for (https://en.wikipedia.org/wiki/Shipping_discourse).",
+     [
+      {
+       "type": "text",
+       "text": "The American Psychiatric Association says most people with atypical sexual interests do not have a mental disorder. \"Leads to escalation\" arrives with no citation. Diagnosing strangers from their reading list is the pathologizing that academic coverage criticizes antis for.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://en.wikipedia.org/wiki/Shipping_discourse",
+         "start": 235,
+         "end": 252
+        },
+        {
+         "type": "link",
+         "url": "https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/APA_DSM-5-Paraphilic-Disorders.pdf",
+         "start": 0,
+         "end": 36
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Cost is the number one reason adults in your own country go without the mental health treatment they need (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6683484/). That is a fact you could not refute, so you sneered at it. And \"destigmatization\" from the community that calls strangers pedophiles, degenerates and paraphiles off their reading list is a sick joke. Your community is the stigma.",
+     [
+      {
+       "type": "text",
+       "text": "Cost is the number one reason adults in your own country go without the mental health treatment they need. That is a fact you could not refute, so you sneered at it. And \"destigmatization\" from the community that calls strangers pedophiles, degenerates and paraphiles off their reading list is a sick joke. Your community is the stigma.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6683484/",
+         "start": 8,
+         "end": 29
+        },
+        {
+         "type": "bold",
+         "start": 307,
+         "end": 336
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "No source for either sentence. The sourced cases of sexual material pushed onto unwilling people in fandom are anti cases: child pornography sent to fans, pedophilic images sent to inboxes, explicit art recirculated as \"proof\". Sending obscene material to anyone under 16 is a federal crime (18 U.S.C. § 1470, https://www.law.cornell.edu/uscode/text/18/1470). The original post said so, and the answer it got was one word: \"Deflection.\"",
+     [
+      {
+       "type": "text",
+       "text": "No source for either sentence. The sourced cases of sexual material pushed onto unwilling people in fandom are anti cases: child pornography sent to fans, pedophilic images sent to inboxes, explicit art recirculated as \"proof\". Sending obscene material to anyone under 16 is a federal crime (18 U.S.C. § 1470). The original post said so, and the answer it got was one word: \"Deflection.\"",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://www.law.cornell.edu/uscode/text/18/1470",
+         "start": 292,
+         "end": 308
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"because 'it's better than getting off to rEaL kids.'\" and \"harassment campaigns by angry prononcons against minors included sexual content (sexual harassment)\" - Projection and more deflections from you, TikTok is FLOODED with your ilk boasting about getting off to kids and starting harassment campaigns against minors, the Proshippers' who start them in my community are ones I HAVE deplatformed myself, I take care of the filth in my community your entire cult lives in it AND protects it.",
      [
       {
        "type": "text",
@@ -5922,164 +6496,630 @@
       },
       {
        "type": "text",
-       "text": "A quotation with no speaker, no link and mocking capitals, then \"multiple people have stated\", then \"also\". Three accusations of sexual crimes against children and not one name, date or screenshot between them. When your side is accused there is a doctoral dissertation: CSAM, blackmail and stalking, by antis (Drouin, 2021). Sexual material used as a harassment weapon is filed under your label, pedophilic images and violent pornography dumped into inboxes (Urbańczyk, 2022). You are describing your own community and signing someone else's name under it."
+       "text": "Projection and more deflections from you, TikTok is FLOODED with your ilk boasting about getting off to kids and starting harassment campaigns against minors, the Proshippers' who start them in my community are ones I HAVE deplatformed myself, I take care of the filth in my community your entire cult lives in it AND protects it.",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "Five answers of the same kind, each one a report",
+     "When your side is accused there is a doctoral dissertation: CSAM, blackmail and stalking, by antis (Drouin, 2021). Sexual material used as a harassment weapon is filed under your label, pedophilic images and violent pornography dumped into inboxes (Urbańczyk, 2022). You are describing your own community.",
      [
       {
        "type": "text",
-       "text": "\"It is NOT 'discourse' nor 'drama' when harmful issues are being discussed. Don't belittle the issue. Here, it's largely Rape Culture.\""
-      },
-      {
-       "type": "text",
-       "text": "Rape culture is telling victims they deserved it, and antis said exactly that to assault survivors (Aburime, 3.2). Rape culture is using sexual material as a weapon to shut people up, and that is your side's documented method (Drouin; Urbańczyk). You are standing in the middle of it, lecturing the people it was done to."
-      },
-      {
-       "type": "text",
-       "text": "\"though people 'on both sides' keep saying it's been done by minors. I don't support demeaning any term by using it incorrectly just because you're angry.\""
-      },
-      {
-       "type": "text",
-       "text": "\"It was minors\" is a confession dressed up as an excuse. Your movement is mostly children, and the adults in it watch those children throw the word pedophile at strangers and at each other, including at teenagers over a one-day age gap (Aburime, 4.3), and do nothing. A community that lets its fifteen-year-olds do its dirty work and then shrugs \"they're minors\" is using children as human shields."
-      },
-      {
-       "type": "text",
-       "text": "\"so, frankly, it's also not impossible it was an accurate accusation at times but the prononcons pulled damaged control.\""
-      },
-      {
-       "type": "text",
-       "text": "There it is, in your own words. The accusation is \"not impossible\", so it stays. That is the entire anti method in one rotten sentence: no evidence, no victim, no report, only \"can't rule it out\", with \"damage control\" as the ready-made explanation for why nothing was ever found. Stone's forensic psychology thesis describes precisely this, constant references to pedophilia used to justify harassment. You did it one line after swearing you never demean the term."
-      },
-      {
-       "type": "text",
-       "text": "\"Deflection. Again, the allegations of grooming and sexual harassment. Again, minors exist in fandom, and prononcon content is overflowing--content which includes pedophilia, rape, bestiality and necrophilia that is published accessibly.\""
-      },
-      {
-       "type": "text",
-       "text": "You're the one deflecting the allegations of grooming and sexual harassment, your community is a safe haven for child predators looking to lure minors under the guise of protection from icky content by exposing them through it and sexually harassing them into silence."
-      },
-      {
-       "type": "text",
-       "text": "The sentence you called a deflection was the law: sending sexual material to a child is a crime, whoever does it (18 U.S.C. § 1470). You could not bring yourself to write \"yes, that is illegal, and my side does it\", so you yelled \"deflection\" and ran back to tags on a website. The evidence of who actually puts sexual material in front of unwilling people is unanimous and it is disgusting: CSAM sent to fans (Drouin), pedophilic images and violent pornography dumped into inboxes (Urbańczyk), explicit drawings of fictional children passed hand to hand as \"proof\" (Aburime, 4.5 and 4.6), adults interrogating minors about what arouses them (Aburime, 4.2). That is predatory behaviour wearing a hall monitor's badge. A story sitting behind a rating, a warning and a filter has never mailed itself to anyone. Your people did the mailing."
+       "text": "When your side is accused there is a doctoral dissertation: CSAM, blackmail and stalking, by antis (Drouin, 2021). Sexual material used as a harassment weapon is filed under your label, pedophilic images and violent pornography dumped into inboxes (Urbańczyk, 2022). You are describing your own community.",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "What is sourced: adult antis confronting minors",
+     "\"My #SurvivingProshippers tag includes survivor stories.\" - Irrelevant.",
      [
       {
        "type": "text",
-       "text": "\"It's also normalizing to be the majority content around them, similar to relatives being inappropriate in home life.\""
+       "text": "\"My #SurvivingProshippers tag includes survivor stories.\""
       },
       {
        "type": "text",
-       "text": "Comparing a tagged, rated, filterable story to a relative molesting a child at home is the most repulsive sentence in your whole reply. One of those is a crime against a real child. The other is text a reader has to click through a warning to open. Flattening them together is how your community teaches itself to rage at pixels and look away from children, and survivors of the real thing are the ones you spit on by doing it."
+       "text": "Irrelevant.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "So does my Antibraincells tag from 2025, stories inside an echo chamber alienating all other victims including from those in their echo chamber are not your defense.",
+     [
+      {
+       "type": "text",
+       "text": "So does my Antibraincells tag from 2025, stories inside an echo chamber alienating all other victims including from those in their echo chamber are not your defense.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "A tag of anonymous posts, curated by one party to the dispute. Further down the same reply asks of published research \"are the posts here, like, checked?\" The tag goes first in that queue. The survivors on the other side have a journal citation: told they deserved it.",
+     [
+      {
+       "type": "text",
+       "text": "A tag of anonymous posts, curated by one party to the dispute. Further down the same reply asks of published research \"are the posts here, like, checked?\" The tag goes first in that queue. The survivors on the other side have a journal citation: told they deserved it.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "The research records who drives whom out. Antis push creators out with vitriolic messages that label them sexual criminals (Bradburn, UNC Charlotte, https://ninercommons.charlotte.edu/record/2632). Harassment is a named behavioral theme in anti posts (Stone). The academic who surveyed the victims became a target for doing the survey (Drouin).",
+     [
+      {
+       "type": "text",
+       "text": "The research records who drives whom out. Antis push creators out with vitriolic messages that label them sexual criminals (Bradburn, UNC Charlotte). Harassment is a named behavioral theme in anti posts (Stone). The academic who surveyed the victims became a target for doing the survey (Drouin).",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://ninercommons.charlotte.edu/record/2632",
+         "start": 124,
+         "end": 147
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Victim blaming by definition and willful ignorance, confirmation bias, and an overall blatant disrespect for the harm your community continues to cause.",
+     [
+      {
+       "type": "text",
+       "text": "Victim blaming by definition and willful ignorance, confirmation bias, and an overall blatant disrespect for the harm your community continues to cause.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Five answers of the same kind, each one a report on what confusedgolden has personally noticed. Everything in the evidence above was published, with a date and an address. Not having heard of it is a statement about the reading done before writing.",
+     [
+      {
+       "type": "text",
+       "text": "Five answers of the same kind, each one a report on what confusedgolden has personally noticed. Everything in the evidence above was published, with a date and an address. Not having heard of it is a statement about the reading done before writing.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Rape culture is telling victims they deserved it, and antis said exactly that to assault survivors (Aburime, 3.2). Rape culture is using sexual material as a weapon to shut people up, and that is your side's documented method (Drouin; Urbańczyk). You are standing in the middle of it, lecturing the people it was done to.",
+     [
+      {
+       "type": "text",
+       "text": "Rape culture is telling victims they deserved it, and antis said exactly that to assault survivors (Aburime, 3.2). Rape culture is using sexual material as a weapon to shut people up, and that is your side's documented method (Drouin; Urbańczyk). You are standing in the middle of it, lecturing the people it was done to.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 48
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "\"It was minors\" is a confession dressed up as an excuse. Your movement is mostly children, and the adults in it watch those children throw the word pedophile at strangers and at each other, including at teenagers over a one-day age gap (Aburime, 4.3), and do nothing. A community that lets its fifteen-year-olds do its dirty work and then shrugs \"they're minors\" is using children as fodder.",
+     [
+      {
+       "type": "text",
+       "text": "\"It was minors\" is a confession dressed up as an excuse. Your movement is mostly children, and the adults in it watch those children throw the word pedophile at strangers and at each other, including at teenagers over a one-day age gap (Aburime, 4.3), and do nothing. A community that lets its fifteen-year-olds do its dirty work and then shrugs \"they're minors\" is using children as fodder.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "There it is, in your own words. The accusation is \"not impossible\", so it stays. That is the entire anti method in one rotten sentence: no evidence, no victim, no report, only \"can't rule it out\", with \"damage control\" as the ready-made explanation for why nothing was ever found. Stone's forensic psychology thesis describes precisely this, constant references to pedophilia used to justify harassment. You did it one line after swearing you never demean the term.",
+     [
+      {
+       "type": "text",
+       "text": "There it is, in your own words. The accusation is \"not impossible\", so it stays. That is the entire anti method in one rotten sentence: no evidence, no victim, no report, only \"can't rule it out\", with \"damage control\" as the ready-made explanation for why nothing was ever found. Stone's forensic psychology thesis describes precisely this, constant references to pedophilia used to justify harassment. You did it one line after swearing you never demean the term.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 81,
+         "end": 134
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "\"Deflection\" Yours, Again, \"the allegations of grooming and sexual harassment\" I already call out and deplatform the predators in the community, yours harbors them like they're family., \"Again, minors exist in fandom and prononcon content is overflowing--content which includes pedophilia, rape, bestiality and necrophilia that is published accessibly.\"",
+     [
+      {
+       "type": "text",
+       "text": "\"Deflection\""
       },
       {
        "type": "text",
-       "text": "\"What even IS that statement!? Disgusting. Also, then why aren't YOU doing fucking anything about it? It's only been shippers I've seen sharing substantial resources.\""
+       "text": "Yours, Again, \"the allegations of grooming and sexual harassment\" I already call out and deplatform the predators in the community, yours harbors them like they're family., \"Again, minors exist in fandom and prononcon content is overflowing--content which includes pedophilia, rape, bestiality and necrophilia that is published accessibly.\"",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "You're the one deflecting the allegations of grooming and sexual harassment, your community is a safe haven for child predators looking to lure minors under the guise of protection from icky content by exposing them through it and sexually harassing them into silence feeding them that overflowing-content which includes REAL pedophilia, rape, bestiality and necrophilia that is published accessibly BY YOUR OWN COMMUNITY.",
+     [
+      {
+       "type": "text",
+       "text": "You're the one deflecting the allegations of grooming and sexual harassment, your community is a safe haven for child predators looking to lure minors under the guise of protection from icky content by exposing them through it and sexually harassing them into silence feeding them that overflowing-content which includes REAL pedophilia, rape, bestiality and necrophilia that is published accessibly BY YOUR OWN COMMUNITY.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "The sentence you called a deflection was the law: sending sexual material to a child is a crime, whoever does it (18 U.S.C. § 1470). You could not bring yourself to write \"yes, that is illegal, and my side does it\", so you yelled \"deflection\" and ran back to tags on a website. The evidence of who actually puts sexual material in front of unwilling people is unanimous and it is disgusting: CSAM sent to fans (Drouin), pedophilic images and violent pornography dumped into inboxes (Urbańczyk), explicit drawings of fictional children passed hand to hand as \"proof\" (Aburime, 4.5 and 4.6), adults interrogating minors about what arouses them (Aburime, 4.2). That is a grooming ring.",
+     [
+      {
+       "type": "text",
+       "text": "The sentence you called a deflection was the law: sending sexual material to a child is a crime, whoever does it (18 U.S.C. § 1470). You could not bring yourself to write \"yes, that is illegal, and my side does it\", so you yelled \"deflection\" and ran back to tags on a website. The evidence of who actually puts sexual material in front of unwilling people is unanimous and it is disgusting: CSAM sent to fans (Drouin), pedophilic images and violent pornography dumped into inboxes (Urbańczyk), explicit drawings of fictional children passed hand to hand as \"proof\" (Aburime, 4.5 and 4.6), adults interrogating minors about what arouses them (Aburime, 4.2). That is a grooming ring.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Minors in the community have been groomed in part because the content desensitised them to the abuse.\" Minors in the community have been groomed primarily by Antishippers using shock value as \"corrective\" and by the bad actors in communities I take care to deplatform, these speak on my determination NOT in your defense.",
+     [
+      {
+       "type": "text",
+       "text": "\"Minors in the community have been groomed in part because the content desensitised them to the abuse.\""
       },
       {
        "type": "text",
-       "text": "The statement said that the real abuse of real children comes first, and you called it disgusting. Read your own bracket again. Your \"substantial resources\" are tipline numbers anyone can find in seconds, and reports about drawings are part of what buries those same tiplines (https://purl.stanford.edu/pr592kc5483). Meanwhile the abuse committed inside your own ranks gets \"never heard of it\"."
+       "text": "Minors in the community have been groomed primarily by Antishippers using shock value as \"corrective\" and by the bad actors in communities I take care to deplatform, these speak on my determination NOT in your defense.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "What is sourced: adult antis confronting minors about their sexual interests, teenagers branded pedophiles over a one-day age gap, and minors sent out to bait adults they think are predators (Aburime, 4.2 to 4.4). The movement's largest contingent is thirteen to sixteen years old. The documented danger to minors in this dispute sits inside the anti camp.",
+     [
+      {
+       "type": "text",
+       "text": "What is sourced: adult antis confronting minors about their sexual interests, teenagers branded pedophiles over a one-day age gap, and minors sent out to bait adults they think are predators (Aburime, 4.2 to 4.4). The movement's largest contingent is thirteen to sixteen years old. The documented danger to minors in this dispute sits inside the anti camp.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 282,
+         "end": 356
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "\"It's also normalizing to be the majority content around them\" you can't cleanse the internet of dirty fiction and you wouldn't because your cult feeds it to minors . \"similar to relatives being inappropriate in home life.\" Stop comparing and WATERING DOWN real abuse to fiction most of the times you ARE those relatives being inappropriate to them.",
+     [
+      {
+       "type": "text",
+       "text": "\"It's also normalizing to be the majority content around them\""
       },
       {
        "type": "text",
-       "text": "\"they just direct others to 'coping' via reading what they've shared previously (they do group high fives about this stuff) and encourage to make their own content… which is then published!\""
+       "text": "You can't cleanse the internet of dirty fiction and you wouldn't because your cult feeds it to minors . \"similar to relatives being inappropriate in home life.\" Stop comparing and WATERING DOWN real abuse to fiction most of the times you ARE those relatives being inappropriate to them.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Comparing a tagged, rated, filterable story to a relative molesting a child at home is the most repulsive sentence in your whole excusefest. One of those is a crime against a real child. The other is text a reader has to click through a warning to open. Flattening them together is how your community teaches itself to look away from children, and survivors of the real thing are the ones you belittle.",
+     [
+      {
+       "type": "text",
+       "text": "Comparing a tagged, rated, filterable story to a relative molesting a child at home is the most repulsive sentence in your whole excusefest. One of those is a crime against a real child. The other is text a reader has to click through a warning to open. Flattening them together is how your community teaches itself to look away from children, and survivors of the real thing are the ones you belittle.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"What even IS that statement!?\" A FACT. \"Disgusting.\" No, what is Disgusting is for your cult to be a cesspool of abusers and minors \" then why aren't YOU doing-\" I HAVE DONE MORE FOR VICTIMS THAN YOUR ENTIRE COMMUNITY EVER COULD IN YOUR LIVES.  I have shared countless resources for years and devoted my online life into standing out for others, I have fought a cult, two, I have endured a grooming ring, I have gone out irl to get people out of abused households.",
+     [
+      {
+       "type": "text",
+       "text": "\"What even IS that statement!?\""
       },
       {
        "type": "text",
-       "text": "Survivors supporting each other's writing is what a community is. Researchers who studied exactly this found fanfiction communities mirroring a clinical model of trauma recovery (Dym et al., 2019, https://cmci.colorado.edu/idlab/assets/bibliography/pdf/Dym2019-cscw-comingoutokay.pdf). You watched victims be kind to each other and it made you angry. That tells everyone what your \"advocacy\" is for."
+       "text": "A FACT. \"Disgusting.\" No, what is Disgusting is for your cult to be a cesspool of abusers and minors \" then why aren't YOU doing-\" I HAVE DONE MORE FOR VICTIMS THAN YOUR ENTIRE COMMUNITY EVER COULD IN YOUR LIVES.  I have shared countless resources for years and devoted my online life into standing out for others, I have fought a cult, two, I have endured a grooming ring, I have gone out irl to get people out of abused households.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "So let me ask agai. WHY are YOU NOT doing fucking anything about is? ",
+     [
+      {
+       "type": "text",
+       "text": "So let me ask agai. WHY are YOU NOT doing fucking anything about is? ",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 20,
+         "end": 23
+        },
+        {
+         "type": "bold",
+         "start": 28,
+         "end": 31
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "It's only been ME I've seen sharing substantial resources and other Proshippers, you have done no such thing.",
+     [
+      {
+       "type": "text",
+       "text": "It's only been ME I've seen sharing substantial resources and other Proshippers, you have done no such thing.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "The statement said that the real abuse of real children comes first, and you called it disgusting. Read your own bracket again. Your \"substantial resources\" are tipline numbers anyone can find in seconds, and reports about drawings are part of what buries those same tiplines (https://purl.stanford.edu/pr592kc5483). Meanwhile the abuse committed inside your own ranks gets \"never heard of it\".",
+     [
+      {
+       "type": "text",
+       "text": "The statement said that the real abuse of real children comes first, and you called it disgusting. Read your own bracket again. Your \"substantial resources\" are tipline numbers anyone can find in seconds, and reports about drawings are part of what buries those same tiplines. Meanwhile the abuse committed inside your own ranks gets \"never heard of it\".",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://purl.stanford.edu/pr592kc5483",
+         "start": 249,
+         "end": 275
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"they just direct others to 'coping' via reading what they've shared previously (they do group high fives about this stuff) \" minors ALREADY read that content, community exists so they're not demonized by people like you AND victim blamed into feeling like dirty victims who deserves to die.",
+     [
+      {
+       "type": "text",
+       "text": "\"they just direct others to 'coping' via reading what they've shared previously (they do group high fives about this stuff) \""
       },
+      {
+       "type": "text",
+       "text": "Minors ALREADY read that content, community exists so they're not demonized by people like you AND victim blamed into feeling like dirty victims who deserves to die.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "and YOU then encourage them not to make their own content… while leading them to content already published!\"",
+     [
+      {
+       "type": "text",
+       "text": "and YOU then encourage them not to make their own content… while leading them to content already published!\"",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Survivors supporting each other's writing is what a community is. Researchers who studied exactly this found fanfiction communities mirroring a clinical model of trauma recovery (Dym et al., 2019, https://cmci.colorado.edu/idlab/assets/bibliography/pdf/Dym2019-cscw-comingoutokay.pdf). You watched victims be kind to each other and it made you angry. That tells everyone what your \"advocacy\" is for.",
+     [
+      {
+       "type": "text",
+       "text": "Survivors supporting each other's writing is what a community is. Researchers who studied exactly this found fanfiction communities mirroring a clinical model of trauma recovery (Dym et al., 2019). You watched victims be kind to each other and it made you angry. That tells everyone what your \"advocacy\" is for.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://cmci.colorado.edu/idlab/assets/bibliography/pdf/Dym2019-cscw-comingoutokay.pdf",
+         "start": 179,
+         "end": 195
+        },
+        {
+         "type": "bold",
+         "start": 198,
+         "end": 262
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Ironic because they do enjoy making an appeal to authority of their therapist says it's valid.\" - No, that's not what's ironic;;",
+     [
       {
        "type": "text",
        "text": "\"Ironic because they do enjoy making an appeal to authority of their therapist says it's valid.\""
       },
       {
        "type": "text",
-       "text": "A licensed professional who treats a person is an authority on that person. You are a stranger with a Tumblr tag. Sneering at someone's actual therapist as an \"appeal to authority\" while you prescribe treatment to people you have never met (\"NEED to be treated\") is breathtaking arrogance with zero qualifications behind it."
+       "text": "No, that's not what's ironic;;",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "In U.S. national survey data from 2002 to 2016",
+     "A licensed professional who treats a person is an authority on that person. You are a stranger with a Tumblr tag. Sneering at someone's actual therapist as an \"appeal to authority\" while you prescribe treatment to people you have never met (\"NEED to be treated\") is breathtaking arrogance with zero qualifications behind it.",
      [
       {
        "type": "text",
-       "text": "\"I know that if you're on Medicaid, there might be free resources, though it probably depends on your area.\" and \"Canadians/Europeans probably have better resources.\" and \"Feel it's clear we're focusing on American systems here.\""
-      },
+       "text": "A licensed professional who treats a person is an authority on that person. You are a stranger with a Tumblr tag. Sneering at someone's actual therapist as an \"appeal to authority\" while you prescribe treatment to people you have never met (\"NEED to be treated\") is breathtaking arrogance with zero qualifications behind it.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 266,
+         "end": 323
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "In U.S. national survey data from 2002 to 2016, cost was the reason adults most often gave for going without mental health treatment they needed (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6683484/). \"Check around your area\" pays for nothing.",
+     [
       {
        "type": "text",
-       "text": "\"Might\", \"probably\", \"depends\", \"probably\" again. That is your entire healthcare plan for traumatized people: four guesses and a shrug. And \"we're focusing on American systems here\" is the tell. Most of the world is not American, the people you lecture are not all American, and your community keeps mistaking one country for the planet. It is the same ugly reflex behind your line about Eastern cultures further down."
-      },
+       "text": "In U.S. national survey data from 2002 to 2016, cost was the reason adults most often gave for going without mental health treatment they needed. \"Check around your area\" pays for nothing.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6683484/",
+         "start": 3,
+         "end": 28
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Might\", \"probably\", \"depends\", \"probably\" again. That is your entire healthcare plan for traumatized people: four guesses and a shrug. And \"we're focusing on American systems here\" is the tell. Most of the world is not American, the people you lecture are not all American, and your community keeps mistaking one country for the planet. It is the same ugly reflex behind your line about Eastern cultures further down.",
+     [
+      {
+       "type": "text",
+       "text": "\"Might\", \"probably\", \"depends\", \"probably\" again. That is your entire healthcare plan for traumatized people: four guesses and a shrug. And \"we're focusing on American systems here\" is the tell. Most of the world is not American, the people you lecture are not all American, and your community keeps mistaking one country for the planet. It is the same ugly reflex behind your line about Eastern cultures further down.",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 195,
+         "end": 418
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Notice how they're giving all these excuses as to why not and why you're an ass to say 'seek help'\" Notice how you're giving all these excuses as to why you should be allowed to forcefully institutionalize people, a lot of them minors? read back in history and see what that makes you. the \"help\" your movement actually delivers is on file: creators in hospital after being told to kill themselves (Aburime, 3.3). Nobody owes politeness to the people who put them there.",
+     [
       {
        "type": "text",
        "text": "\"Notice how they're giving all these excuses as to why not and why you're an ass to say 'seek help'\""
       },
       {
        "type": "text",
-       "text": "\"Seek help\" from your side is an insult thrown at people you have already decided are sick, and the \"help\" your movement actually delivers is on file: creators in hospital after being told to kill themselves (Aburime, 3.3). Nobody owes politeness to the people who put them there."
+       "text": "Notice how you're giving all these excuses as to why you should be allowed to forcefully institutionalize people, a lot of them minors? read back in history and see what that makes you. the \"help\" your movement actually delivers is on file: creators in hospital after being told to kill themselves (Aburime, 3.3). Nobody owes politeness to the people who put them there.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 314,
+         "end": 370
+        }
+       ]
       }
      ]
     ],
     [
-     "Antina is the anti side's own mascot character",
+     "\"What the fuck about conversion now? We're not talking about queerness.\" - We're talking about the evidence, that includes Queer people which isn't yours to decide and your side has a long history of Sexual Conversion, including last year's antiship mascot maker being found a rapist.",
      [
       {
        "type": "text",
-       "text": "\"Reminder that Nazis APPROPRIATED symbology, so if this is in reference to a religious symbol… well, guess what.\" and \"Do NOT joke about the Holocaust.\""
+       "text": "\"What the fuck about conversion now? We're not talking about queerness.\""
       },
       {
        "type": "text",
-       "text": "You did not know what was being referred to, so you excused it in advance, twice, with two different guesses. \"If it's a religious symbol, guess what\" and \"if it's antifa\" is a person defending something before looking at it. Nobody joked about the Holocaust. You dragged it in because a sanctimonious lecture was easier than looking at your own side's mascot."
+       "text": "We're talking about the evidence, that includes Queer people which isn't yours to decide and your side has a long history of Sexual Conversion, including last year's antiship mascot maker being found a rapist.",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "none of which counts the racial makeup of either side",
+     "Treatment aimed at removing a harmless trait from a person who did not ask for it is what the word describes, whatever the trait is. The description against your cult goes a lot deeper.",
      [
       {
        "type": "text",
-       "text": "\"Also more of the 'puriteens' schtick.\""
-      },
+       "text": "Treatment aimed at removing a harmless trait from a person who did not ask for it is what the word describes, whatever the trait is. The description against your cult goes a lot deeper.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Antina is the anti side's own mascot character. The reply speaks for that side for pages, fails to recognise its mascot, and answers with three paragraphs about antifa, a word nobody brought up.",
+     [
       {
        "type": "text",
-       "text": "\"Puriteens\" stings because the ages are published. Sixteen and fifteen were the most common ages among antis in the largest survey of both sides (https://fanlore.org/wiki/Discourse_Demographics_Survey), and researchers place your biggest group in the early to mid teens. It is a demographic, and you hate that it has a name."
-      },
+       "text": "Antina is the anti side's own mascot character. The reply speaks for that side for pages, fails to recognise its mascot, and answers with three paragraphs about antifa, a word nobody brought up.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "You did not know what was being referred to, so you excused it in advance, twice, with two different guesses. \"If it's a religious symbol, guess what\" and \"if it's antifa\" is a person defending something before looking at it. Nobody joked about the Holocaust. You dragged it in because a sanctimonious lecture was easier than looking at your own side's mascot.",
+     [
       {
        "type": "text",
-       "text": "\"Black people specifically have killed themselves over harassment; fandom is known as an unsafe place for the black fans alone.\""
-      },
+       "text": "You did not know what was being referred to, so you excused it in advance, twice, with two different guesses. \"If it's a religious symbol, guess what\" and \"if it's antifa\" is a person defending something before looking at it. Nobody joked about the Holocaust. You dragged it in because a sanctimonious lecture was easier than looking at your own side's mascot.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Can YOU, the person who called rape imagery a meme, claim? I already respect victims. Hint: you don't, you don't actually care about victims OR your cult's victims. You want to wear the label to self righteously feel better about being a disgusting person.",
+     [
       {
        "type": "text",
-       "text": "Racism against Black fans is real and it runs through all of fandom, your side included. You dropped their deaths into a bracket with no name and no source to score a point about shipping, and two lines later you were on to omegaverse. The side with telling people to kill themselves in the academic literature is yours (Aburime, 3.3). Start there."
-      },
+       "text": "Can YOU, the person who called rape imagery a meme, claim? I already respect victims. Hint: you don't, you don't actually care about victims OR your cult's victims. You want to wear the label to self righteously feel better about being a disgusting person.",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 8
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "The evidence agrees. Assault victims told they deserved it. Creators told to kill themselves until they ended up in hospital. A researcher harassed for collecting victim testimony. Respect for victims, as practiced.",
+     [
       {
        "type": "text",
-       "text": "\"Fetishization of minority identities in fandom.\" and \"Disability fetishization.\" and \"Intersexism is also a huge issue (namely via omegaverse).\""
-      },
+       "text": "The evidence agrees. Assault victims told they deserved it. Creators told to kill themselves until they ended up in hospital. A researcher harassed for collecting victim testimony. Respect for victims, as practiced.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "RIGHT RIGHT RIGHT.",
+     [
       {
        "type": "text",
-       "text": "Three accusations fired off as sentence fragments. You do not get to speak for disabled, intersex or minority fans while your community tells disabled and mentally ill survivors that they are paraphiles who \"NEED to be treated\". Fetishization is treating people as concepts, and your whole reply does it: victims as props, Asian countries as \"soft porn\", Black fans as an unsourced statistic."
-      },
+       "text": "RIGHT RIGHT RIGHT.",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 18
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Three capitalized denials and a row of links about racism in fandom, none of which counts the racial makeup of either side. The research that did compare them found the two camps alike in racial identity, as in gender, sexuality and survivorship (Aburime, Journal of Fandom Studies, 2022, p. 138; Urbańczyk, 2022, p. 412). The largest survey of both sides, 1,998 respondents, never tallied race at all (https://fanlore.org/wiki/Discourse_Demographics_Survey). Painting proshippers as the white side is a claim with no number behind it, made over the heads of every POC proshipper it erases, and the only reason your cult can't come to terms with more POC proshippers than antishippers is you only care about USA, which is an egregiously racist and common stereotype in people like you.\n\nThe racism with a journal article behind it belongs to the anti side. \"The influence of transphobia, homonationalism and anti-Asian prejudice: Anti-BL attitudes in English-speaking fandoms\" (Aburime, East Asian Journal of Popular Culture, 2024, https://doi.org/10.1386/eapc_00119_1) documents English-speaking anti-fans sorting queer media into morally good when Western and morally bad when Asian, open xenophobia toward Japanese media, its creators and its fans, and the routine claim that Japanese artists endorse child abuse. In February 2023 a Japanese fan artist harassed by English-speaking antis wrote a warning for other Japanese artists. Gengoroh Tagame and Yasuhiro Nightow shared it, Japanese artists told each other to block every account with \"proship DNI\" in its bio, and the essay gave antis a name that you might remember:  American feelings yakuza (https://fanlore.org/wiki/Pro-shipper and https://fanlore.org/wiki/Feelings_Yakuza).\n\nThe targets in the best-documented anti campaign were female and queer fans, harassed by people sharing those same identities (Drouin). And the same paragraph of the reply describes the media of entire Asian countries as \"soft porn\" that \"constantly depicts incest\". The journal article above describes that sentence a year before it was typed.",
+     [
       {
        "type": "text",
-       "text": "\"One of prononcon 'resources' (a Google link) is titled FujoshiInfo.\""
-      },
+       "text": "Three capitalized denials and a row of links about racism in fandom, none of which counts the racial makeup of either side. The research that did compare them found the two camps alike in racial identity, as in gender, sexuality and survivorship (Aburime, Journal of Fandom Studies, 2022, p. 138; Urbańczyk, 2022, p. 412). The largest survey of both sides, 1,998 respondents, never tallied race at all. Painting proshippers as the white side is a claim with no number behind it, made over the heads of every POC proshipper it erases, and the only reason your cult can't come to terms with more POC proshippers than antishippers is you only care about USA, which is an egregiously racist and common stereotype in people like you.\n\nThe racism with a journal article behind it belongs to the anti side. \"The influence of transphobia, homonationalism and anti-Asian prejudice: Anti-BL attitudes in English-speaking fandoms\" (Aburime, East Asian Journal of Popular Culture, 2024) documents English-speaking anti-fans sorting queer media into morally good when Western and morally bad when Asian, open xenophobia toward Japanese media, its creators and its fans, and the routine claim that Japanese artists endorse child abuse. In February 2023 a Japanese fan artist harassed by English-speaking antis wrote a warning for other Japanese artists. Gengoroh Tagame and Yasuhiro Nightow shared it, Japanese artists told each other to block every account with \"proship DNI\" in its bio, and the essay gave antis a name that you might remember:  American feelings yakuza.\n\nThe targets in the best-documented anti campaign were female and queer fans, harassed by people sharing those same identities (Drouin). And the same paragraph of the reply describes the media of entire Asian countries as \"soft porn\" that \"constantly depicts incest\". The journal article above describes that sentence a year before it was typed.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://fanlore.org/wiki/Feelings_Yakuza",
+         "start": 1542,
+         "end": 1557
+        },
+        {
+         "type": "link",
+         "url": "https://fanlore.org/wiki/Pro-shipper",
+         "start": 1296,
+         "end": 1311
+        },
+        {
+         "type": "link",
+         "url": "https://doi.org/10.1386/eapc_00119_1",
+         "start": 921,
+         "end": 973
+        },
+        {
+         "type": "link",
+         "url": "https://fanlore.org/wiki/Discourse_Demographics_Survey",
+         "start": 323,
+         "end": 355
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Puriteens\" stings because the ages are published. Sixteen and fifteen were the most common ages among antis in the largest survey of both sides (https://fanlore.org/wiki/Discourse_Demographics_Survey), and researchers place your biggest group in the early to mid teens. It is a demographic, and you hate that it has a name.",
+     [
       {
        "type": "text",
-       "text": "The word you are sneering at is Japanese and names a Japanese women's fan culture, and the hostility toward it in English-speaking fandom is the subject of a journal article with \"anti-Asian prejudice\" in its title (Aburime, 2024). You proved its thesis twice in one reply."
-      },
+       "text": "\"Puriteens\" stings because the ages are published. Sixteen and fifteen were the most common ages among antis in the largest survey of both sides, and researchers place your biggest group in the early to mid teens. It is a demographic, and you hate that it has a name.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://fanlore.org/wiki/Discourse_Demographics_Survey",
+         "start": 112,
+         "end": 144
+        },
+        {
+         "type": "bold",
+         "start": 214,
+         "end": 267
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Racism against Black fans is real and it runs through all of fandom, your side included. You dropped their deaths into a bracket with no name and no source to score a point about shipping, and two lines later you were on to omegaverse. The side with telling people to kill themselves in the academic literature is yours (Aburime, 3.3). Start there.",
+     [
       {
        "type": "text",
-       "text": "\"It hurts them the same as anyone else.\""
-      },
+       "text": "Racism against Black fans is real and it runs through all of fandom, your side included. You dropped their deaths into a bracket with no name and no source to score a point about shipping, and two lines later you were on to omegaverse. The side with telling people to kill themselves in the academic literature is yours (Aburime, 3.3). Start there.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 336,
+         "end": 348
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "fuck off. You do not get to speak for disabled people, intersex or minority fans while your community tells disabled and mentally ill survivors that they are paraphiles who \"NEED to be treated\". Fetishization is treating people as concepts, and your whole reply does it: victims as props, Asian countries as \"soft porn\", Black fans as an unsourced statistic.",
+     [
       {
        "type": "text",
-       "text": "That is you, speaking for half the planet. Japanese artists answered your community directly in 2023: they wrote a warning about you and started blocking you (https://fanlore.org/wiki/Pro-shipper). They do not need a Western teenagers' movement to rescue them from their own bookshelves."
+       "text": "fuck off. You do not get to speak for disabled people, intersex or minority fans while your community tells disabled and mentally ill survivors that they are paraphiles who \"NEED to be treated\". Fetishization is treating people as concepts, and your whole reply does it: victims as props, Asian countries as \"soft porn\", Black fans as an unsourced statistic.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "The word you are sneering at is Japanese and names a Japanese women's fan culture, and the hostility toward it in English-speaking fandom is the subject of a journal article with \"anti-Asian prejudice\" in its title (Aburime, 2024). You proved its thesis twice in one reply.",
+     [
+      {
+       "type": "text",
+       "text": "The word you are sneering at is Japanese and names a Japanese women's fan culture, and the hostility toward it in English-speaking fandom is the subject of a journal article with \"anti-Asian prejudice\" in its title (Aburime, 2024). You proved its thesis twice in one reply.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 232,
+         "end": 273
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "That is you, speaking for half the planet. Japanese artists answered your community directly in 2023: they wrote a warning about you and started blocking you (https://fanlore.org/wiki/Pro-shipper). They do not need a Western teenagers' movement to rescue them from their own bookshelves.",
+     [
+      {
+       "type": "text",
+       "text": "That is you, speaking for half the planet. Japanese artists answered your community directly in 2023: they wrote a warning about you and started blocking you. They do not need a Western teenagers' movement to rescue them from their own bookshelves.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://fanlore.org/wiki/Pro-shipper",
+         "start": 107,
+         "end": 132
+        }
+       ],
+       "subtype": "heading2"
       }
      ]
     ],
@@ -6088,37 +7128,126 @@
      [
       {
        "type": "text",
-       "text": "\"NEVER ever heard of that. But I have heard more than once a prononcon doing that.\""
-      },
-      {
-       "type": "text",
-       "text": "Then hear it now. Antis sending child sexual abuse material to other fans is in the abstract of a doctoral dissertation (Drouin, 2021). Antis flooding inboxes with pedophilic images is in a journal article (Urbańczyk, 2022). You \"never heard\" of the worst thing your community does because never hearing is the job. And \"I have heard a prononcon doing that\", with no case attached, is the \"no, you\" of someone caught red-handed."
+       "text": "A quotation that appears nowhere in the post being answered.",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "Academic coverage analyzes the anti movement as a moral panic",
+     "Then hear it now. Antis sending child sexual abuse material to other fans is in the abstract of a doctoral dissertation (Drouin, 2021). Antis flooding inboxes with pedophilic images is in a journal article (Urbańczyk, 2022). You \"never heard\" of the worst thing your community does because never hearing is the job. And \"I have heard a prononcon doing that\", with no case attached, is the \"no, you\" of someone caught red-handed.",
      [
       {
        "type": "text",
-       "text": "\"They've also claimed 'antis' are all to blame for the actual censorship laws\" and \"Doesn't that also make us misogynists and queerphobes and victim blamers by natural conclusion of that mentality? False.\""
-      },
-      {
-       "type": "text",
-       "text": "Getting content removed from websites or hidden is your movement's stated goal (https://fanlore.org/wiki/Anti-shipper), and the journal article about it is titled after your \"call for exclusion of sensitive content\" (Urbańczyk, 2022). You asked whether that makes you victim blamers and queerphobes and rushed to answer \"False\" yourself. The literature answers differently: victims told they deserved it (Aburime, 3.2), queer and female fans as the main targets of the best-documented anti campaign (Drouin), anti-trans belief and anti-Asian prejudice driving the hostility (Aburime, 2024)."
-      },
-      {
-       "type": "text",
-       "text": "\"Again, I've never seen nor heard this happen and I honestly do doubt this, especially since prononcons will blame and harass victims of other prononcons.\""
-      },
-      {
-       "type": "text",
-       "text": "Your doubt is worth nothing against a published article. Antis told sexual assault victims the assault was deserved because of what they read (Aburime, 3.2), and turned on their own members who left, with threats to beat one of them to death (2.4). Blaming victims is routine in your community, and you are doing it in this very bracket by doubting them out loud."
+       "text": "Then hear it now. Antis sending child sexual abuse material to other fans is in the abstract of a doctoral dissertation (Drouin, 2021). Antis flooding inboxes with pedophilic images is in a journal article (Urbańczyk, 2022). You \"never heard\" of the worst thing your community does because never hearing is the job. And \"I have heard a prononcon doing that\", with no case attached, is the \"no, you\" of someone caught red-handed.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 290,
+         "end": 314
+        },
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 17
+        }
+       ]
       }
      ]
     ],
     [
-     "Sources are declared cherry-picked by someone who states",
+     "\"Conflating shippers with conservatism as a whole and those christians.\" Nothing to conflate in a fact, a high number of Antibraincells are raised Christian and conservative.",
+     [
+      {
+       "type": "text",
+       "text": "\"Conflating shippers with conservatism as a whole and those christians.\""
+      },
+      {
+       "type": "text",
+       "text": "Nothing to conflate in a fact, a high number of Antibraincells are raised Christian and conservative.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Academic coverage analyzes the anti movement as a moral panic and a harassment campaign (https://en.wikipedia.org/wiki/Shipping_discourse), and a Ghent University thesis is titled after its morality policing (Larsen, \"It Makes Me, a Minor, Uncomfortable: Media and Morality in Anti-Shippers' Policing of Online Fandom\", 2021).",
+     [
+      {
+       "type": "text",
+       "text": "Academic coverage analyzes the anti movement as a moral panic and a harassment campaign, and a Ghent University thesis is titled after its morality policing (Larsen, \"It Makes Me, a Minor, Uncomfortable: Media and Morality in Anti-Shippers' Policing of Online Fandom\", 2021).",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://en.wikipedia.org/wiki/Shipping_discourse",
+         "start": 0,
+         "end": 17
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Getting content removed from websites or hidden is your movement's stated goal (https://fanlore.org/wiki/Anti-shipper), and the journal article about it is titled after your \"call for exclusion of sensitive content\" (Urbańczyk, 2022). You asked whether that makes you victim blamers and queerphobes and rushed to answer \"False\" yourself. The literature answers differently: victims told they deserved it (Aburime, 3.2), queer and female fans as the main targets of the best-documented anti campaign (Drouin), anti-trans belief and anti-Asian prejudice driving the hostility (Aburime, 2024).",
+     [
+      {
+       "type": "text",
+       "text": "Getting content removed from websites or hidden is your movement's stated goal, and the journal article about it is titled after your \"call for exclusion of sensitive content\" (Urbańczyk, 2022). You asked whether that makes you victim blamers and queerphobes and rushed to answer \"False\" yourself. The literature answers differently: victims told they deserved it (Aburime, 3.2), queer and female fans as the main targets of the best-documented anti campaign (Drouin), anti-trans belief and anti-Asian prejudice driving the hostility (Aburime, 2024).",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://fanlore.org/wiki/Anti-shipper",
+         "start": 51,
+         "end": 78
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Your doubt is worth nothing against a published article. Antis told sexual assault victims the assault was deserved because of what they read (Aburime, 3.2), and turned on their own members who left, with threats to beat one of them to death (2.4). Blaming victims is routine in your community, and you are doing it in this very bracket by doubting them out loud.",
+     [
+      {
+       "type": "text",
+       "text": "Your doubt is worth nothing against a published article. Antis told sexual assault victims the assault was deserved because of what they read (Aburime, 3.2), and turned on their own members who left, with threats to beat one of them to death (2.4). Blaming victims is routine in your community, and you are doing it in this very bracket by doubting them out loud.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 56
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "\"Educate yourself on what 'cherry picking' is???\" - No need, I am more Educated than you on the subject matter and argumentative fallacies.",
+     [
+      {
+       "type": "text",
+       "text": "\"Educate yourself on what 'cherry picking' is???\""
+      },
+      {
+       "type": "text",
+       "text": "No need, I am more Educated than you on the subject matter and argumentative fallacies.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Their excuse is followed immediately by \"Never heard of the predatory issue.\" Sources are declared cherry-picked by someone who states they have not encountered them and who has failed to provide any valid evidence, nothing to cherry pick out of nothing.",
+     [
+      {
+       "type": "text",
+       "text": "Their excuse is followed immediately by \"Never heard of the predatory issue.\" Sources are declared cherry-picked by someone who states they have not encountered them and who has failed to provide any valid evidence, nothing to cherry pick out of nothing.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Also the response is deflection; it's playing semantics rather than addressing the issue.\"  This is Deflection X10 on your post just now, the evidence of your people running a cult and a grooming ring was against YOU, your attempts to move the goalpost and deflect your many victims back to the people who documented it is trying to play the mental gymnastics game to justify your cult's deplorable actions.",
      [
       {
        "type": "text",
@@ -6126,70 +7255,416 @@
       },
       {
        "type": "text",
-       "text": "Everything you cannot answer becomes \"deflection\". The law was deflection. The question of who pays for therapy was deflection. The sources were deflection. It is the only word you have left, and you spend it every single time a fact lands."
-      },
-      {
-       "type": "text",
-       "text": "\"There should be ! instead of ?.\""
-      },
-      {
-       "type": "text",
-       "text": "A punctuation correction from the person who wrote \"hypocracy\" in the content warning, again in the closing line and again in the tags, along with \"screncaps\", \"antisemetic\", \"damaged control\" and \"that sentence don't make sense\". Proofread your own reply before grading a foreign speaker's."
+       "text": "This is Deflection X10 on your post just now, the evidence of your people running a cult and a grooming ring was against YOU, your attempts to move the goalpost and deflect your many victims back to the people who documented it is trying to play the mental gymnastics game to justify your cult's deplorable actions.",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "Stanford's 2024 study of the CyberTipline",
+     "Everything you cannot answer becomes \"deflection\". The law was deflection. The question of who pays for therapy was deflection. The sources were deflection. It is the only word you have left, and it is, guess what?",
      [
       {
        "type": "text",
-       "text": "\"nor the centering\""
-      },
-      {
-       "type": "text",
-       "text": "You do not understand centering, in a reply where a stranger's coping is judged by whether it is \"triggering for my own abuse\". That is centering, written by you, about yourself, a few lines further down."
+       "text": "Everything you cannot answer becomes \"deflection\". The law was deflection. The question of who pays for therapy was deflection. The sources were deflection. It is the only word you have left, and it is, guess what?",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 157,
+         "end": 190
+        }
+       ]
       }
      ]
     ],
     [
-     "Harassment is a finding about antis in a doctoral dissertation",
+     "DEFLECTION.",
      [
       {
        "type": "text",
-       "text": "\"nazi,\" \"puritan,\" \"censorship,\" \"fascist,\" \"cult\" and \"harassment.\""
-      },
-      {
-       "type": "text",
-       "text": "\"Cult\" is in the title of a journal essay about your movement, which measures it against the BITE model of behaviour, information, thought and emotional control (Aburime, 2021). \"Censorship\" is your stated programme, content removed or hidden (https://fanlore.org/wiki/Anti-shipper). \"Puritan\" is what a thesis on your morality policing is about (Larsen, 2021), and academic coverage files the whole movement under moral panic. \"Harassment\" is your documented method. Not one of those words was belittled. Each was used with its dictionary meaning, about the people it describes, and it burns."
-      },
-      {
-       "type": "text",
-       "text": "\"'It's not healthy to cope by writing sexual abuse that doesn't help the victim, and triggering for my own abuse.'\" and \"'You're appropriating my trauma!!!!'\""
-      },
-      {
-       "type": "text",
-       "text": "Whether it helps the victim is decided by the victim who wrote it and by the people who treat them, and both the clinical trials and the interviews say it does (Sloan et al., 2018 and 2023; https://red.library.usd.edu/diss-thesis/312). Your being triggered by a story you had to search for, click through a warning to open and choose to keep reading demonstrates one thing: you ignored every tool built to keep it away from you. Your trauma gives you authority over your own recovery and over nobody else's. Demanding that other survivors stop writing because of how it makes you feel is taking their experience and making it about you, which is the exact meaning of the words you put in mocking exclamation marks."
-      },
-      {
-       "type": "text",
-       "text": "\"Drinking or vaping the sorrows away isn't any more helpful than steeping in the trauma, constantly revisiting it (and other trauma/trauma of others), and escalating it!\""
-      },
-      {
-       "type": "text",
-       "text": "Alcohol damages a liver. Writing is prescribed. Written Exposure Therapy is five sessions of doing precisely what you call steeping, and it matched the two leading PTSD treatments in randomized trials (https://pubmed.ncbi.nlm.nih.gov/29344631/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10448372). \"Escalating\" has no study behind it, it is a scary word you reached for. You compared a survivor's notebook to an addiction, and that is a vile thing to say to traumatized people."
-      },
-      {
-       "type": "text",
-       "text": "\"Fancy words to just… deflect. It's NOT about 'discomfort,' it's about these people rejecting all responsibility of their actions ('well tagging,' 'well you're not babies,' 'well I have freedom of speech and creativity,' 'well I'm a huge victim'!)\""
-      },
-      {
-       "type": "text",
-       "text": "Tagging is the responsibility. Rating, warning, tagging and filtering are the entire system of responsibility a fiction archive has, and the authors you hate use it while your side hijacks it (Urbańczyk, 2022). Mocking \"I'm a huge victim\" in a baby voice, at survivors, is the mask slipping. The responsibility your side keeps dodging is for the threats, the doxxing, the hospital stays and the CSAM."
+       "text": "DEFLECTION.",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 11
+        }
+       ],
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "On the other side of the scale: a Tumblr tag",
+     "A punctuation correction from the person who wrote \"hypocracy\" in the content warning, again in the closing line and again in the tags, along with \"screncaps\", \"antisemetic\", \"damaged control\" and \"that sentence don't make sense\". Proofread your own reply before grading a foreign speaker's whose linguistic skills far supersede yours in every language.",
+     [
+      {
+       "type": "text",
+       "text": "A punctuation correction from the person who wrote \"hypocracy\" in the content warning, again in the closing line and again in the tags, along with \"screncaps\", \"antisemetic\", \"damaged control\" and \"that sentence don't make sense\". Proofread your own reply before grading a foreign speaker's whose linguistic skills far supersede yours in every language.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Offenders using code words is the reason child protection organisations ask everyone else to drop them. INHOPE and the IWF direct the public to say CSAM, because \"child porn\" and its abbreviations imply consent and legitimacy (https://inhope.org/EN/articles/child-sexual-abuse-material-vs-child-porn and https://iwf.org.uk/news-media/blogs/child-sexual-abuse-material-vs-child-porn-why-language-matters/).",
+     [
+      {
+       "type": "text",
+       "text": "Offenders using code words is the reason child protection organisations ask everyone else to drop them. INHOPE and the IWF direct the public to say CSAM, because \"child porn\" and its abbreviations imply consent and legitimacy.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://iwf.org.uk/news-media/blogs/child-sexual-abuse-material-vs-child-porn-why-language-matters/",
+         "start": 115,
+         "end": 122
+        },
+        {
+         "type": "link",
+         "url": "https://inhope.org/EN/articles/child-sexual-abuse-material-vs-child-porn",
+         "start": 104,
+         "end": 110
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Shippers are the ones sharing tip lines at all. I don't understand what this clogging is supposed to mean\" - No.",
+     [
+      {
+       "type": "text",
+       "text": "\"Shippers are the ones sharing tip lines at all. I don't understand what this clogging is supposed to mean\""
+      },
+      {
+       "type": "text",
+       "text": "No.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Stanford's 2024 study of the CyberTipline found law enforcement overwhelmed by volume and unable to prioritize because so many reports are low quality (https://purl.stanford.edu/pr592kc5483). A report about a drawing or a fic contains no child to find and takes a place in that queue ahead of one that does.",
+     [
+      {
+       "type": "text",
+       "text": "Stanford's 2024 study of the CyberTipline found law enforcement overwhelmed by volume and unable to prioritize because so many reports are low quality. A report about a drawing or a fic contains no child to find and takes a place in that queue ahead of one that does.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://purl.stanford.edu/pr592kc5483",
+         "start": 0,
+         "end": 41
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "You do not understand centering, in a reply where a stranger's coping is judged by whether it is \"triggering for my own abuse\". That is centering, written by you, about yourself, a few lines further down.",
+     [
+      {
+       "type": "text",
+       "text": "You do not understand centering, in a reply where a stranger's coping is judged by whether it is \"triggering for my own abuse\". That is centering, written by you, about yourself, a few lines further down.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Shippers aren't the ones belittling the meaning of terms like… 'harassment.' Nor weaponize victimhood and trauma.\" - Yes, yes they are, those are the very things you're known for, and the lack of self awareness not understanding the sheer abundance of people your community has done all of these to is a glaring sign of malicious incompetence.",
+     [
+      {
+       "type": "text",
+       "text": "\"Shippers aren't the ones belittling the meaning of terms like… 'harassment.' Nor weaponize victimhood and trauma.\""
+      },
+      {
+       "type": "text",
+       "text": "Yes, yes they are, those are the very things you're known for, and the lack of self awareness not understanding the sheer abundance of people your community has done all of these to is a glaring sign of malicious incompetence.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Harassment is a finding about antis in a doctoral dissertation, three theses and two journal articles. The word keeps its meaning. The reply would prefer it lost its address.",
+     [
+      {
+       "type": "text",
+       "text": "Harassment is a finding about antis in a doctoral dissertation, three theses and two journal articles. The word keeps its meaning. The reply would prefer it lost its address.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Cult\" is in the title of a journal essay about your movement, which measures it against the BITE model of behaviour, information, thought and emotional control (Aburime, 2021). \"Censorship\" is your stated programme, content removed or hidden (https://fanlore.org/wiki/Anti-shipper). \"Puritan\" is what a thesis on your morality policing is about (Larsen, 2021), and academic coverage files the whole movement under moral panic. \"Harassment\" is your documented method. Not one of those words was belittled. Each was used with its dictionary meaning, about the people it describes, and it burns.",
+     [
+      {
+       "type": "text",
+       "text": "\"Cult\" is in the title of a journal essay about your movement, which measures it against the BITE model of behaviour, information, thought and emotional control (Aburime, 2021). \"Censorship\" is your stated programme, content removed or hidden. \"Puritan\" is what a thesis on your morality policing is about (Larsen, 2021), and academic coverage files the whole movement under moral panic. \"Harassment\" is your documented method. Not one of those words was belittled. Each was used with its dictionary meaning, about the people it describes, and it burns.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://fanlore.org/wiki/Anti-shipper",
+         "start": 194,
+         "end": 215
+        },
+        {
+         "type": "bold",
+         "start": 540,
+         "end": 552
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Whether it helps the victim is decided by the victim who wrote it and by the people who treat them, and both the clinical trials and the interviews say it does (Sloan et al., 2018 and 2023; https://red.library.usd.edu/diss-thesis/312). Your being triggered by a story you had to search for, click through a warning to open and choose to keep reading demonstrates one thing: you ignored every tool built to keep it away from you. Your trauma gives you authority over your own recovery and over nobody else's. Demanding that other survivors stop writing because of how it makes you feel is taking their experience and making it about you, which is the exact meaning of the words you put in mocking exclamation marks.",
+     [
+      {
+       "type": "text",
+       "text": "Whether it helps the victim is decided by the victim who wrote it and by the people who treat them, and both the clinical trials and the interviews say it does (Sloan et al., 2018 and 2023). Your being triggered by a story you had to search for, click through a warning to open and choose to keep reading demonstrates one thing: you ignored every tool built to keep it away from you. Your trauma gives you authority over your own recovery and over nobody else's. Demanding that other survivors stop writing because of how it makes you feel is taking their experience and making it about you, which is the exact meaning of the words you put in mocking exclamation marks.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://red.library.usd.edu/diss-thesis/312",
+         "start": 133,
+         "end": 147
+        },
+        {
+         "type": "bold",
+         "start": 384,
+         "end": 462
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Alcohol damages a liver. Writing is prescribed. Written Exposure Therapy is five sessions of doing precisely what you call steeping, and it matched the two leading PTSD treatments in randomized trials (https://pubmed.ncbi.nlm.nih.gov/29344631/ and https://pmc.ncbi.nlm.nih.gov/articles/PMC10448372). \"Escalating\" has no study behind it, it is a scary word you reached for. You compared a survivor's notebook to an addiction, and that is a vile thing to say to traumatized people.",
+     [
+      {
+       "type": "text",
+       "text": "Alcohol damages a liver. Writing is prescribed. Written Exposure Therapy is five sessions of doing precisely what you call steeping, and it matched the two leading PTSD treatments in randomized trials. \"Escalating\" has no study behind it, it is a scary word you reached for. You compared a survivor's notebook to an addiction, and that is a vile thing to say to traumatized people.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448372",
+         "start": 183,
+         "end": 200
+        },
+        {
+         "type": "link",
+         "url": "https://pubmed.ncbi.nlm.nih.gov/29344631/",
+         "start": 48,
+         "end": 72
+        },
+        {
+         "type": "bold",
+         "start": 25,
+         "end": 47
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Fancy words to just… deflect.\" Yes, keep deflecting. X12 just now. \"It's NOT about 'discomfort,' it's about these people rejecting all responsibility of their actions ('well tagging,' 'well you're not babies,' 'well I have freedom of speech and creativity,' 'well I'm a huge victim'!)\" x13; address the fact your community has academia made about them actively perpetrating against children, instead of repeatedly using the word victim as a lousy excuse to deflect any and all responsibility for your actions.",
+     [
+      {
+       "type": "text",
+       "text": "\"Fancy words to just… deflect.\""
+      },
+      {
+       "type": "text",
+       "text": "Yes, keep deflecting. X12 just now. \"It's NOT about 'discomfort,' it's about these people rejecting all responsibility of their actions ('well tagging,' 'well you're not babies,' 'well I have freedom of speech and creativity,' 'well I'm a huge victim'!)\" x13; address the fact your community has academia made about them actively perpetrating against children, instead of repeatedly using the word victim as a lousy excuse to deflect any and all responsibility for your actions.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Tagging is the responsibility. Rating, warning, tagging and filtering are the entire system of responsibility a fiction archive has, and the authors you hate use it while your side hijacks it (Urbańczyk, 2022). Mocking \"I'm a huge victim\" in a baby voice, at survivors, is the mask slipping. The responsibility your side keeps dodging is for the threats, the doxxing, the hospital stays and the CSAM.",
+     [
+      {
+       "type": "text",
+       "text": "Tagging is the responsibility. Rating, warning, tagging and filtering are the entire system of responsibility a fiction archive has, and the authors you hate use it while your side hijacks it (Urbańczyk, 2022). Mocking \"I'm a huge victim\" in a baby voice, at survivors, is the mask slipping. The responsibility your side keeps dodging is for the threats, the doxxing, the hospital stays and the CSAM.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 30
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "You skipped the post WITH the links to deflect onto a post with screenshots to argue it instead because you couldn't combat the evidence, that doesn't work with me.",
+     [
+      {
+       "type": "text",
+       "text": "You skipped the post WITH the links to deflect onto a post with screenshots to argue it instead because you couldn't combat the evidence, that doesn't work with me.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "The links, with what each one is:",
+     [
+      {
+       "type": "text",
+       "text": "The links, with what each one is:",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Drouin, \"'Fans are Going to See it Any Way They Want': The Rhetorics of the Voltron: Legendary Defender Fandom\", Bowling Green State University, 2021. Doctoral dissertation. https://scholarworks.bgsu.edu/eng_diss/98",
+     [
+      {
+       "type": "text",
+       "text": "Drouin, \"'Fans are Going to See it Any Way They Want': The Rhetorics of the Voltron: Legendary Defender Fandom\", Bowling Green State University, 2021. Doctoral dissertation.",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://scholarworks.bgsu.edu/eng_diss/98",
+         "start": 0,
+         "end": 173
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Aburime, \"Hate narratives, conditioned language and networked harassment: A new breed of anti-shipper and anti-fan - antis\", Journal of Fandom Studies 10 (2-3), 2022. Journal article. https://doi.org/10.1386/jfs_00060_1",
+     [
+      {
+       "type": "text",
+       "text": "Aburime, \"Hate narratives, conditioned language and networked harassment: A new breed of anti-shipper and anti-fan - antis\", Journal of Fandom Studies 10 (2-3), 2022. Journal article.",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://doi.org/10.1386/jfs_00060_1",
+         "start": 0,
+         "end": 183
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Urbańczyk, \"Finding a Dead Dove in the Refrigerator\", Przegląd Kulturoznawczy no. 3 (53), 2022. Journal article. https://doi.org/10.4467/20843860PK.22.027.16616",
+     [
+      {
+       "type": "text",
+       "text": "Urbańczyk, \"Finding a Dead Dove in the Refrigerator\", Przegląd Kulturoznawczy no. 3 (53), 2022. Journal article.",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://doi.org/10.4467/20843860PK.22.027.16616",
+         "start": 0,
+         "end": 112
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Aburime, \"The cult structure of the American anti\", Transformative Works and Cultures no. 36, 2021. Symposium essay in an academic journal. https://doi.org/10.3983/twc.2021.2147",
+     [
+      {
+       "type": "text",
+       "text": "Aburime, \"The cult structure of the American anti\", Transformative Works and Cultures no. 36, 2021. Symposium essay in an academic journal.",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://doi.org/10.3983/twc.2021.2147",
+         "start": 0,
+         "end": 139
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Stone, \"The Antagonistic Anatomy of Anti-shippers: A Thematic Analysis\", John Jay College of Criminal Justice (CUNY), 2023. MA thesis in forensic psychology. https://academicworks.cuny.edu/jj_etds/297",
+     [
+      {
+       "type": "text",
+       "text": "Stone, \"The Antagonistic Anatomy of Anti-shippers: A Thematic Analysis\", John Jay College of Criminal Justice (CUNY), 2023. MA thesis in forensic psychology.",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://academicworks.cuny.edu/jj_etds/297",
+         "start": 0,
+         "end": 157
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Bradburn, \"Fans Like Us: Anti-shipping, Othering, and the Reauthoring of Fandom\", UNC Charlotte. Master's thesis. https://ninercommons.charlotte.edu/record/2632",
+     [
+      {
+       "type": "text",
+       "text": "Bradburn, \"Fans Like Us: Anti-shipping, Othering, and the Reauthoring of Fandom\", UNC Charlotte. Master's thesis.",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://ninercommons.charlotte.edu/record/2632",
+         "start": 0,
+         "end": 113
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Rosenberg, \"'Writing To Cope': Anti-Shipping Rhetoric in Media Fandom\", Electronic Literature Organization conference, 2021. Conference paper. https://elmcip.net/node/16301",
+     [
+      {
+       "type": "text",
+       "text": "Rosenberg, \"'Writing To Cope': Anti-Shipping Rhetoric in Media Fandom\", Electronic Literature Organization conference, 2021. Conference paper.",
+       "subtype": "unordered-list-item",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://elmcip.net/node/16301",
+         "start": 0,
+         "end": 142
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "A doctorate, two journal articles, a journal essay, three theses from three universities, a conference paper and a chapter from an academic press. On the other side of the scale: a Tumblr tag.",
+     [
+      {
+       "type": "text",
+       "text": "A doctorate, two journal articles, a journal essay, three theses from three universities, a conference paper and a chapter from an academic press. On the other side of the scale: a Tumblr tag.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 147,
+         "end": 192
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "\"Is this source another fucking thesis that paints stating victimhood as harassment?\" - \"is this another fucking thesis that calls me and my fellow antis out for wanting to be professional victims while telling minors to get raped sending them porn or harassing them into suicide?!\" ",
      [
       {
        "type": "text",
@@ -6197,92 +7672,620 @@
       },
       {
        "type": "text",
-       "text": "You had not opened it. You asked what it was, guessed, and got angry at your own guess. The theses study death threats, doxxing, slurs and false sexual-crime accusations (Stone; Bradburn; Drouin). Renaming all of that \"stating victimhood\" is the DARVO your whole reply runs on, with the harassers recast as the injured party."
+       "text": "\"is this another fucking thesis that calls me and my fellow antis out for wanting to be professional victims while telling minors to get raped sending them porn or harassing them into suicide?!\"",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "The evidence describes conduct: victims told they deserved it",
+     "You had not opened it. You asked what it was, guessed, and got angry at your own guess. The theses study death threats, doxxing, slurs and false sexual-crime accusations (Stone; Bradburn; Drouin). Renaming all of that \"stating victimhood\" is the DARVO your whole reply runs on, with the harassers recast as the injured party.",
      [
       {
        "type": "text",
-       "text": "\"Nope! Only prononcons say that! Again, the issue is irresponsibly depicting abuse and flooding accessible fandom spaces with it (and harassing anyone who disagrees).\""
-      },
-      {
-       "type": "text",
-       "text": "\"Harassing anyone who disagrees\" is the summary of your movement in academic print, and you typed it about someone else with a straight face. Creators driven out with vitriolic messages (Bradburn). Group harassment, doxxing and public shaming (Rosenberg). A researcher harassed for asking questions (Drouin). Disagreeing with antis is the most dangerous thing a fan can do, and study after study says so."
+       "text": "You had not opened it. You asked what it was, guessed, and got angry at your own guess. The theses study death threats, doxxing, slurs and false sexual-crime accusations (Stone; Bradburn; Drouin). Renaming all of that \"stating victimhood\" is the DARVO your whole reply runs on, with the harassers recast as the injured party.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 22
+        }
+       ]
       }
      ]
     ],
     [
-     "Fifty years of studies have failed to show",
+     "\"Shippers ADVOCATE for victims by sharing resources, spreading consent education…\" - and harassing children you dogpile into killing themselves, yes.",
      [
       {
        "type": "text",
-       "text": "\"Other harm is RACISM, SEXISM, ABLEISM, INTERSEXISM, QUEERPHOBIA, and XENOPHOBIA, all of which includes fetishization!\""
+       "text": "\"Shippers ADVOCATE for victims by sharing resources, spreading consent education…\""
       },
       {
        "type": "text",
-       "text": "A list of every bigotry in capitals, written by the person who a few paragraphs earlier called the media of Asian countries soft porn. Xenophobia is in your reply. Ableism is in your reply, in the demand that mentally ill people be \"treated\" on your say-so. Queerphobia is in your movement's file: queer and female fans were its main targets (Drouin) and anti-trans belief is one of its engines (Aburime, 2024). You listed your own community's sins and filed them under somebody else."
+       "text": "And harassing children you dogpile into killing themselves, yes.",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "Research assigns the habit to antis: frequent references",
+     "The list describes a self-image. The evidence describes conduct: victims told they deserved it, creators told to kill themselves, pornography mailed to people who never asked for it. Consent education, from the senders of unsolicited porn.",
      [
       {
        "type": "text",
-       "text": "\"AND defend other prononcons for anything even if they have indeed caused rEaL, tAngIbLe harm (don't forget self proclaimed pedos in the community).\" and \"Literally, got called a 'chomo' for sharing resources\""
+       "text": "The list describes a self-image. The evidence describes conduct: victims told they deserved it, creators told to kill themselves, pornography mailed to people who never asked for it. Consent education, from the senders of unsolicited porn.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Nope! Only prononcons-\" Overruled, antishippers say all of that INDEPENDANTLY of what you want. the issue is your irresponsibly harassment of abuse victims and flooding accessible fandom spaces with it (and harassing anyone who disagrees).\"",
+     [
+      {
+       "type": "text",
+       "text": "\"Nope! Only prononcons-\""
       },
       {
        "type": "text",
-       "text": "The mocking capitals on \"real, tangible harm\" are the most honest thing in your reply. Real harm is a joke to you unless it can be pinned on a shipper. One person was rude to you once, and that is your evidence. Against it: hospitalizations, stalking, death threats to a family, CSAM. And \"self proclaimed pedos in the community\", repeated for the third time with no name, no link and no screenshot, is the pedophile accusation \"for no reason\" that you swore two lines earlier only the other side makes."
+       "text": "Overruled, antishippers say all of that INDEPENDANTLY of what you want. the issue is your irresponsibly harassment of abuse victims and flooding accessible fandom spaces with it (and harassing anyone who disagrees).\"",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Harassing anyone who disagrees\" is the summary of your movement in academic print. Creators driven out with vitriolic messages (Bradburn). Group harassment, doxxing and public shaming (Rosenberg). A researcher harassed for asking questions (Drouin). Disagreeing with antis is the most dangerous thing a fan can do, and study after study says so.",
+     [
+      {
+       "type": "text",
+       "text": "\"Harassing anyone who disagrees\" is the summary of your movement in academic print. Creators driven out with vitriolic messages (Bradburn). Group harassment, doxxing and public shaming (Rosenberg). A researcher harassed for asking questions (Drouin). Disagreeing with antis is the most dangerous thing a fan can do, and study after study says so.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 251,
+         "end": 314
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "\"The 'tangible harm society already does' is RAPE CULTURE\" and \"Representation matters!\" - YES, IT DOES! and your representation is making a mockery of victims.",
+     [
+      {
+       "type": "text",
+       "text": "\"The 'tangible harm society already does' is RAPE CULTURE\" and \"Representation matters!\""
       },
       {
        "type": "text",
-       "text": "\"The first half of that sentence don't make sense, honestly.\" and \"taps areas of hypocracy, falsehoods, and apparent projection.\""
+       "text": "YES, IT DOES! and your representation is making a mockery of victims.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "RAPE CULTURE is the issue I've been pointing out from the start perpetuated by Antishippers that exacerbates the tangible harm society already does.",
+     [
+      {
+       "type": "text",
+       "text": "RAPE CULTURE is the issue I've been pointing out from the start perpetuated by Antishippers that exacerbates the tangible harm society already does.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Fifty years of studies have failed to show that depicting a crime in fiction produces the crime (Ferguson and Hartley, above). The tangible harm with dates, names of institutions and hospital stays attached is anti harassment.",
+     [
+      {
+       "type": "text",
+       "text": "Fifty years of studies have failed to show that depicting a crime in fiction produces the crime (Ferguson and Hartley, above). The tangible harm with dates, names of institutions and hospital stays attached is anti harassment.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "A list of every bigotry in capitals, written by the person who a few paragraphs earlier called the media of Asian countries soft porn. Xenophobia is in your reply. Ableism is in your reply, in the demand that mentally ill people be \"treated\" on your say-so. Queerphobia is in your movement's file: queer and female fans were its main targets (Drouin) and anti-trans belief is one of its engines (Aburime, 2024). You listed your own community's sins and filed them under somebody else.",
+     [
+      {
+       "type": "text",
+       "text": "A list of every bigotry in capitals, written by the person who a few paragraphs earlier called the media of Asian countries soft porn. Xenophobia is in your reply. Ableism is in your reply, in the demand that mentally ill people be \"treated\" on your say-so. Queerphobia is in your movement's file: queer and female fans were its main targets (Drouin) and anti-trans belief is one of its engines (Aburime, 2024). You listed your own community's sins and filed them under somebody else.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 412,
+         "end": 484
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Your MILLIONS of victims are not NO REASON just because it makes YOU uncomfortable, that's everything Antibraincells do, falsely accuse people of being pedophiles without evidence, ESPECIALLY MINORS, and have thousands of offending pedophiles in your ranks.",
+     [
+      {
+       "type": "text",
+       "text": "Your MILLIONS of victims are not NO REASON just because it makes YOU uncomfortable, that's everything Antibraincells do, falsely accuse people of being pedophiles without evidence, ESPECIALLY MINORS, and have thousands of offending pedophiles in your ranks.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Research assigns the habit to antis: frequent references to pedophilia used to justify harassment (Stone), creators labelled sexual criminals to push them out (Bradburn), teenagers called pedophiles over a day's age difference (Aburime, 4.3).",
+     [
+      {
+       "type": "text",
+       "text": "Research assigns the habit to antis: frequent references to pedophilia used to justify harassment (Stone), creators labelled sexual criminals to push them out (Bradburn), teenagers called pedophiles over a day's age difference (Aburime, 4.3).",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"AND defend other prononcons for anything\" That's why I call them out, it's my merit not yours, YOUR CULT does it to the same exact degree and I call you out as well. \"even if they have indeed caused rEaL, tAngIbLe harm \" mocking harm to victims and wanting to be the victims of victimizing others os pathetic and expected behavior from your ilk \" (don't forget self proclaimed pedos in the community).\" Who I expose and are in majority part of yoursand \"Literally, got called a 'chomo' for sharing resources\" you get called a chomo if you're a child molester or support them, pick your poison. ",
+     [
+      {
+       "type": "text",
+       "text": "\"AND defend other prononcons for anything\""
       },
       {
        "type": "text",
-       "text": "\"Don't make sense\", says the grammar teacher. It is spelled hypocrisy, and you got it wrong three times in a post about how other people cannot write. Projection is accusing a stranger of harassment, grooming, racism and weaponizing trauma in a reply where every one of those accusations has a citation pointing straight back at your own side."
+       "text": "That's why I call them out, it's my merit not yours, YOUR CULT does it to the same exact degree and I call you out as well. \"even if they have indeed caused rEaL, tAngIbLe harm \" mocking harm to victims and wanting to be the victims of victimizing others os pathetic and expected behavior from your ilk \" (don't forget self proclaimed pedos in the community).\" Who I expose and are in majority part of yoursand \"Literally, got called a 'chomo' for sharing resources\" you get called a chomo if you're a child molester or support them, pick your poison.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "The mocking capitals on \"real, tangible harm\" are the most honest thing in your reply. Real harm is a joke to you unless it can be pinned on a shipper. One person was rude to you once, and that is your evidence. Against it: hospitalizations, stalking, death threats to many and their families, CSAM. And \"self proclaimed pedos in the community\", repeated for the third time with no name, no link and no screenshot, is the pedophile accusation \"for no reason\" that you swore two lines earlier only the other side makes.",
+     [
+      {
+       "type": "text",
+       "text": "The mocking capitals on \"real, tangible harm\" are the most honest thing in your reply. Real harm is a joke to you unless it can be pinned on a shipper. One person was rude to you once, and that is your evidence. Against it: hospitalizations, stalking, death threats to many and their families, CSAM. And \"self proclaimed pedos in the community\", repeated for the third time with no name, no link and no screenshot, is the pedophile accusation \"for no reason\" that you swore two lines earlier only the other side makes.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 87,
+         "end": 151
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "\"The first half of that sentence don't make sense, honestly.\" It makes perfect sense and your lack of literacy doesn't negate it's validity, your \"taps areas of hypocracy, falsehoods, and apparent projection.\"are an admission with that guilty conscience of your hypocrisy, falsehoods, and proven projection.",
+     [
+      {
+       "type": "text",
+       "text": "\"The first half of that sentence don't make sense, honestly.\""
       },
+      {
+       "type": "text",
+       "text": "It makes perfect sense and your lack of literacy doesn't negate it's validity, your \"taps areas of hypocracy, falsehoods, and apparent projection.\"are an admission with that guilty conscience of your hypocrisy, falsehoods, and proven projection.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"Don't make sense\", says the grammar teacher. It is spelled hypocrisy, and you got it wrong three times in a post about how other people cannot write. Projection is deflecting your cult's harassment, grooming, racism and weaponizing trauma in a reply where every one of those accusations has a citation pointing straight back at your own side.",
+     [
+      {
+       "type": "text",
+       "text": "\"Don't make sense\", says the grammar teacher. It is spelled hypocrisy, and you got it wrong three times in a post about how other people cannot write. Projection is deflecting your cult's harassment, grooming, racism and weaponizing trauma in a reply where every one of those accusations has a citation pointing straight back at your own side.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://reset-the-clock-remastered-2024.pages.dev/",
+         "start": 151,
+         "end": 161
+        },
+        {
+         "type": "bold",
+         "start": 46,
+         "end": 69
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "\"That's all I can do. Again, wasn't exhaustive and lots of accounts for anyone to find if they want to look more. I gave you a start.\" To sum up all you could do: nothing, your list of accounts are an isolated area of fellow birds and yes men like yourself that don't represent anybody and have no empirical value ",
+     [
       {
        "type": "text",
        "text": "\"That's all I can do. Again, wasn't exhaustive and lots of accounts for anyone to find if they want to look more. I gave you a start.\""
       },
       {
        "type": "text",
-       "text": "\"Go find it yourselves\", from the person who opened by promising never to send readers off to search. You gave them a start and no finish because there is nothing at the end of it."
+       "text": "To sum up all you could do: nothing, your list of accounts are an isolated area of fellow birds and yes men like yourself that don't represent anybody and have no empirical value",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "Research calls it an ideologically affiliated group (Stone)",
+     "\"Go find it yourselves\", from the person who opened by promising never to send readers off to search. You gave them a start and no finish because there is nothing at the end of it.",
      [
       {
        "type": "text",
-       "text": "\"there's no place to congregate and be safe (we repeat things because it's fucking true such as fiction affects reality)\" and \"r/AO3 is an echochamber.\""
-      },
-      {
-       "type": "text",
-       "text": "\"We repeat things because it's true\" is how a chant works, and \"conditioned language\" is in the title of the journal article about your movement (Aburime, 2022). A subreddit about AO3 that agrees with AO3's own rules is on topic. You arrived at someone else's house, demanded they redecorate, and when they said no you called it false advertising. The people with no safe place are the ones your community doxxes."
-      },
-      {
-       "type": "text",
-       "text": "\"Again: DO NOT INTERACT with me, prononcons. It IS a valid boundary. Y'all educate yourselves on full and true consent. I've had enough of your harassment.\""
-      },
-      {
-       "type": "text",
-       "text": "You wrote pages about a person, linked their blog, quoted their entire post, accused them of harm attempts and then demanded silence in return. A boundary covers your own inbox. It has never covered a public accusation, and it never will. Consent education from a community that mails unsolicited pornography and CSAM to strangers (Drouin; Urbańczyk) is obscene."
+       "text": "\"Go find it yourselves\", from the person who opened by promising never to send readers off to search. You gave them a start and no finish because there is nothing at the end of it.",
+       "subtype": "heading2"
       }
      ]
     ],
     [
-     "Drouin (2021), doctoral dissertation, BGSU.",
+     "\"I do not consider 'antiship' a community\" - doesn't matter what you consider it, this isn't about what you want, as selfish and entitled as you are.",
      [
       {
        "type": "text",
-       "text": "Dym et al. (2019), LGBTQ fanfiction authors and trauma recovery. https://cmci.colorado.edu/idlab/assets/bibliography/pdf/Dym2019-cscw-comingoutokay.pdf\nFanlore, Anti-shipper. https://fanlore.org/wiki/Anti-shipper\nFanlore, Discourse Demographics Survey. https://fanlore.org/wiki/Discourse_Demographics_Survey\nAburime (2024), East Asian Journal of Popular Culture. https://doi.org/10.1386/eapc_00119_1\nFanlore, Pro-shipper. https://fanlore.org/wiki/Pro-shipper"
+       "text": "\"I do not consider 'antiship' a community\""
+      },
+      {
+       "type": "text",
+       "text": "Doesn't matter what you consider it, this isn't about what you want, as selfish and entitled as you are.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Research calls it an ideologically affiliated group (Stone) and maps it onto the BITE model used for cults: control of behavior, information, thought and emotion, with shaming, disinformation, fear of expulsion and the trashing of its own members (Aburime). Refusing the membership card leaves the conduct where it is.",
+     [
+      {
+       "type": "text",
+       "text": "Research calls it an ideologically affiliated group (Stone) and maps it onto the BITE model used for cults: control of behavior, information, thought and emotion, with shaming, disinformation, fear of expulsion and the trashing of its own members (Aburime). Refusing the membership card leaves the conduct where it is.",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "\"We repeat things because it's true\" is how a chant works, and \"conditioned language\" is in the title of the journal article about your movement (Aburime, 2022). A subreddit about AO3 that agrees with AO3's own rules is on topic. You arrived at someone else's house, demanded they redecorate, and when they said no you called it false advertising. The people with no safe place are the ones your community doxxes.",
+     [
+      {
+       "type": "text",
+       "text": "\"We repeat things because it's true\" is how a chant works, and \"conditioned language\" is in the title of the journal article about your movement (Aburime, 2022). A subreddit about AO3 that agrees with AO3's own rules is on topic. You arrived at someone else's house, demanded they redecorate, and when they said no you called it false advertising. The people with no safe place are the ones your community doxxes.",
+       "subtype": "heading2",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 348,
+         "end": 413
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Again: DO NOT INTERACT with me, Antibraincells, YOU started the communication It IS a valid boundary. Y'all educate yourselves on full and true consent. I've had enough of your harassment campaigns. Consent education from a community that mails unsolicited pornography and CSAM to strangers (Drouin; Urbańczyk) is where i draw the line, fiction doesn't affect reality, REALITY AFFECTS FICTION ",
+     [
+      {
+       "type": "text",
+       "text": "Again: DO NOT INTERACT with me, Antibraincells, YOU started the communication It IS a valid boundary. Y'all educate yourselves on full and true consent. I've had enough of your harassment campaigns. Consent education from a community that mails unsolicited pornography and CSAM to strangers (Drouin; Urbańczyk) is where i draw the line, fiction doesn't affect reality, REALITY AFFECTS FICTION ",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 197
+        },
+        {
+         "type": "bold",
+         "start": 199,
+         "end": 392
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Two links to confusedgolden's own posts. What affects reality is in the evidence at the top: hospitalizations, a stalked artist, death threats to a family, CSAM in strangers' inboxes. All of it real, all of it done by people who say they are protecting someone.",
+     [
+      {
+       "type": "text",
+       "text": "Two links to confusedgolden's own posts. What affects reality is in the evidence at the top: hospitalizations, a stalked artist, death threats to a family, CSAM in strangers' inboxes. All of it real, all of it done by people who say they are protecting someone.",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 261
+        }
+       ],
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "SOURCES",
+     [
+      {
+       "type": "text",
+       "text": "SOURCES",
+       "subtype": "heading2"
+      }
+     ]
+    ],
+    [
+     "Drouin (2021), doctoral dissertation, BGSU. https://scholarworks.bgsu.edu/eng_diss/98\nUrbańczyk (2022), Przegląd Kulturoznawczy. https://doi.org/10.4467/20843860PK.22.027.16616\nAburime (2021), Transformative Works and Cultures. https://doi.org/10.3983/twc.2021.2147\nAburime (2022), Journal of Fandom Studies. https://doi.org/10.1386/jfs_00060_1\nStone (2023), MA thesis, John Jay College CUNY. https://academicworks.cuny.edu/jj_etds/297\nBradburn, master's thesis, UNC Charlotte. https://ninercommons.charlotte.edu/record/2632\nRosenberg (2021), ELO conference paper. https://elmcip.net/node/16301\nTWC Editor (2022), What Is an Anti? https://doi.org/10.3983/twc.2022.2277\nGeekDad (2018), Toxic Fandom. https://geekdad.com/2018/10/toxic-fandom-when-criticism-and-entitlement-go-too-far\nWikipedia, Shipping discourse. https://en.wikipedia.org/wiki/Shipping_discourse\nWomen's Media Center, Online Abuse 101. https://womensmediacenter.com/speech-project/online-abuse-101\n18 U.S.C. § 2252A. https://www.law.cornell.edu/uscode/text/18/2252A\n18 U.S.C. § 1470. https://www.law.cornell.edu/uscode/text/18/1470\nFerguson & Hartley (2022), Pornography and Sexual Aggression: Can Meta-Analysis Find a Link? https://pubmed.ncbi.nlm.nih.gov/32691692/\nAPA (2020), resolution on violent video games. https://www.apa.org/news/press/releases/2020/03/violent-video-games-behavior\nSloan et al. (2018), JAMA Psychiatry. https://pubmed.ncbi.nlm.nih.gov/29344631/\nSloan et al. (2023), JAMA Psychiatry. https://pmc.ncbi.nlm.nih.gov/articles/PMC10448372\nUniversity of South Dakota thesis on self-insert non-con fanfiction. https://red.library.usd.edu/diss-thesis/312\nAPA, DSM-5 Paraphilic Disorders fact sheet. https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/APA_DSM-5-Paraphilic-Disorders.pdf\nAO3, ratings and warnings. https://archiveofourown.org/admin_posts/31795\nAO3, filters and offensive content. https://archiveofourown.org/admin_posts/31807\nAO3, muting. https://archiveofourown.org/admin_posts/24853\nUnmet need for mental health treatment in the U.S., 2002 to 2016. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6683484/\nINHOPE on CSAM terminology. https://inhope.org/EN/articles/child-sexual-abuse-material-vs-child-porn\nIWF on CSAM terminology. https://iwf.org.uk/news-media/blogs/child-sexual-abuse-material-vs-child-porn-why-language-matters/\nStanford Internet Observatory (2024), The Strengths and Weaknesses of the Online Child Safety Ecosystem. https://purl.stanford.edu/pr592kc5483",
+     [
+      {
+       "type": "text",
+       "text": "Drouin (2021), doctoral dissertation, BGSU.\nUrbańczyk (2022), Przegląd Kulturoznawczy.\nAburime (2021), Transformative Works and Cultures.\nAburime (2022), Journal of Fandom Studies.\nStone (2023), MA thesis, John Jay College CUNY.\nBradburn, master's thesis, UNC Charlotte.\nRosenberg (2021), ELO conference paper.\nTWC Editor (2022), What Is an Anti?\nGeekDad (2018), Toxic Fandom.\nWikipedia, Shipping discourse.\nWomen's Media Center, Online Abuse 101.\n18 U.S.C. § 2252A.\n18 U.S.C. § 1470.\nFerguson & Hartley (2022), Pornography and Sexual Aggression: Can Meta-Analysis Find a Link?\nAPA (2020), resolution on violent video games.\nSloan et al. (2018), JAMA Psychiatry.\nSloan et al. (2023), JAMA Psychiatry.\nUniversity of South Dakota thesis on self-insert non-con fanfiction.\nAPA, DSM-5 Paraphilic Disorders fact sheet.\nAO3, ratings and warnings.\nAO3, filters and offensive content.\nAO3, muting.\nUnmet need for mental health treatment in the U.S., 2002 to 2016.\nINHOPE on CSAM terminology.\nIWF on CSAM terminology.\nStanford Internet Observatory (2024), The Strengths and Weaknesses of the Online Child Safety Ecosystem.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://purl.stanford.edu/pr592kc5483",
+         "start": 1009,
+         "end": 1113
+        },
+        {
+         "type": "link",
+         "url": "https://iwf.org.uk/news-media/blogs/child-sexual-abuse-material-vs-child-porn-why-language-matters/",
+         "start": 984,
+         "end": 1008
+        },
+        {
+         "type": "link",
+         "url": "https://inhope.org/EN/articles/child-sexual-abuse-material-vs-child-porn",
+         "start": 956,
+         "end": 983
+        },
+        {
+         "type": "link",
+         "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6683484/",
+         "start": 890,
+         "end": 955
+        },
+        {
+         "type": "link",
+         "url": "https://archiveofourown.org/admin_posts/24853",
+         "start": 877,
+         "end": 889
+        },
+        {
+         "type": "link",
+         "url": "https://archiveofourown.org/admin_posts/31807",
+         "start": 841,
+         "end": 876
+        },
+        {
+         "type": "link",
+         "url": "https://archiveofourown.org/admin_posts/31795",
+         "start": 814,
+         "end": 840
+        },
+        {
+         "type": "link",
+         "url": "https://www.psychiatry.org/File%20Library/Psychiatrists/Practice/DSM/APA_DSM-5-Paraphilic-Disorders.pdf",
+         "start": 770,
+         "end": 813
+        },
+        {
+         "type": "link",
+         "url": "https://red.library.usd.edu/diss-thesis/312",
+         "start": 701,
+         "end": 769
+        },
+        {
+         "type": "link",
+         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448372",
+         "start": 663,
+         "end": 700
+        },
+        {
+         "type": "link",
+         "url": "https://pubmed.ncbi.nlm.nih.gov/29344631/",
+         "start": 625,
+         "end": 662
+        },
+        {
+         "type": "link",
+         "url": "https://www.apa.org/news/press/releases/2020/03/violent-video-games-behavior",
+         "start": 578,
+         "end": 624
+        },
+        {
+         "type": "link",
+         "url": "https://pubmed.ncbi.nlm.nih.gov/32691692/",
+         "start": 485,
+         "end": 577
+        },
+        {
+         "type": "link",
+         "url": "https://www.law.cornell.edu/uscode/text/18/1470",
+         "start": 467,
+         "end": 484
+        },
+        {
+         "type": "link",
+         "url": "https://www.law.cornell.edu/uscode/text/18/2252A",
+         "start": 448,
+         "end": 466
+        },
+        {
+         "type": "link",
+         "url": "https://womensmediacenter.com/speech-project/online-abuse-101",
+         "start": 408,
+         "end": 447
+        },
+        {
+         "type": "link",
+         "url": "https://en.wikipedia.org/wiki/Shipping_discourse",
+         "start": 377,
+         "end": 407
+        },
+        {
+         "type": "link",
+         "url": "https://geekdad.com/2018/10/toxic-fandom-when-criticism-and-entitlement-go-too-far",
+         "start": 347,
+         "end": 376
+        },
+        {
+         "type": "link",
+         "url": "https://doi.org/10.3983/twc.2022.2277",
+         "start": 311,
+         "end": 346
+        },
+        {
+         "type": "link",
+         "url": "https://elmcip.net/node/16301",
+         "start": 271,
+         "end": 310
+        },
+        {
+         "type": "link",
+         "url": "https://ninercommons.charlotte.edu/record/2632",
+         "start": 229,
+         "end": 270
+        },
+        {
+         "type": "link",
+         "url": "https://academicworks.cuny.edu/jj_etds/297",
+         "start": 181,
+         "end": 228
+        },
+        {
+         "type": "link",
+         "url": "https://doi.org/10.1386/jfs_00060_1",
+         "start": 138,
+         "end": 180
+        },
+        {
+         "type": "link",
+         "url": "https://doi.org/10.3983/twc.2021.2147",
+         "start": 87,
+         "end": 137
+        },
+        {
+         "type": "link",
+         "url": "https://doi.org/10.4467/20843860PK.22.027.16616",
+         "start": 44,
+         "end": 86
+        },
+        {
+         "type": "link",
+         "url": "https://scholarworks.bgsu.edu/eng_diss/98",
+         "start": 0,
+         "end": 43
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Dym et al. (2019), LGBTQ fanfiction authors and trauma recovery. https://cmci.colorado.edu/idlab/assets/bibliography/pdf/Dym2019-cscw-comingoutokay.pdf\nFanlore, Anti-shipper. https://fanlore.org/wiki/Anti-shipper\nFanlore, Discourse Demographics Survey. https://fanlore.org/wiki/Discourse_Demographics_Survey\nAburime (2024), East Asian Journal of Popular Culture. https://doi.org/10.1386/eapc_00119_1\nFanlore, Pro-shipper. https://fanlore.org/wiki/Pro-shipper",
+     [
+      {
+       "type": "text",
+       "text": "Dym et al. (2019), LGBTQ fanfiction authors and trauma recovery.\nFanlore, Anti-shipper.\nFanlore, Discourse Demographics Survey.\nAburime (2024), East Asian Journal of Popular Culture.\nFanlore, Pro-shipper.",
+       "formatting": [
+        {
+         "type": "link",
+         "url": "https://fanlore.org/wiki/Pro-shipper",
+         "start": 183,
+         "end": 204
+        },
+        {
+         "type": "link",
+         "url": "https://doi.org/10.1386/eapc_00119_1",
+         "start": 128,
+         "end": 182
+        },
+        {
+         "type": "link",
+         "url": "https://fanlore.org/wiki/Discourse_Demographics_Survey",
+         "start": 88,
+         "end": 127
+        },
+        {
+         "type": "link",
+         "url": "https://fanlore.org/wiki/Anti-shipper",
+         "start": 65,
+         "end": 87
+        },
+        {
+         "type": "link",
+         "url": "https://cmci.colorado.edu/idlab/assets/bibliography/pdf/Dym2019-cscw-comingoutokay.pdf",
+         "start": 0,
+         "end": 64
+        }
+       ]
+      }
+     ]
+    ]
+   ],
+   "ins": [
+    [
+     "\"I haven't seen that happen\", \"Nope, not shippers that do that\"",
+     [
+      {
+       "type": "text",
+       "subtype": "heading2",
+       "text": "Oh! And antishippers don't do that? Then what about this? And this? And this! And this? And this? And this? And this? And this? And this? And this!",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 35
+        },
+        {
+         "type": "link",
+         "start": 52,
+         "end": 56,
+         "url": "https://www.tumblr.com/badantitakes"
+        },
+        {
+         "type": "link",
+         "start": 62,
+         "end": 66,
+         "url": "https://www.tumblr.com/badantitakes/815143231830573056"
+        },
+        {
+         "type": "link",
+         "start": 72,
+         "end": 76,
+         "url": "https://www.tumblr.com/badantitakes/813290364814426112/someone-sent-a-malicious-link-luckily-op-didnt"
+        },
+        {
+         "type": "link",
+         "start": 82,
+         "end": 86,
+         "url": "https://www.tumblr.com/badantitakes/805855532131008512/a-wave-of-antis-being-normal"
+        },
+        {
+         "type": "link",
+         "start": 92,
+         "end": 96,
+         "url": "https://www.tumblr.com/badantitakes/805325341803626496/these-people-make-me-sick"
+        },
+        {
+         "type": "link",
+         "start": 102,
+         "end": 106,
+         "url": "https://www.tumblr.com/badantitakes/805178184642461696/antis-care-more-about-a-cartoon-character-then-a"
+        },
+        {
+         "type": "link",
+         "start": 112,
+         "end": 116,
+         "url": "https://www.tumblr.com/badantitakes/799333300317683712/so-called-normal-people"
+        },
+        {
+         "type": "link",
+         "start": 122,
+         "end": 126,
+         "url": "https://www.tumblr.com/badantitakes/793991791763423232/man-the-normal-people-are-so-normal"
+        },
+        {
+         "type": "link",
+         "start": 132,
+         "end": 136,
+         "url": "https://www.tumblr.com/badantitakes/793088685669318656/22"
+        },
+        {
+         "type": "link",
+         "start": 142,
+         "end": 146,
+         "url": "https://www.tumblr.com/badantitakes/791821893641617408/on-todays-episode-of-antis-are-the-good-people"
+        }
+       ]
       }
      ]
     ]
