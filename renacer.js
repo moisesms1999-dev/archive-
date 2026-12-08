@@ -193,6 +193,27 @@ const akbox=$('div',{style:'background:#10243a;border:4px solid #3aa0ff;border-r
  bN.onclick=async()=>{const to=sel.value;if(!to)return;bN.disabled=true;akst.textContent='Preparando…';const its=await items();const W=AWL().filter(x=>!(x.to===to&&its.some(e=>e.key===x.key)));its.forEach(e=>W.push({key:e.key,to,label:e.label,q:e.q,st:'failed',t:Date.now()}));LS.set('rnc_ask_wait',W);akst.textContent='Hecho. Ahora pulsa el botón gordo de '+to+': esos '+its.length+' asks saldrán con cajita anónima.';bN.disabled=false;};}
 const fxbox=$('div',{style:'background:#3a1408;border:3px solid #ff5a2a;border-radius:16px;padding:14px;margin:0 0 14px'});const fxst=$('div',{style:'color:#9be59b;font-size:15px;white-space:pre-wrap;margin-top:8px'});
 fxbox.append($('div',{textContent:'✏️ CORREGIR POSTS YA PUBLICADOS',style:'color:#ffb066;font-weight:900;font-size:20px'}),$('p',{textContent:'Cambia solo las frases corregidas, en el post de Tumblr tal como está. No borra nada: ni imágenes, ni tags, ni el orden.',style:'color:#f3c99a;margin:4px 0 8px;font-size:14px'}),fxst);box.prepend(fxbox);
+
+try{(async()=>{let F=null;try{const r=await ffetch('askfill.json?'+Date.now());if(r.ok)F=await r.json();}catch(e){}if(!F||!F.blog||F.done)return;
+ const rb=$('div',{style:'background:#3a0606;border:4px solid #ff2a2a;border-radius:16px;padding:14px;margin:0 0 14px'});const rs=$('div',{style:'color:#ffd0d0;font-size:15px;white-space:pre-wrap;margin-top:8px'});
+ const rbt=$('button',{textContent:'🔴 PUBLICAR EN '+F.blog.toUpperCase()+' EL ASK «'+(F.label||'NO WAY I FORGOT…')+'» CON SU RESPUESTA',style:'display:block;width:100%;background:#ff2a2a;color:#fff;border:0;border-radius:14px;padding:20px;font-weight:900;font-size:19px;text-align:left'});
+ rb.append(rbt,rs);const top=()=>{try{box.prepend(rb);}catch(e){}};top();setTimeout(top,50);setTimeout(top,1500);setTimeout(top,5000);
+ const nt=x=>String(x||'').toLowerCase().replace(/[^a-z0-9]/g,'');const want=nt(F.match||'NO WAY I FORGOT ABOUT THESE');
+ rbt.onclick=async()=>{rbt.disabled=true;rs.textContent='Buscando el ask en el buzón de '+F.blog+'…';let all=[],seen=new Set();
+  for(const path of ['/user/inbox/'+F.blog,'/blog/'+F.blog+'/posts/submission']){for(let off=0;off<200;off+=20){const g=await api(path+(path.indexOf('?')<0?'?':'&')+'offset='+off+'&limit=20');const G=g&&(g.response||g);const L=(G&&(G.posts||G.submissions||G.items))||[];let nw=0;for(const p of L){const id=String(p&&(p.id_string||p.id));if(p&&!seen.has(id)){seen.add(id);all.push(p);nw++;}}if(!L.length||!nw)break;}}
+  const txt=p=>(p.content||[]).map(b=>b&&b.text||'').join(' ');const f=all.find(p=>nt(txt(p)).indexOf(want)>=0);
+  if(!f){rs.textContent='✗ No encuentro el ask en el buzón ('+all.length+' cosas leídas). ¿Estás con la cuenta de '+F.blog+'? Lo que veo:\n'+all.slice(0,8).map(p=>'· '+txt(p).replace(/\s+/g,' ').slice(0,60)).join('\n');rbt.disabled=false;return;}
+  const L0=(f.layout||[]).find(l=>l&&l.type==='ask');const idx=(L0&&L0.blocks&&L0.blocks.length)?L0.blocks:(f.content||[]).map((_,k)=>k);const Q=idx.map(i=>f.content[i]).filter(Boolean);
+  const QA=Q.concat((F.add||[]).filter(b=>b&&b.type==='text'));const A=F.answer||[];const tags=(F.tags||[]).join(',');const sid=String(f.id_string||f.id);
+  const put=(C,ly)=>api('/blog/'+F.blog+'/posts/'+sid,{method:'PUT',body:{content:C,layout:[ly],state:'published',tags}},180000);
+  const lay=Object.assign({},L0||{type:'ask'},{blocks:QA.map((_,k)=>k)});const errs=[];rs.textContent='Publicando…';
+  let r=await put(QA.concat(A),lay);
+  if(r&&r.error){errs.push('1: '+why(r).trim());const l2={type:'ask',blocks:lay.blocks};if(lay.attribution&&lay.attribution.blog)l2.attribution={type:'blog',blog:{uuid:lay.attribution.blog.uuid}};r=await put(QA.concat(A),l2);}
+  if(r&&r.error){errs.push('2: '+why(r).trim());const A2=A.map(b=>b.type==='link'?{type:'text',text:b.url,formatting:[{type:'link',start:0,end:b.url.length,url:b.url}]}:b);r=await put(QA.concat(A2),lay);}
+  let note='';if(r&&r.error){errs.push('3: '+why(r).trim());r=await put(Q.concat((F.add||[]).filter(b=>b&&b.type==='text')).concat(A),Object.assign({},lay,{blocks:Q.map((_,k)=>k)}));if(!(r&&r.error))note='\n(Tumblr no dejó añadir la frase a la pregunta: la he puesto al principio de la respuesta.)';}
+  if(r&&r.error){errs.push('4: '+why(r).trim());rs.textContent='✗ Tumblr no dejó publicarlo:\n'+errs.join('\n');rbt.disabled=false;return;}
+  rs.textContent='✓ Publicado en '+F.blog+' con su cajita.'+note;rbt.textContent='✓ Hecho';};
+})();}catch(e){}
 try{const ibx=$('div',{style:'background:#0b2a3a;border:3px solid #2ab8ff;border-radius:16px;padding:14px;margin:0 0 14px'});const ist=$('div',{style:'color:#9be59b;font-size:15px;white-space:pre-wrap;margin-top:8px'});
  const ST='width:100%;box-sizing:border-box;padding:11px;border-radius:10px;background:#081a24;color:#d6f1ff;border:1px solid #1e6a8a;margin-top:6px;font-size:16px';
  const isel=$('select',{style:ST});const BL=(typeof blogs!=='undefined'&&blogs)||[];BL.forEach(b=>isel.append($('option',{value:b.name,textContent:b.name})));const pv=BL.find(b=>/victim/i.test(b.name));if(pv)isel.value=pv.name;
