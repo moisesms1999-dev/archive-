@@ -1,5 +1,21 @@
 [
  {
+  "name": "choco-okay-im-going-to-have-fun-8dec",
+  "label": "Choco: \"Okay, I'm going to have fun, I haven't gone antiship hunting…\" (8 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-okay-im-going-to-have-fun-8dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-cw-antibraincells-rape-culture-darvo-victim-8dec",
+  "label": "victimsagainstabuserss: 8 dic, infinite-shippity-choco's ask \"CW: ANTIBRAINCELLS, RAPE CULTURE, DARVO, VICTIM BLAMING.\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-cw-antibraincells-rape-culture-darvo-victim-8dec/index.html"
+  ]
+ },
+ {
   "name": "choco-kyo-mie-clout-chaser-ask-8dec",
   "label": "Choco: anon ask \"Still missing some clout chaser 🤣 also thank you very much…\" (kyo-mie) (8 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2232,7 +2248,8 @@
     373,
     379,
     385,
-    423
+    423,
+    428
    ]
   },
   "strict": true,
@@ -2248,7 +2265,8 @@
     365,
     367,
     379,
-    385
+    385,
+    428
    ]
   }
  },
