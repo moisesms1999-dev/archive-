@@ -204,13 +204,13 @@ try{(async()=>{let F=null;try{const r=await ffetch('askfill.json?'+Date.now());i
   const txt=p=>(p.content||[]).map(b=>b&&b.text||'').join(' ');const f=all.find(p=>nt(txt(p)).indexOf(want)>=0);
   if(!f){rs.textContent='✗ No encuentro el ask en el buzón ('+all.length+' cosas leídas). ¿Estás con la cuenta de '+F.blog+'? Lo que veo:\n'+all.slice(0,8).map(p=>'· '+txt(p).replace(/\s+/g,' ').slice(0,60)).join('\n');rbt.disabled=false;return;}
   const L0=(f.layout||[]).find(l=>l&&l.type==='ask');const idx=(L0&&L0.blocks&&L0.blocks.length)?L0.blocks:(f.content||[]).map((_,k)=>k);const Q=idx.map(i=>f.content[i]).filter(Boolean);
-  const QA=Q.concat((F.add||[]).filter(b=>b&&b.type==='text'));const A=F.answer||[];const tags=(F.tags||[]).join(',');const sid=String(f.id_string||f.id);
+  let QA=Q.concat((F.add||[]).filter(b=>b&&b.type==='text'));if(F.question){const IM=Q.filter(b=>b&&b.type==='image');QA=[];F.question.forEach(b=>{if(b.type==='images')QA.push(...IM);else QA.push(b);});}const A=F.answer||[];const tags=(F.tags||[]).join(',');const sid=String(f.id_string||f.id);
   const put=(C,ly)=>api('/blog/'+F.blog+'/posts/'+sid,{method:'PUT',body:{content:C,layout:[ly],state:'published',tags}},180000);
   const lay=Object.assign({},L0||{type:'ask'},{blocks:QA.map((_,k)=>k)});const errs=[];rs.textContent='Publicando…';
   let r=await put(QA.concat(A),lay);
   if(r&&r.error){errs.push('1: '+why(r).trim());const l2={type:'ask',blocks:lay.blocks};if(lay.attribution&&lay.attribution.blog)l2.attribution={type:'blog',blog:{uuid:lay.attribution.blog.uuid}};r=await put(QA.concat(A),l2);}
   if(r&&r.error){errs.push('2: '+why(r).trim());const A2=A.map(b=>b.type==='link'?{type:'text',text:b.url,formatting:[{type:'link',start:0,end:b.url.length,url:b.url}]}:b);r=await put(QA.concat(A2),lay);}
-  let note='';if(r&&r.error){errs.push('3: '+why(r).trim());r=await put(Q.concat((F.add||[]).filter(b=>b&&b.type==='text')).concat(A),Object.assign({},lay,{blocks:Q.map((_,k)=>k)}));if(!(r&&r.error))note='\n(Tumblr no dejó añadir la frase a la pregunta: la he puesto al principio de la respuesta.)';}
+  let note='';if(r&&r.error&&F.question){errs.push('3: '+why(r).trim());const QP=QA.map(x=>x.type==='text'?{type:'text',text:x.text}:x);r=await put(QP.concat(A),lay);if(!(r&&r.error))note='\n(Tumblr no dejó los tamaños de letra en la pregunta: ha salido todo en letra normal.)';}if(r&&r.error&&!F.question){errs.push('3: '+why(r).trim());r=await put(Q.concat((F.add||[]).filter(b=>b&&b.type==='text')).concat(A),Object.assign({},lay,{blocks:Q.map((_,k)=>k)}));if(!(r&&r.error))note='\n(Tumblr no dejó añadir la frase a la pregunta: la he puesto al principio de la respuesta.)';}
   if(r&&r.error){errs.push('4: '+why(r).trim());rs.textContent='✗ Tumblr no dejó publicarlo:\n'+errs.join('\n');rbt.disabled=false;return;}
   rs.textContent='✓ Publicado en '+F.blog+' con su cajita.'+note;rbt.textContent='✓ Hecho';};
 })();}catch(e){}
