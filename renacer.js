@@ -193,6 +193,31 @@ const akbox=$('div',{style:'background:#10243a;border:4px solid #3aa0ff;border-r
  bN.onclick=async()=>{const to=sel.value;if(!to)return;bN.disabled=true;akst.textContent='Preparando…';const its=await items();const W=AWL().filter(x=>!(x.to===to&&its.some(e=>e.key===x.key)));its.forEach(e=>W.push({key:e.key,to,label:e.label,q:e.q,st:'failed',t:Date.now()}));LS.set('rnc_ask_wait',W);akst.textContent='Hecho. Ahora pulsa el botón gordo de '+to+': esos '+its.length+' asks saldrán con cajita anónima.';bN.disabled=false;};}
 const fxbox=$('div',{style:'background:#3a1408;border:3px solid #ff5a2a;border-radius:16px;padding:14px;margin:0 0 14px'});const fxst=$('div',{style:'color:#9be59b;font-size:15px;white-space:pre-wrap;margin-top:8px'});
 fxbox.append($('div',{textContent:'✏️ CORREGIR POSTS YA PUBLICADOS',style:'color:#ffb066;font-weight:900;font-size:20px'}),$('p',{textContent:'Cambia solo las frases corregidas, en el post de Tumblr tal como está. No borra nada: ni imágenes, ni tags, ni el orden.',style:'color:#f3c99a;margin:4px 0 8px;font-size:14px'}),fxst);box.prepend(fxbox);
+try{const ibx=$('div',{style:'background:#0b2a3a;border:3px solid #2ab8ff;border-radius:16px;padding:14px;margin:0 0 14px'});const ist=$('div',{style:'color:#9be59b;font-size:15px;white-space:pre-wrap;margin-top:8px'});
+ const ST='width:100%;box-sizing:border-box;padding:11px;border-radius:10px;background:#081a24;color:#d6f1ff;border:1px solid #1e6a8a;margin-top:6px;font-size:16px';
+ const isel=$('select',{style:ST});const BL=(typeof blogs!=='undefined'&&blogs)||[];BL.forEach(b=>isel.append($('option',{value:b.name,textContent:b.name})));const pv=BL.find(b=>/victim/i.test(b.name));if(pv)isel.value=pv.name;
+ const ians=$('textarea',{placeholder:'Tu respuesta (un párrafo por línea en blanco). Si la dejas vacía, sale solo el ask.',style:ST+';min-height:110px'});const itag=$('input',{placeholder:'Tags separados por comas',style:ST});
+ const ibtn=$('button',{textContent:'📥 Ver los asks del buzón',style:'display:block;width:100%;background:#2ab8ff;color:#04131c;border:0;border-radius:14px;padding:16px;font-weight:900;font-size:18px;margin:10px 0 0'});const ilist=$('div');
+ ibx.append($('div',{textContent:'📥 CONTESTAR UN ASK DEL BUZÓN',style:'color:#7fd4ff;font-weight:900;font-size:20px'}),$('p',{textContent:'Para un ask que ya está en el buzón (con nombre o anónimo). Elige el blog, escribe la respuesta si quieres y pulsa el ask: sale publicado con su cajita.',style:'color:#bfe6f7;margin:4px 0 8px;font-size:14px'}),isel,ians,itag,ibtn,ilist,ist);box.prepend(ibx);
+ const askOf=p=>{const L=(p.layout||[]).find(l=>l&&l.type==='ask');const idx=(L&&L.blocks&&L.blocks.length)?L.blocks:(p.content||[]).map((_,k)=>k);return {L,Q:idx.map(i=>(p.content||[])[i]).filter(Boolean)};};
+ const who=(p,L)=>{const at=L&&L.attribution;return (at&&at.blog&&at.blog.name)||p.asking_name||(p.asking_url?'':'')||'Anónimo';};
+ ibtn.onclick=async()=>{const blog=isel.value;ibtn.disabled=true;ilist.textContent='';ist.textContent='Leyendo el buzón de '+blog+'…';
+  const g=await api('/user/inbox/'+blog);const G=g&&(g.response||g);const P=((G&&(G.posts||G.submissions||G.items))||[]).filter(p=>p&&(p.layout||[]).some(l=>l&&l.type==='ask'));ibtn.disabled=false;
+  if(!g||g.error){ist.textContent='✗ No pude leer el buzón: '+why(g||{}).trim();return;}
+  if(!P.length){ist.textContent='No hay asks en el buzón de '+blog+'.';return;}
+  ist.textContent=P.length+' ask(s). Pulsa el que quieras publicar.';
+  P.forEach(p=>{const {L,Q}=askOf(p);const t=Q.map(b=>b.text||(b.type==='image'?'[imagen]':b.type==='link'?'[enlace]':'')).join(' ').replace(/\s+/g,' ').trim();
+   const b=$('button',{textContent:'💬 '+who(p,L)+': '+t.slice(0,90)+(t.length>90?'…':''),style:'display:block;width:100%;background:#123c52;color:#d6f1ff;border:1px solid #2ab8ff;border-radius:12px;padding:14px;font-weight:700;font-size:16px;margin:8px 0 0;text-align:left'});ilist.append(b);
+   b.onclick=async()=>{b.disabled=true;ist.textContent='Publicando…';const sid=String(p.id_string||p.id);
+    const A=ians.value.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean).map(x=>({type:'text',text:x}));const tags=itag.value.split(',').map(x=>x.trim()).filter(Boolean).join(',');
+    const lay=Object.assign({},L||{type:'ask'},{blocks:Q.map((_,k)=>k)});const put=(C,ly)=>api('/blog/'+blog+'/posts/'+sid,{method:'PUT',body:{content:C,layout:[ly],state:'published',tags}},180000);
+    let r=await put(Q.concat(A),lay);const errs=[];
+    if(r&&r.error){errs.push(why(r).trim());const l2={type:'ask',blocks:lay.blocks};if(lay.attribution)l2.attribution={type:'blog',blog:{uuid:(lay.attribution.blog||{}).uuid}};r=await put(Q.concat(A),l2);}
+    if(r&&r.error&&!A.length){errs.push(why(r).trim());r=await put(Q.concat([{type:'text',text:'⬆️'}]),lay);if(!(r&&r.error))ist.textContent='(Tumblr pidió algo de respuesta: le he puesto ⬆️)\n';}
+    if(r&&r.error){errs.push(why(r).trim());ist.textContent='✗ Tumblr no dejó publicarlo:\n  '+errs.join('\n  ');b.disabled=false;return;}
+    ist.textContent+='✓ Publicado en '+blog+' con su cajita. Ya no está en el buzón.';b.remove();};});};
+}catch(e){}
+
 (async()=>{let FXL=null;const S0=await rawSha();for(const b of [S0,RAWB,ARCH].filter(Boolean)){try{const r=await fetch(b+'fixes.json?'+Date.now(),{cache:'no-store'});if(r.ok){FXL=await r.json();break;}}catch(e){}}
  if(!FXL||!FXL.items||!FXL.items.length){fxst.textContent='No hay correcciones pendientes.';return;}
  FXL.items.forEach(it=>{const b=$('button',{textContent:'✏️ '+it.label,style:'display:block;width:100%;background:#ff5a2a;color:#1a0b05;border:0;border-radius:14px;padding:18px;font-weight:900;font-size:18px;margin:8px 0 0;text-align:left'});fxbox.insertBefore(b,fxst);
