@@ -268,8 +268,9 @@ try{const ibx=$('div',{style:'background:#0b2a3a;border:3px solid #2ab8ff;border
    const C=JSON.parse(JSON.stringify(P.content));let n=0;
    for(const blk of C){if(!blk||blk.type!=='text'||!blk.text)continue;for(const [a,c] of (it.edits||[])){let i=blk.text.indexOf(a);while(i>=0){const d=c.length-a.length;blk.text=blk.text.slice(0,i)+c+blk.text.slice(i+a.length);(blk.formatting||[]).forEach(f=>{if(f.start>=i+a.length){f.start+=d;f.end+=d;}else if(f.end>i){f.end=Math.max(f.start,f.end+d);}});n++;i=blk.text.indexOf(a,i+c.length);}}}
    for(const blk of C){if(!blk)continue;for(const [a,c] of (it.links||[])){if(blk.type==='link'&&blk.url&&blk.url.indexOf(a)>=0){blk.url=blk.url.split(a).join(c);n++;}(blk.formatting||[]).forEach(f=>{if(f&&f.type==='link'&&f.url&&f.url.indexOf(a)>=0){f.url=f.url.split(a).join(c);n++;}});}}
+   let LAYX=P.layout||[];for(const g of (it.ins||[])){const anc=g[0],blks=g[1]||[];if(!blks.length)continue;const f0=blks[0].text;if(C.some(x=>x&&x.type==='text'&&x.text===f0))continue;if(LAYX.some(l=>l&&l.type==='ask'))continue;const k=C.findIndex(x=>x&&x.type==='text'&&x.text&&x.text.indexOf(anc)>=0);if(k<0)continue;C.splice(k+1,0,...JSON.parse(JSON.stringify(blks)));n+=blks.length;LAYX=LAYX.filter(l=>!(l&&l.type==='rows'));}
    if(!n){fxst.textContent='= Ya estaba corregido, no he tocado nada.';b.disabled=false;return;}
-   const BD={content:C,layout:P.layout||[],tags:(P.tags||[]).join(',')};const TR=(P.trail||[]).length;
+   const BD={content:C,layout:LAYX,tags:(P.tags||[]).join(',')};const TR=(P.trail||[]).length;
    if(TR){const PR=await parentOf(P,it);if(!PR){fxst.textContent='✗ Es un reblog y no pude leer el post de arriba de la cadena ('+(parentOf.miss||'?')+'). No he tocado nada.';b.disabled=false;return;}Object.assign(BD,PR);}
    const r=await api('/blog/'+it.blog+'/posts/'+it.id,{method:'PUT',body:BD},180000);
    if(TR&&!(r&&r.error)){const P3=await getPost(it.blog,it.id,2);if(P3&&(P3.trail||[]).length<TR){fxst.textContent='⚠️ Corregido, pero Tumblr ha tocado la cadena del reblog: mírala antes de seguir.';b.disabled=false;return;}}
