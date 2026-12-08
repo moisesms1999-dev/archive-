@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-i-am-so-normal-guys-7dec",
+  "label": "Choco: \"I am so normal guys :3\" (7 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-i-am-so-normal-guys-7dec/index.html"
+  ]
+ },
+ {
   "name": "choco-bitch-dont-even-7dec",
   "label": "Choco: anon ask \"BITCH DON'T EVEN.\" (7 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
