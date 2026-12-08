@@ -5751,33 +5751,6 @@
    ]
   },
   {
-   "label": "victimsagainstabuserss · ask de Choco \"CW: ANTIBRAINCELLS…\" (8 dic): quita la línea [AQUÍ VAN LAS 4 IMÁGENES] y 4 correcciones",
-   "blog": "victimsagainstabuserss",
-   "id": "835440866570256384",
-   "edits": [
-    [
-     "[AQUÍ VAN LAS 4 IMÁGENES]",
-     ""
-    ],
-    [
-     "it's also called hypocrisy not hypocracy",
-     "It's also called hypocrisy, not hypocracy"
-    ],
-    [
-     "staunch defenders of. \"Fiction is reality!\"",
-     "staunch defenders of \"Fiction is reality!\""
-    ],
-    [
-     "DARE TO FIGHT ARE MINOR AND MOST",
-     "DARE TO FIGHT ARE MINORS AND MOST"
-    ],
-    [
-     "can ONLY handle fight with TEENAGERS",
-     "can ONLY handle fights with TEENAGERS"
-    ]
-   ]
-  },
-  {
    "label": "infinite-shippity-choco · \"Okay, I'm going to have fun…\" (8 dic): 6 erratas (con el \"this\" que sobraba) en los dos párrafos finales",
    "blog": "infinite-shippity-choco",
    "id": "835440924619325440",
@@ -5809,50 +5782,34 @@
    ]
   },
   {
-   "label": "victimsagainstabuserss · ask \"They're still on that?\" (8 dic): 4 erratas",
-   "blog": "victimsagainstabuserss",
-   "id": "835457153657667584",
-   "edits": [
-    [
-     "strobed epilèptics with",
-     "strobed epileptics with"
-    ],
-    [
-     "Choco single handledly destroyed",
-     "Choco single-handedly destroyed"
-    ],
-    [
-     "or their supporter s, delusional",
-     "or their supporters, delusional"
-    ],
-    [
-     "24 year old In a minor's account",
-     "24 year old in a minor's account"
-    ]
-   ]
-  },
-  {
-   "label": "victimsagainstabuserss · ask \"Antiship adults use a 14 year old girl…\" (8 dic): republish, Gravekandy, los dos artículos y \"through that minor\"",
+   "label": "victimsagainstabuserss · REPUBLICAR CORREGIDO el ask \"Antiship adults use a 14 year old girl…\" (sale como ask nuevo; luego borras el viejo)",
    "blog": "victimsagainstabuserss",
    "id": "835465529597804544",
-   "edits": [
-    [
-     "adults use 14 year old girl",
-     "adults use a 14 year old girl"
+   "reask": {
+    "content": [
+     {
+      "type": "text",
+      "text": "Antiship adults use a 14 year old girl to hide the fact they are pedophiles and hide from Choco, hide their harassment when victims rightfully republish evidence against them and try to frame that as \"harassment\" and continue perpetuating drama through that minor."
+     },
+     {
+      "type": "text",
+      "text": "Not to mention the fact it was because of Choco that Gravekandy, an account the antiship 14 year old had previously linked, and a proud pedophile, was exposed."
+     },
+     {
+      "type": "text",
+      "text": "Choco is sick of everyone be it pro or antiship atp and just seems to be kicking everyone's ass and I'm here for it."
+     },
+     {
+      "type": "text",
+      "text": "Agreed."
+     }
     ],
-    [
-     "rightfully repulish evidence",
-     "rightfully republish evidence"
-    ],
-    [
-     "continue perpetuating drama.",
-     "continue perpetuating drama through that minor."
-    ],
-    [
-     "that Graveksndy, account the antiship",
-     "that Gravekandy, an account the antiship"
+    "nq": 3,
+    "tags": [
+     "Infinite-proship-choco",
+     "Antibraincells"
     ]
-   ]
+   }
   }
  ]
 }
