@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-hello-i-am-back-with-more-8dec",
+  "label": "victimsagainstabuserss: 8 dic, anon ask \"Hello! I am back with more bullshit.\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-hello-i-am-back-with-more-8dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-antiship-adults-use-14-year-old-8dec",
   "label": "victimsagainstabuserss: 8 dic, anon ask \"Antiship adults use 14 year old girl to hide the fact they a…\"",
   "match": "victim",
@@ -2299,7 +2307,8 @@
     423,
     428,
     434,
-    435
+    435,
+    436
    ]
   },
   "strict": true,
