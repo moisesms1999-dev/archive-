@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-funny-how-its-the-people-who-9dec",
+  "label": "Choco: anon ask \"Funny how it's the people who send themselves anons and clai…\" (9 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-funny-how-its-the-people-who-9dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-hello-i-am-back-with-more-8dec",
   "label": "victimsagainstabuserss: 8 dic, anon ask \"Hello! I am back with more bullshit.\"",
   "match": "victim",
