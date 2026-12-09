@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-today-on-local-grooming-ring-involves-9dec",
+  "label": "Choco: anon ask \"Today on local grooming ring involves syskid on their humili…\" (9 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-today-on-local-grooming-ring-involves-9dec/index.html"
+  ]
+ },
+ {
   "name": "choco-doing-this-anon-and-keeping-this-9dec",
   "label": "Choco: anon ask \"doing this anon and keeping this vague since i just blocked…\" (9 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
