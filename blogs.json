@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-httpswwwtumblrcomcasualwormveteran8354915890-9dec",
+  "label": "victimsagainstabuserss: 9 dic, anon ask \"https://www.tumblr.com/casualwormveteran/835491589044535296/…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-httpswwwtumblrcomcasualwormveteran8354915890-9dec/index.html"
+  ]
+ },
+ {
   "name": "choco-funny-how-its-the-people-who-9dec",
   "label": "Choco: anon ask \"Funny how it's the people who send themselves anons and clai…\" (9 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2316,7 +2324,8 @@
     428,
     434,
     435,
-    436
+    436,
+    438
    ]
   },
   "strict": true,
