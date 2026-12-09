@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-doing-this-anon-and-keeping-this-9dec",
+  "label": "Choco: anon ask \"doing this anon and keeping this vague since i just blocked…\" (9 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-doing-this-anon-and-keeping-this-9dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-i-had-absolutely-no-idea-about-9dec",
   "label": "victimsagainstabuserss: 9 dic, siriuslykiller's ask \"I had absolutely no idea about things froggo had done or doe…\"",
   "match": "victim",
