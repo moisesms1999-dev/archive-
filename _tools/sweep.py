@@ -11,6 +11,7 @@ T=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(T);sys.path.inser
 import sync_blog as sb
 EX='choco-export-27oct-plus/index.html';APPLY='--apply' in sys.argv
 MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];MON=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec']
+MINE=re.compile('choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco|iknowwhatahorseshit|isuggestkilling|psychlcreaper|inkkkful|chomorphine',re.I)  # an ask is 'his, with his name' only if the asker is one of his own blogs
 def sh(*a,**k): return subprocess.run(list(a),capture_output=True,text=True,cwd=R,**k)
 def status(blog):
     """'up' / 'down' (Tumblr says the blog does not exist) / 'unknown' (network trouble)"""
@@ -104,7 +105,7 @@ def add(blog,fam,pid):
         for b in B:
             if ent and b['name']==ent:
                 b['only'][EX]=sorted(set(b['only'][EX])|{N-1})
-                if who: b.setdefault('hold',{});b['hold'][EX]=sorted(set(b['hold'].get(EX,[]))|{N-1})
+                if who and MINE.search(who) and not re.search('clown|anti',who,re.I): b.setdefault('hold',{});b['hold'][EX]=sorted(set(b['hold'].get(EX,[]))|{N-1})
         F=json.load(open(R+'/fuera.json'));F[EX]=sorted(set(F[EX])|{N-1});g=F['grupos'][EX];k=[x for x in g if x.startswith('otros blogs')][0];g[k].append(N)
         open(R+'/fuera.json','w').write(json.dumps(F,ensure_ascii=False,indent=1))
     json.dump(B,open(R+'/blogs.json','w'),ensure_ascii=False,indent=1)
