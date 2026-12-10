@@ -2,6 +2,7 @@
  "about": "Posts del export gordo que el Renacer no enseña ni publica (morralla), pedido por Choco el 27 nov 2026. Los números de 'grupos' son los de la lista (empiezan en 1); la lista de la ruta va en índices (empiezan en 0). Para devolver uno, quítalo de las dos listas. Desde el 27 nov entran también los 16 que él desmarcó al republicar en ininfinitely-proship-choco: el botón gordo queda igual que ese blog (200 posts).",
  "choco-export-27oct-plus/index.html": [
   1,
+  7,
   16,
   17,
   36,
@@ -40,7 +41,10 @@
   150,
   151,
   153,
+  155,
+  156,
   165,
+  178,
   179,
   202,
   203,
@@ -102,6 +106,7 @@
   282,
   283,
   284,
+  285,
   288,
   290,
   291,
@@ -132,6 +137,7 @@
   329,
   330,
   331,
+  335,
   336,
   337,
   338,
@@ -435,6 +441,14 @@
     372,
     375,
     376
+   ],
+   "reserva: lo de Morphine (11 dic), en el botón 🗄️ RESERVA · lo de Morphine (no sale con el botón de Choco)": [
+    8,
+    156,
+    157,
+    179,
+    286,
+    336
    ]
   }
  }

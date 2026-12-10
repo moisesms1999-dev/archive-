@@ -2276,7 +2276,7 @@
  },
  {
   "name": "pinned-cadena-gravekandy-5dec",
-  "label": "Choco: la cadena del pinned (Dovelytea 3/3 y «Morphine is a serial liar», como reblog, arriba del todo)",
+  "label": "Choco: la cadena del pinned (Dovelytea 3/3, como reblog, arriba del todo)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
   "pages": [
    "pinned-cadena-5dec/index.html"
@@ -2284,7 +2284,12 @@
   "strict": true,
   "top": true,
   "fija": true,
-  "big": "📌 CADENA DEL PINNED · Dovelytea 3/3 y «Morphine is a serial liar» como reblog, arriba del todo, y fijar el pinned"
+  "big": "📌 CADENA DEL PINNED · Dovelytea 3/3 como reblog, arriba del todo, y fijar el pinned",
+  "only": {
+   "pinned-cadena-5dec/index.html": [
+    0
+   ]
+  }
  },
  {
   "name": "chocomegainffinite-export-27oct-plus",
@@ -3198,6 +3203,28 @@
   "top": true,
   "reserva": true,
   "big": "🗄️ RESERVA · CHOCO · solo si vuelve la burner (1 post)"
+ },
+ {
+  "name": "reserva-choco-morphine",
+  "label": "Reserva Choco: lo de Morphine (en espera)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-export-27oct-plus/index.html"
+  ],
+  "only": {
+   "choco-export-27oct-plus/index.html": [
+    7,
+    155,
+    156,
+    178,
+    285,
+    335
+   ]
+  },
+  "strict": true,
+  "top": true,
+  "reserva": true,
+  "big": "🗄️ RESERVA · CHOCO · lo de Morphine (6 posts) · en espera, no sale con el botón de Choco"
  },
  {
   "name": "reserva-chomorphine-burner",
