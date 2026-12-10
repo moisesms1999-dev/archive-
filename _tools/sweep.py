@@ -24,6 +24,46 @@ def status(blog):
     if not all(c=='404' for c in seen): return 'unknown'
     a=subprocess.run(['curl','-sS','-m','30','-o','/dev/null','-w','%{http_code}',f'https://api.tumblr.com/v2/blog/{blog}.tumblr.com/avatar/64'],capture_output=True,text=True).stdout.strip()
     return 'down' if a=='404' else 'unknown'
+TITLE={'choco':re.compile('syskid',re.I),'victims':re.compile(r'grooming ring|against\s+(choco.?s\s+)?abusers',re.I)}
+_TAGC={}
+def tag_blogs(tag):
+    """names of the blogs with recent posts on a public tag page (no login)"""
+    if tag in _TAGC: return _TAGC[tag]
+    import urllib.parse
+    out=[]
+    for suf in ('?sort=recent',''):
+        r=subprocess.run(['curl','-sSL','-m','40','-A','Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36','https://www.tumblr.com/tagged/'+urllib.parse.quote(tag)+suf],capture_output=True,text=True)
+        if 'Checking your browser' in r.stdout: break
+        m=re.search(r'<script[^>]*id="___INITIAL_STATE___"[^>]*>(.*?)</script>',r.stdout,re.S)
+        if m:
+            def w(o):
+                if isinstance(o,dict):
+                    if o.get('objectType')=='post' and o.get('blogName'): out.append(str(o['blogName']).lower())
+                    for v in o.values(): w(v)
+                elif isinstance(o,list):
+                    for v in o: w(v)
+            try: w(json.loads(m.group(1)))
+            except Exception: pass
+        if out: break
+    _TAGC[tag]=list(dict.fromkeys(out));return _TAGC[tag]
+def discover(fam,skip):
+    """a new blog of his for this family, found on his public tags: it must carry his title AND republish posts of the archive"""
+    if fam not in TITLE: return None
+    for tag in ('choco situation','choco evidence','antibraincells'):
+        for b in tag_blogs(tag):
+            if b in skip or re.search('clown|anti',b): continue
+            r=subprocess.run(['curl','-sSL','-m','30','-A','Mozilla/5.0',f'https://{b}.tumblr.com/api/read/json?num=1'],capture_output=True,text=True)
+            m=re.match(r'\s*var tumblr_api_read = (.*);\s*$',r.stdout,re.S)
+            if not m: continue
+            try: title=(json.loads(m.group(1)).get('tumblelog') or {}).get('title') or ''
+            except Exception: continue
+            skip.add(b)
+            if not TITLE[fam].search(title): continue
+            try: V=sb.read_blog(b)
+            except SystemExit: continue
+            L,E=sb.load_entries();mp,me=sb.match(V,E)
+            if len(mp)>=3 and len(mp)*2>=len(V): return b
+    return None
 def stash(blog,p,why):
     """keeps the raw public data (and images) of a post the round could not archive by itself, so it is not lost if the blog falls"""
     try:
@@ -125,6 +165,12 @@ def main():
         else:
             e=EST.setdefault(blog,{});e['unk']=e.get('unk',0)+1
             if e['unk']==3: out.setdefault('unreadable',[]).append(blog)
+        if st=='down' and APPLY:
+            nb=None
+            try: nb=discover(fam,{str(v).lower() for v in MY.values() if v})
+            except Exception: nb=None
+            if nb:
+                MY[fam]=nb;open(R+'/misblogs.json','w').write(json.dumps(MY,ensure_ascii=False,indent=1));out['back'].append(nb);out.setdefault('found',[]).append({'family':fam,'blog':nb});out['blogs'][nb]='up';EST[nb]={'st':'up','t':int(time.time())};blog=nb;st='up'
         if st!='up': continue
         try: V=sb.read_blog(blog)
         except SystemExit: out['blogs'][blog]='unknown';continue
