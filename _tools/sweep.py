@@ -20,7 +20,30 @@ def status(blog):
         body=open('/tmp/sweep_st.txt',errors='replace').read() if os.path.exists('/tmp/sweep_st.txt') else ''
         if body.lstrip().startswith('var tumblr_api_read'): return 'up'
         seen.append(r.stdout.strip());time.sleep(4)
-    return 'down' if all(c=='404' for c in seen) else 'unknown'
+    if not all(c=='404' for c in seen): return 'unknown'
+    a=subprocess.run(['curl','-sS','-m','30','-o','/dev/null','-w','%{http_code}',f'https://api.tumblr.com/v2/blog/{blog}.tumblr.com/avatar/64'],capture_output=True,text=True).stdout.strip()
+    return 'down' if a=='404' else 'unknown'
+def stash(blog,p,why):
+    """keeps the raw public data (and images) of a post the round could not archive by itself, so it is not lost if the blog falls"""
+    try:
+        d=R+'/_evidence/pendientes';os.makedirs(d+'/media',exist_ok=True);f=f'{d}/{blog}-{p["id"]}.json'
+        if os.path.exists(f): return False
+        q=dict(p);q['_blog']=blog;q['_why']=why;q['_saved']=int(time.time());urls=[]
+        def w(o,k=''):
+            if isinstance(o,dict):
+                for a,b in o.items(): w(b,a)
+            elif isinstance(o,list):
+                for b in o: w(b,k)
+            elif isinstance(o,str):
+                if k=='photo-url-1280': urls.append(o)
+                urls.extend(re.findall(r'<img[^>]+src="(https://[^"]+)"',o))
+        w(p);urls=list(dict.fromkeys(urls))[:40];q['_media']={}
+        for n,u in enumerate(urls):
+            ext=(re.search(r'\.(jpe?g|png|gif|webp)(?:$|\?)',u,re.I) or [None,'jpg'])[1].lower();m=f'media/{blog}-{p["id"]}_{n}.{ext}'
+            r=subprocess.run(['curl','-sSL','-m','60','-A','Mozilla/5.0','-H','Accept: image/*','-o',d+'/'+m,u],capture_output=True,text=True)
+            if r.returncode==0 and os.path.exists(d+'/'+m) and os.path.getsize(d+'/'+m)>200: q['_media'][u]=m
+        open(f,'w').write(json.dumps(q,ensure_ascii=False,indent=1));sh('git','add','--','_evidence/pendientes');return True
+    except Exception: return False
 def live(blog,pid):
     for a in range(4):
         r=subprocess.run(['curl','-sSL','-m','30','-A','Mozilla/5.0',f'https://www.tumblr.com/{blog}/{pid}?nc={a}'],capture_output=True,text=True)
@@ -109,8 +132,12 @@ def main():
         new=[p for p in sorted(V,key=lambda p:p['unix-timestamp']) if p['id'] not in mp and p['id'] not in known]
         for p in new:
             if int(p['unix-timestamp'])<=EST['_desde']: out['skipped'].append({'blog':blog,'id':p['id'],'why':'es anterior a la ronda y no casa con nada del archivo: no lo toco'});continue
-            if p.get('reblogged-from-name'): out['skipped'].append({'blog':blog,'id':p['id'],'why':'es un reblog'});continue
-            if len(re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',' '.join(str(p.get(k) or '') for k in ('regular-title','regular-body','photo-caption','question','answer','quote-text','link-description')))).strip())<40: out['skipped'].append({'blog':blog,'id':p['id'],'why':'texto muy corto para casarlo con el archivo: no lo guardo solo'});continue
+            if p.get('reblogged-from-name'):
+                if APPLY: stash(blog,p,'es un reblog')
+                out['skipped'].append({'blog':blog,'id':p['id'],'why':'es un reblog'});continue
+            if len(re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',' '.join(str(p.get(k) or '') for k in ('regular-title','regular-body','photo-caption','question','answer','quote-text','link-description')))).strip())<40:
+                if APPLY: stash(blog,p,'texto muy corto')
+                out['skipped'].append({'blog':blog,'id':p['id'],'why':'texto muy corto para casarlo con el archivo: no lo guardo solo'});continue
             if not APPLY: out['skipped'].append({'blog':blog,'id':p['id'],'why':'sin --apply'});continue
             try: N,info=add(blog,fam,p['id'])
             except Exception as e: N,info=None,'error: '+str(e)[:160]
@@ -118,6 +145,7 @@ def main():
             if N: sh('git','add','-A');sh('git','commit','-qm',f'Post {N}: {blog} {p["id"]} (guardado por la ronda de cada hora)')
             else:
                 sh('git','checkout','--','.');sh('git','clean','-fdq','--','.',':!_tools')
+                stash(blog,p,info)
                 out['skipped'].append({'blog':blog,'id':p['id'],'why':info})
         if APPLY:
             r=sh('python3',T+'/sync_blog.py',blog,'--apply')
