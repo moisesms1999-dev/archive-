@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-ok-now-that-i-am-fully-10dec",
+  "label": "Choco: anon ask \"Ok now that I am fully aware of what's going on all I have t…\" (10 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-ok-now-that-i-am-fully-10dec/index.html"
+  ]
+ },
+ {
   "name": "choco-today-on-local-grooming-ring-involves-9dec",
   "label": "Choco: anon ask \"Today on local grooming ring involves syskid on their humili…\" (9 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
