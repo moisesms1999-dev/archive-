@@ -170,7 +170,14 @@ def main():
             try: nb=discover(fam,{str(v).lower() for v in MY.values() if v})
             except Exception: nb=None
             if nb:
-                MY[fam]=nb;open(R+'/misblogs.json','w').write(json.dumps(MY,ensure_ascii=False,indent=1));out['back'].append(nb);out.setdefault('found',[]).append({'family':fam,'blog':nb});out['blogs'][nb]='up';EST[nb]={'st':'up','t':int(time.time())};blog=nb;st='up'
+                # found by itself = NOT confirmed: nothing of it enters the buttons or the link table; its posts are only kept aside until he confirms the blog
+                out.setdefault('found',[]).append({'family':fam,'blog':nb});n0=0
+                try:
+                    V2=sb.read_blog(nb);L2,E2=sb.load_entries();mp2,me2=sb.match(V2,E2)
+                    for p2 in V2:
+                        if p2['id'] not in mp2 and stash(nb,p2,'blog encontrado solo, sin confirmar'): n0+=1
+                except BaseException: pass
+                out['skipped'].append({'blog':nb,'id':'(blog)','why':'parece tu blog nuevo (mismo título y posts del archivo) pero no está confirmado: no lo sigo ni meto nada suyo en los botones hasta que me pases su nombre o un enlace'+(f'; {n0} post(s) suyos guardados aparte' if n0 else '')})
         if st!='up': continue
         try: V=sb.read_blog(blog)
         except SystemExit: out['blogs'][blog]='unknown';continue
