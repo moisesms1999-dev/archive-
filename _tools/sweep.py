@@ -177,7 +177,7 @@ def main():
                     for p2 in V2:
                         if p2['id'] not in mp2 and stash(nb,p2,'blog encontrado solo, sin confirmar'): n0+=1
                 except BaseException: pass
-                out['skipped'].append({'blog':nb,'id':'(blog)','why':'parece tu blog nuevo (mismo título y posts del archivo) pero no está confirmado: no lo sigo ni meto nada suyo en los botones hasta que me pases su nombre o un enlace'+(f'; {n0} post(s) suyos guardados aparte' if n0 else '')})
+                out['skipped'].append({'blog':nb,'id':'blog:'+nb,'why':'parece tu blog nuevo (mismo título y posts del archivo) pero no está confirmado: no lo sigo ni meto nada suyo en los botones hasta que me pases su nombre o un enlace'+(f'; {n0} post(s) suyos guardados aparte' if n0 else '')})
         if st!='up': continue
         try: V=sb.read_blog(blog)
         except SystemExit: out['blogs'][blog]='unknown';continue
