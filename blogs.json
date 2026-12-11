@@ -1,5 +1,21 @@
 [
  {
+  "name": "choco-httpswwwtumblrcomproship-froggo8356827339509-11dec-975040",
+  "label": "Choco: \"Not even unhinged, I'm just right.\" (11 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-httpswwwtumblrcomproship-froggo8356827339509-11dec-975040/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-httpswwwtumblrcomproship-froggo8356827339509-11dec",
+  "label": "victimsagainstabuserssss: 11 dic, \"Choco might be unhinged, but at least they know there is som…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-httpswwwtumblrcomproship-froggo8356827339509-11dec/index.html"
+  ]
+ },
+ {
   "name": "choco-httpswwwtumblrcomproship-froggo8356827339509-11dec",
   "label": "Choco: anon ask \"https://www.tumblr.com/proship-froggo/835682733950910464/may…\" (11 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2407,7 +2423,8 @@
     436,
     438,
     439,
-    446
+    446,
+    449
    ]
   },
   "strict": true,
