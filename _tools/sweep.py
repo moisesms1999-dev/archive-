@@ -69,7 +69,7 @@ def stash(blog,p,why):
     try:
         d=R+'/_evidence/pendientes';os.makedirs(d+'/media',exist_ok=True);f=f'{d}/{blog}-{p["id"]}.json'
         if os.path.exists(f): return False
-        q=dict(p);q['_blog']=blog;q['_why']=why;q['_saved']=int(time.time());urls=[]
+        q={k:v for k,v in p.items() if not str(k).startswith('_')};q['_blog']=blog;q['_why']=why;q['_saved']=int(time.time());urls=[]
         def w(o,k=''):
             if isinstance(o,dict):
                 for a,b in o.items(): w(b,a)
@@ -83,8 +83,12 @@ def stash(blog,p,why):
             ext=(re.search(r'\.(jpe?g|png|gif|webp)(?:$|\?)',u,re.I) or [None,'jpg'])[1].lower();m=f'media/{blog}-{p["id"]}_{n}.{ext}'
             r=subprocess.run(['curl','-sSL','-m','60','-A','Mozilla/5.0','-H','Accept: image/*','-o',d+'/'+m,u],capture_output=True,text=True)
             if r.returncode==0 and os.path.exists(d+'/'+m) and os.path.getsize(d+'/'+m)>200: q['_media'][u]=m
-        open(f,'w').write(json.dumps(q,ensure_ascii=False,indent=1));sh('git','add','--','_evidence/pendientes');return True
-    except Exception: return False
+        txt=json.dumps(q,ensure_ascii=False,indent=1,default=lambda o:sorted(o) if isinstance(o,(set,frozenset)) else str(o));open(f,'w',encoding='utf-8').write(txt);sh('git','add','--','_evidence/pendientes');return True
+    except Exception:
+        try:
+            if os.path.exists(f) and os.path.getsize(f)==0: os.remove(f)
+        except Exception: pass
+        return False
 def live(blog,pid):
     for a in range(4):
         r=subprocess.run(['curl','-sSL','-m','30','-A','Mozilla/5.0',f'https://www.tumblr.com/{blog}/{pid}?nc={a}'],capture_output=True,text=True)
