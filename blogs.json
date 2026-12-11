@@ -3214,9 +3214,6 @@
   "only": {
    "choco-export-27oct-plus/index.html": [
     7,
-    155,
-    156,
-    178,
     285,
     335
    ]
@@ -3224,7 +3221,7 @@
   "strict": true,
   "top": true,
   "reserva": true,
-  "big": "🗄️ RESERVA · CHOCO · lo de Morphine (6 posts) · en espera, no sale con el botón de Choco"
+  "big": "🗄️ RESERVA · CHOCO · lo de Morphine (3 posts) · en espera, no sale con el botón de Choco"
  },
  {
   "name": "reserva-chomorphine-burner",
