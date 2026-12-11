@@ -69,7 +69,7 @@ const wbon=$('input',{type:'checkbox',checked:LS.get('rnc_wbon',true)});wbon.onc
 const wbst=$('div',{style:'font-size:12px;color:#a58a6a;margin:2px 0 0 28px;min-height:1em'});
 const wbl=$('label',{style:'display:flex;gap:8px;align-items:center;margin:0 0 2px;color:#ffb066;font-weight:700;font-size:14px'});wbl.append(wbon,$('span',{textContent:'🗄 Guardar cada post nuevo en el Wayback Machine, para que sus enlaces no mueran'}));
 PAR=$('select',{style:'width:100%;padding:9px;border-radius:10px;background:#1a120b;color:#ffd9b0;border:1px solid #5a3a1e;margin:8px 0 0'});
-[['c','🐢 Con calma: un post cada 30 a 60 s (el más seguro con un blog nuevo)'],['r','🚶 Rápido: un post cada 8 a 15 s'],['t','⚡ Turbo: sin espera, de uno en uno y en orden (con un blog recién hecho, Tumblr lo tumba por spam)'],['m','🚀 Turbo máximo: prepara hasta 4 posts a la vez y los publica en orden']].forEach(([v,t])=>PAR.append($('option',{value:v,textContent:t})));
+[['c','🐢 Con calma: un post cada 30 a 60 s (el más seguro con un blog nuevo)'],['r','🚶 Rápido: un post cada 8 a 15 s'],['t','⚡ Turbo: sin espera, de uno en uno y en orden (con un blog recién hecho, Tumblr lo tumba por spam)'],['m','🚀 Turbo máximo: prepara hasta 6 posts a la vez y los publica en orden']].forEach(([v,t])=>PAR.append($('option',{value:v,textContent:t})));
 {const v=String(LS.get('rnc_pace','c'));PAR.value=['c','r','t','m'].includes(v)?v:'c';}PAR.onchange=()=>LS.set('rnc_pace',PAR.value);
 const bgon=$('input',{type:'checkbox',checked:LS.get('rnc_bgon',true)});bgon.onchange=()=>LS.set('rnc_bgon',bgon.checked);
 const bgl=$('label',{style:'display:flex;gap:8px;align-items:center;margin:8px 0 0;color:#ffb066;font-weight:700;font-size:14px'});bgl.append(bgon,$('span',{textContent:'🔈 Seguir publicando aunque cambies de pestaña o de app (pone un sonido grave inaudible mientras publica)'}));
@@ -1070,7 +1070,7 @@ async function publishOne0(blog,html,TAGS,label,key,chain,date,first,G){html=scr
 }
 function linkIds(h){const T=(LK&&LK.t)||{};const s=new Set();h.replace(/href="([^"]*)"/g,(a,u)=>{const m=u.replace(/&amp;/g,'&').match(TRX);if(m&&T[m[3]])s.add(m[3]);return a;});return s;}
 async function runBatch(blog,items,status,onOk){
-  const conc=()=>(PAR&&PAR.value==='m'&&!SLOW)?4:1;BL=null;HV=null;HADN=0;LASTWHY='';FAILN=0;NOINBOX=0;NODIRECT=0;ASTEXT=0;CAJWHY='';RASAID=false;NOFULLSAID=false;const RS=[];const wall=w=>{RS.push(String(w||'').replace(/\s+/g,' ').trim());const k=RS.length;return (k>=3&&RS[k-1]===RS[k-2]&&RS[k-2]===RS[k-3])||k>=8;};const pace=()=>{const v=PAR&&PAR.value;return (v==='t'||v==='m')?0:v==='r'?8000+Math.random()*7000:30000+Math.random()*30000;};DATEOK=null;const N=items.length;
+  const conc=()=>(PAR&&PAR.value==='m'&&!SLOW)?6:1;BL=null;HV=null;HADN=0;LASTWHY='';FAILN=0;NOINBOX=0;NODIRECT=0;ASTEXT=0;CAJWHY='';RASAID=false;NOFULLSAID=false;const RS=[];const wall=w=>{RS.push(String(w||'').replace(/\s+/g,' ').trim());const k=RS.length;return (k>=3&&RS[k-1]===RS[k-2]&&RS[k-2]===RS[k-3])||k>=8;};const pace=()=>{const v=PAR&&PAR.value;return (v==='t'||v==='m')?0:v==='r'?8000+Math.random()*7000:30000+Math.random()*30000;};DATEOK=null;const N=items.length;
   const st=new Array(N).fill(0);let active=0,stop=false,ok=0,hold=0,hT=null,bad=0,fails=0;USED=new Set();
   const K=(LK&&LK.k)||{},owner={};items.forEach((it,m)=>{(K[it.key]||[]).forEach(id=>{owner[id]=m;});});
   const deps=items.map((it,n)=>it.wait?[...Array(n).keys()]:[...linkIds(it.html)].map(id=>owner[id]).filter(m=>m!==undefined&&m<n));
