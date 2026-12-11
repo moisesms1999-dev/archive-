@@ -1,5 +1,21 @@
 [
  {
+  "name": "choco-why-is-gravekandy-meddling-around-in-11dec",
+  "label": "Choco: \"and i'll hunt him again every time he tries to get his nose…\" (11 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-why-is-gravekandy-meddling-around-in-11dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-why-is-gravekandy-meddling-around-in-11dec",
+  "label": "victimsagainstabuserssss: 11 dic, anon ask \"Why is Gravekandy meddling around in tags trying to spread h…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-why-is-gravekandy-meddling-around-in-11dec/index.html"
+  ]
+ },
+ {
   "name": "choco-important-post-gravekandy-is-trying-to-11dec",
   "label": "Choco: \"to all of my proship and radqueer followers, and to every pr…\" (11 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2382,7 +2398,8 @@
     435,
     436,
     438,
-    439
+    439,
+    446
    ]
   },
   "strict": true,
