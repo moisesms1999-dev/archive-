@@ -6064,7 +6064,7 @@
    ]
   },
   {
-   "label": "infinitely-proshipper-choco · 11 dic · to all of my proship and radqueer followers…: el párrafo de los cuatro años, corregido y en dos",
+   "label": "infinitely-proshipper-choco · 11 dic · to all of my proship and radqueer followers…: la captura de la cuenta y su línea, al final antes del «beware»",
    "blog": "infinitely-proshipper-choco",
    "id": "835685592521179136",
    "rep": [
@@ -6082,7 +6082,36 @@
        "text": "he is not safe or welcome. just like in my proship community, someone who's no different from permamonika only deserves to be put on blocklists and have awareness raised about him so everybody can isolate him. he will not be given a platform."
       }
      ]
+    ],
+    [
+     "he is back to looking for drama, and his hail mary was not a defense. the topic stays his public actions, however desperate he is to move people's attention away from them. here's my screenshot:",
+     [
+      {
+       "type": "text",
+       "text": "he is back to looking for drama, and his hail mary was not a defense. the topic stays his public actions, however desperate he is to move people's attention away from them.",
+       "subtype": "quote"
+      }
+     ]
+    ],
+    [
+     "headcanoning who runs another account is a distraction tactic: it moves the focus off his actions, which are the subject matter.",
+     [
+      {
+       "type": "text",
+       "text": "headcanoning who runs another account is a distraction tactic: it moves the focus off his actions, which are the subject matter. here's my screenshot:",
+       "subtype": "quote"
+      }
+     ]
     ]
+   ],
+   "mv": [
+    {
+     "ids": [
+      "t:headcanoning who runs another account is a distraction tactic: it moves the focus off his actions, which are the subject matter. here's my screenshot:",
+      "m:d43edaf11960c47083d38fb8c1252858:d0e5e0803dfc1c07-9d"
+     ],
+     "before": "beware: block, report"
+    }
    ]
   }
  ]
