@@ -106,7 +106,7 @@ def add(blog,fam,pid):
     P=live(blog,pid)
     if not P: return None,'no pude leer el post'
     if P.get('trail'): return None,'es un reblog'
-    if any(b.get('type') in('video','audio') for b in P['content']): return None,'lleva vídeo o audio'
+    if any(b.get('type') in('video','audio') and b.get('provider')!='youtube' for b in P['content']): return None,'lleva vídeo o audio'
     if not any(b.get('type')=='text' and (b.get('text') or '').strip() for b in P['content']): return None,'no tiene texto'
     polls=[b for b in P['content'] if b.get('type')=='poll'];C=[]
     for b in P['content']:
