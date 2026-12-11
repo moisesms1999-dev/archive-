@@ -6257,6 +6257,93 @@
      "You are hitting that vagus nerve every time you post, and the press-on serve cunt is on autopilot. :)"
     ]
    ]
+  },
+  {
+   "label": "victimsagainstabuserssss · 11 dic · «Breaking news: 28-year-old who bullies children…»: erratas",
+   "blog": "victimsagainstabuserssss",
+   "id": "835726997304066049",
+   "rep": [
+    [
+     "Breaking news 28 year old who bullies children online isn't a bad person because their therapist found them a job offer as an interim where everyone hates them and they'll get fired in three weeks.",
+     [
+      {
+       "type": "text",
+       "text": "Breaking news: 28-year-old who bullies children online isn't a bad person because their therapist found them an interim job offer where everyone hates them, and they'll get fired in three weeks.",
+       "formatting": [
+        {
+         "type": "color",
+         "start": 0,
+         "end": 194,
+         "hex": "#ff4930"
+        }
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "label": "infinitely-proshipper-choco · 11 dic · «It's not just that…»: corregido y en párrafos",
+   "blog": "infinitely-proshipper-choco",
+   "id": "835727582495457280",
+   "rep": [
+    [
+     "It's not just that, their job doesn't correlate to them being a miserably unhappy hater, Tumblr spats aside I've known them enough to understand they're not happy and haven't worked to make themselves or anyone happy, they could have the most successful career and I wouldn't bat an eye, they need a cartoon that's foaming at the mouth thinking if they'll be successful or not, that's not me and they know full well, I don't operate on a premise where I focus on their accolades or haterism. This is about their actions and everyone else's, not footnotes about their job applications, unlike them, I don't need to try and make everyone else as unhappy as possible to feel better, their story is a footnote in someone else's bigger one.",
+     [
+      {
+       "type": "text",
+       "text": "It's not just that: their job doesn't correlate with them being a miserably unhappy hater. Tumblr spats aside, I've known them enough to understand they're not happy and haven't worked to make themselves or anyone else happy.",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 225
+        },
+        {
+         "type": "color",
+         "start": 0,
+         "end": 225,
+         "hex": "#00b8ff"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "They could have the most successful career and I wouldn't bat an eye. They need a cartoon that's foaming at the mouth wondering whether they'll be successful or not; that's not me, and they know it full well. I don't operate on a premise where I focus on their accolades or their haterism.",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 289
+        },
+        {
+         "type": "color",
+         "start": 0,
+         "end": 289,
+         "hex": "#00b8ff"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "This is about their actions and everyone else's, not footnotes about their job applications. Unlike them, I don't need to make everyone else as unhappy as possible to feel better: their story is a footnote in someone else's bigger one.",
+       "formatting": [
+        {
+         "type": "bold",
+         "start": 0,
+         "end": 235
+        },
+        {
+         "type": "color",
+         "start": 0,
+         "end": 235,
+         "hex": "#00b8ff"
+        }
+       ]
+      }
+     ]
+    ]
+   ]
   }
  ]
 }

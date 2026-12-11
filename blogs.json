@@ -1,5 +1,21 @@
 [
  {
+  "name": "choco-httpswwwtumblrcomproship-froggo8357241076414-11dec-457280",
+  "label": "Choco: \"It's not just that: their job doesn't correlate with them be…\" (11 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-httpswwwtumblrcomproship-froggo8357241076414-11dec-457280/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-httpswwwtumblrcomproship-froggo8357241076414-11dec",
+  "label": "victimsagainstabuserssss: 11 dic, \"Breaking news: 28-year-old who bullies children online isn't…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-httpswwwtumblrcomproship-froggo8357241076414-11dec/index.html"
+  ]
+ },
+ {
   "name": "choco-httpswwwtumblrcomproship-froggo8357241076414-11dec",
   "label": "Choco: anon ask \"https://www.tumblr.com/proship-froggo/835724107641405440/hor…\" (11 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2432,7 +2448,8 @@
     438,
     439,
     446,
-    449
+    449,
+    452
    ]
   },
   "strict": true,
