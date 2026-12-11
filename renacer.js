@@ -768,7 +768,7 @@ const hasPoll=b=>!!(b&&(b.content||[]).some(x=>x&&x.type==='poll'));
 function pollBlock(el){let A=[];try{A=JSON.parse(el.getAttribute('data-a')||'[]');}catch(e){}const q=el.getAttribute('data-q')||'';A=A.map(x=>String(x||'').trim()).filter(Boolean);if(!q||A.length<2)return null;const ex=+(el.getAttribute('data-exp')||0)||604800;
   const b={type:'poll',client_id:uu(),question:q,answers:A.map(t=>({client_id:uu(),answer_text:t})),settings:{multiple_choice:false,close_status:'closed-after',expire_after:ex,source:'tumblr'}};return POLLOFF?pollTxt([b]):[b];}
 function vidBlock(v){const s=v.getAttribute('src')||(v.querySelector('source')&&v.querySelector('source').getAttribute('src'))||'';if(!/^https?:/.test(s))return null;
-  if(VIDOFF)return /moisesms1999-dev/i.test(s)?null:{type:'link',url:s};return {type:'video',media:{type:'video/mp4',identifier:'video'+(++VIDN)},_src:s};}
+  if(VIDOFF)return /moisesms1999-dev/i.test(s)?{type:'link',url:ytOf(s)}:{type:'link',url:s};return {type:'video',media:{type:'video/mp4',identifier:'video'+(++VIDN)},_src:s};}
 const hasVid=b=>!!(b&&b.content&&b.content.some(x=>x&&x._src));
 async function vidForm(body){const c=JSON.parse(JSON.stringify(body));const V=c.content.filter(x=>x&&x._src);const fd=new FormData();
   for(const x of V){const r=await fetch(x._src);if(!r.ok)throw new Error('vídeo '+r.status);const bl=await r.blob();fd.append(x.media.identifier,new File([bl],x.media.identifier+'.mp4',{type:'video/mp4'}));delete x._src;}
@@ -963,7 +963,8 @@ async function fixPost(blog,id,links,par,reup,vp){const P=await getPost(blog,id,
   const P2=await getPost(blog,id,2);if(P2&&(P2.content||[]).some(b=>b&&b.type==='image'&&(b.media||[]).some(m=>m&&REPO.test(m.url||''))))return {bad:'Tumblr sigue sin guardar las imágenes en su servidor',vid};
   if(P2&&(P.layout||[]).some(l=>l&&l.type==='ask')&&!(P2.layout||[]).some(l=>l&&l.type==='ask')){await api('/blog/'+blog+'/posts/'+id,{method:'PUT',body:{content:P.content,layout:P.layout,tags:(P.tags||[]).join(',')}},180000);return {bad:'Tumblr quitaba la cajita del ask al guardarlo: lo he dejado como estaba',vid};}
   return {n,ln,vid,vok,vdrop};}
-async function publishOne0(blog,html,TAGS,label,key,chain,date,first,G){
+const YTCH='https://www.youtube.com/@justachocookies';let YTMAP=null;(async()=>{try{const r=await ffetch('ytmap.json?'+Date.now());if(r.ok)YTMAP=await r.json();}catch(e){}})();const ytOf=u=>{const f=String(u||'').split('/').pop();return (YTMAP&&YTMAP[f])||YTCH;};const scrubArch=h=>String(h||'').replace(/<a\b[^>]*href="(https?:\/\/(?:moisesms1999-dev\.github\.io|raw\.githubusercontent\.com\/moisesms1999-dev)[^"]*)"[^>]*>[\s\S]*?<\/a>/gi,(m,u)=>{const y=ytOf(u);return '<a href="'+y+'">'+y+'</a>';}).replace(/(?<!["'=])https?:\/\/(?:moisesms1999-dev\.github\.io|raw\.githubusercontent\.com\/moisesms1999-dev)[^\s<"']*/gi,u=>ytOf(u));
+async function publishOne0(blog,html,TAGS,label,key,chain,date,first,G){html=scrubArch(html);
   const T0=Date.now();let pre='';const say=s=>{pre+=s+'\n';};const H0=html;const RDO=key?(((LS.get('rnc_redo',{})||{})[blog]||{})[key]||null):null;
   const em=html.match(/^\s*<!--reblog ([\w-]+) (\d+)-->(?:<!--shot (https:[^\s<>"]+)-->)?/);
   const em0id=em&&em[2],em0b=em&&em[1];
