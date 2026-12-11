@@ -1,5 +1,17 @@
 [
  {
+  "name": "pinned-cadena-gravekandy-5dec",
+  "label": "Choco: el pinned, el post a mister-morbid «to all of my proship and radqueer followers…», con su cadena (Dovelytea 3/3 y «Everyone I called out is a serial liar…»), arriba del todo y fijado",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "pinned-cadena-5dec/index.html"
+  ],
+  "strict": true,
+  "top": true,
+  "fija": true,
+  "big": "📌 PINNED · el post a mister-morbid, con su cadena (Dovelytea 3/3 y «Everyone I called out…»), arriba del todo y fijado"
+ },
+ {
   "name": "choco-not-surprised-because-he-acts-like-11dec",
   "label": "Choco: \"Not surprised, because he acts like the stereotypical class…\" (11 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2377,18 +2389,6 @@
   },
   "big": "🟢 PUBLICAR LO QUE FALTA EN CHOCO · y, una sola vez, quita la 2ª copia repetida del post de coinedbank",
   "quitv": 1
- },
- {
-  "name": "pinned-cadena-gravekandy-5dec",
-  "label": "Choco: la cadena del pinned (Dovelytea 3/3 y «Everyone I called out is a serial liar…», como reblog, arriba del todo)",
-  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
-  "pages": [
-   "pinned-cadena-5dec/index.html"
-  ],
-  "strict": true,
-  "top": true,
-  "fija": true,
-  "big": "📌 CADENA DEL PINNED · Dovelytea 3/3 y «Everyone I called out is a serial liar…» como reblog, arriba del todo, y fijar el pinned"
  },
  {
   "name": "chocomegainffinite-export-27oct-plus",

@@ -1624,7 +1624,7 @@
   "loose": true
  },
  {
-  "label": "asgardianstudios (\"can someone explain the choco situation\"): mis respuestas, cada una en su hilo (a bubblegumbandaids, a salfishersleftpigtail con la lista y lo de las rape threats, y a z3rr0o)",
+  "label": "asgardianstudios (\"can someone explain the choco situation\"): mis respuestas, cada una en su hilo (a bubblegumbandaids, a salfishersleftpigtail con la lista y lo de las rape threats, y a z3rr0o), y bloquear a todos los que comentan menos asgardianstudios y tus blogs",
   "post": {
    "blog": "asgardianstudios",
    "id": "832849637274714112"
@@ -1663,6 +1663,10 @@
      "I use a script to follow people who follow me first I don't check cuz I don't have the time thumbs 👍 best not to be in this mess there's way too many disgusting creeps trying to do damage control."
     ]
    }
+  ],
+  "blockAll": true,
+  "keep": [
+   "asgardianstudios"
   ]
  }
 ]
