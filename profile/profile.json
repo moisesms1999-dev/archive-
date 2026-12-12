@@ -5,7 +5,7 @@
    "label": "Choco: The Syskid (fotos en orden: si una no entra, la siguiente; cabecera a elegir)",
    "title": "The Syskid every pedophile and sexual predator fears.",
    "description": "AUDHD BPD and OSDD CSA COCSA CSAM cult and trafficking 37 procedures surviving physically disabled legally blind epileptic (go send me strobes again, bitches, you can't hurt me) mayhem gremlin chaos syschild, not associated with Chococritters, that's a Choco I exposed myself, creator of the Antibraincells tag and leader of Mirmology.",
-   "avatar": "profile/choco_avatar_sudadera.jpg",
+   "avatar": "profile/choco_avatar_cara.jpg",
    "headers": [
     {
      "label": "Mirmo (el reparto)",
@@ -48,6 +48,10 @@
    },
    "avatars": [
     {
+     "file": "profile/choco_avatar_cara.jpg",
+     "label": "Choco, la cara con la sudadera arcoíris (la nueva)"
+    },
+    {
      "file": "profile/choco_avatar_sudadera.jpg",
      "label": "Choco, el dibujo con la sudadera arcoíris"
     },
@@ -72,6 +76,50 @@
     "ask_enabled": true,
     "ask_allow_anonymous": true,
     "messaging_allow_follows_only": true
+   },
+   "try_settings": {
+    "ask_allow_media": true
+   }
+  },
+  {
+   "id": "victims",
+   "label": "Victims: Against Choco's abusers and a grooming ring (foto y cabecera roja)",
+   "title": "Do you hear your victims in your sleep?",
+   "description": "This blog has one purpose: to give a voice to those affected by the anti-choco cult infinite-proship-choco has called out, which the community attempted to cover up. I have done my homework on the situation and listened to both sides. I will be calling out fabricated support, abuser apologists, DARVO, sexual harassment, burner making as cover, libel, false narratives, grooming, attempted murder, false neutrality and false victimhood. Do not hesitate to ask me anything; rancid asks will be deleted on sight. I don't fw bullshit.",
+   "avatar": "profile/victims_avatar.png",
+   "avatars": [
+    {
+     "file": "profile/victims_avatar.png",
+     "label": "Against Choco's abusers and a grooming ring"
+    }
+   ],
+   "headers": [
+    {
+     "label": "Can you still listen to the scream of your victims at night?",
+     "file": "profile/victims_header.png"
+    }
+   ],
+   "theme": {
+    "background_color": "#000000",
+    "title_color": "#ff0000",
+    "link_color": "#00B8FF",
+    "title_font": "Gibson",
+    "title_font_weight": "bold",
+    "header_stretch": true,
+    "show_header_image": true,
+    "show_avatar": true,
+    "show_title": true,
+    "show_description": true,
+    "avatar_shape": "circle"
+   },
+   "pinned": null,
+   "settings": {
+    "ask_enabled": true,
+    "ask_allow_anonymous": true,
+    "messaging_allow_follows_only": true
+   },
+   "try_settings": {
+    "ask_allow_media": true
    }
   },
   {
