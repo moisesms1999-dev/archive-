@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-choco-gives-me-final-boss-vibes-12dec",
+  "label": "victimsagainstabuserssssssss: 12 dic, anon ask \"Choco gives me final boss vibes bro.\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-choco-gives-me-final-boss-vibes-12dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-74302464-12dec",
   "label": "victimsagainstabuserssssssss: 12 dic, choco-infinite-proshipper's ask \"So I hit post limit today but.\"",
   "match": "victim",
@@ -2490,7 +2498,8 @@
     449,
     452,
     456,
-    459
+    459,
+    460
    ]
   },
   "strict": true,
