@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-74302464-12dec",
+  "label": "victimsagainstabuserssssssss: 12 dic, choco-infinite-proshipper's ask \"So I hit post limit today but.\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-74302464-12dec/index.html"
+  ]
+ },
+ {
   "name": "choco-anon-in-my-inbox-who-said-12dec",
   "label": "Choco: \"Anon in my inbox who said 'Gravekandy stop spamming the tags…\" (12 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2481,7 +2489,8 @@
     446,
     449,
     452,
-    456
+    456,
+    459
    ]
   },
   "strict": true,
@@ -2497,7 +2506,8 @@
     365,
     379,
     385,
-    428
+    428,
+    459
    ]
   }
  },
