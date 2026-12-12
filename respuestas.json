@@ -1667,6 +1667,9 @@
   "blockAll": true,
   "keep": [
    "asgardianstudios"
+  ],
+  "block": [
+   "salfishersleftpigtail"
   ]
  }
 ]
