@@ -370,9 +370,9 @@ const pck=(t,on)=>{const l=$('label',{style:'display:inline-block;margin:6px 12p
 const [lT,cT]=pck('título'),[lB,cB]=pck('bio'),[lA,cA]=pck('foto'),[lH,cH]=pck('cabecera'),[lC,cC]=pck('colores'),[lP,cP]=pck('pinned (publicar y fijar)');
 const pst=$('div',{style:'color:#9be59b;font-size:14px;min-height:1.2em;margin-top:6px'});const plog=$('div',{style:'font-size:12px;color:#e7b98a;white-space:pre-wrap;max-height:18vh;overflow:auto'});
 const bP=$('button',{textContent:'🪪 Poner el perfil en el blog elegido arriba',style:bstyle});
-const pnote=$('div',{style:'font-size:12px;color:#a58a6a;margin-top:4px',textContent:'Elige el juego y la cabecera; lo marcado se pone de un toque en el blog de arriba. La bio va tal cual está guardada. Si Tumblr no acepta una foto de perfil, prueba la siguiente de la lista.'});
+const pnote=$('div',{style:'font-size:12px;color:#a58a6a;margin-top:4px',textContent:'El juego se elige solo según el blog de arriba (Choco o victims); puedes cambiarlo. Lo marcado se pone de un toque en el blog de arriba. La bio va tal cual está guardada. Si Tumblr no acepta una foto de perfil, prueba la siguiente de la lista.'});
 const fillH=()=>{const S=PROF&&PROF.sets[+psel.value];phsel.innerHTML='';(S&&S.headers||[]).forEach((h,i)=>phsel.append($('option',{value:String(i),textContent:h.label})));lP.style.display=S&&S.pinned?'inline-block':'none';};
-prof().then(P=>{P.sets.forEach((S,i)=>psel.append($('option',{value:String(i),textContent:S.label})));fillH();});psel.onchange=fillH;
+prof().then(P=>{P.sets.forEach((S,i)=>psel.append($('option',{value:String(i),textContent:S.label})));const auto=()=>{try{const b=String(sel.value||'').toLowerCase();const role=Object.keys(MYB||{}).find(k=>String(MYB[k]||'').toLowerCase()===b);const ix=role?P.sets.findIndex(z=>z&&z.id===role):-1;if(ix>=0)psel.value=String(ix);}catch(e){}fillH();};auto();sel.addEventListener('change',auto);});psel.onchange=fillH;
 const b64=b=>new Promise((ok,ko)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).replace(/^.+,/,''));r.onerror=ko;r.readAsDataURL(b);});
 bP.onclick=async()=>{const blog=sel.value;const S=PROF&&PROF.sets[+psel.value];if(!blog||!S){pst.textContent='Elige blog y juego.';return;}bP.disabled=true;plog.textContent='';const say=t=>{plog.textContent+=t+'\n';};pst.textContent='Poniendo el perfil en '+blog+'…';
   try{
