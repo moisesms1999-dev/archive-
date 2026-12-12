@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-anon-in-my-inbox-who-said-12dec",
+  "label": "Choco: \"Anon in my inbox who said 'Gravekandy stop spamming the tags…\" (12 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-anon-in-my-inbox-who-said-12dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-can-you-guys-stop-making-new-12dec",
   "label": "victimsvsabusers: 12 dic, anon ask \"Can you guys stop making new accounts? this goes to the ban…\"",
   "match": "victim",
