@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-alright-because-none-of-you-even-13dec",
+  "label": "victimsvsallabusers: 13 dic, infinite-proshipperfinite-choco's ask \"Alright. Because none of you even try to keep yourselves out…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-alright-because-none-of-you-even-13dec/index.html"
+  ]
+ },
+ {
   "name": "choco-if-your-insistent-efforts-are-to-13dec-468992",
   "label": "Choco: \"You continue talking to yourself and the false narrative ins…\" (13 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2542,7 +2550,8 @@
     460,
     461,
     462,
-    463
+    463,
+    466
    ]
   },
   "strict": true,
@@ -2560,7 +2569,8 @@
     385,
     428,
     459,
-    463
+    463,
+    466
    ]
   }
  },
