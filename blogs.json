@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-how-do-you-do-it-to-13dec",
+  "label": "Choco: anon ask \"How do you do it to avoid everyone trying to gaslight you?\" (13 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-how-do-you-do-it-to-13dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-alright-because-none-of-you-even-13dec",
   "label": "victimsvsallabusers: 13 dic, infinite-proshipperfinite-choco's ask \"Alright. Because none of you even try to keep yourselves out…\"",
   "match": "victim",
