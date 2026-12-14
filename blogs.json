@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-i-find-it-so-funny-when-13dec",
+  "label": "Choco: anon ask \"I find it so funny when bullies who have all the advantages…\" (13 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-i-find-it-so-funny-when-13dec/index.html"
+  ]
+ },
+ {
   "name": "choco-why-are-mentally-unwell-parasocial-people-13dec",
   "label": "Choco: anon ask \"Why are mentally unwell parasocial people so hellbent on mak…\" (13 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
