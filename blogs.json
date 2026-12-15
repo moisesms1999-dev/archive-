@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-you-are-harassing-multiple-children-stop-15dec",
+  "label": "Choco: anon ask \"you are harassing multiple children, stop.\" (15 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-you-are-harassing-multiple-children-stop-15dec/index.html"
+  ]
+ },
+ {
   "name": "choco-eat-shit-choke-on-it-and-14dec",
   "label": "Choco: \"Eat shit choke on it and die, @vickchaos lie all you want I…\" (14 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
