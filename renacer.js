@@ -566,6 +566,31 @@ rtb.onclick=async()=>{rtb.disabled=true;rvout.style.display='none';rvc.style.dis
  rvout.value=out.join('\n');rvout.style.display='block';rvc.style.display='block';
  rvst.textContent=res.length?'👻 No se ven sin sesión: '+res.join(' | ')+'. Abajo tienes el post entero.':'✓ Todo lo último de los dos tags se ve también sin sesión (lo tienes abajo).';rtb.disabled=false;};
 rvbox.append($('b',{textContent:'🔎 Revisar un blog',style:'color:#ffb066'}),$('p',{textContent:'Pon el nombre de cualquier blog (o varios, separados por comas, o el enlace de un post suyo). Con tu sesión lee sus posts (hasta 1.000) y marca los que pueden ir contra las normas de Tumblr: datos personales, acusaciones graves, animar a hacerse daño, amenazas, pedir que acosen o denuncien en masa, y menores mezclados con contenido sexual. También dice si te nombran. Luego copias el informe y me lo pegas.',style:'font-size:14px;margin:4px 0'}),rvin,rvmel,rvalll,rvql,rvq,rvb,rbb,rtb,rvst,rvout,rvc);box.append(rvbox);
+/* Buscar en un tag hacia atrás: con tu sesión recorre el tag entero (no solo lo reciente) y saca los posts de otros blogs, o solo los que llevan ciertas palabras o son de ciertos blogs */
+{const tgbox=$('div',{style:'background:#2a1a0e;border:1px solid #5a3a1e;border-radius:12px;padding:10px;margin:0 0 12px'});
+const tgin=$('input',{value:'infinite-proship-choco',placeholder:'tag (sin #)',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
+const tgq=$('input',{value:'',placeholder:'palabras o nombres de blog (opcional, separados por comas)',style:'width:100%;box-sizing:border-box;padding:8px;font-size:16px;margin:4px 0'});
+const tgd=$('input',{value:'2025-01-01',placeholder:'hasta qué fecha hacia atrás (AAAA-MM-DD)',style:'width:100%;box-sizing:border-box;padding:8px;font-size:16px;margin:4px 0'});
+const tgb=$('button',{textContent:'🏷️ Buscar en el tag',style:bstyle});const tgc=$('button',{textContent:'📋 Copiar el informe',style:bstyle+';display:none'});
+const tgst=$('div',{style:'color:#9be59b;min-height:1.2em;margin:6px 0'});const tgout=$('textarea',{readOnly:true,style:'width:100%;box-sizing:border-box;height:30vh;font-size:12px;display:none'});
+const TMINE=/choco|victims?[a-z-]*abus|chomorphine|clickityclack|isuggestkilling/i;
+tgb.onclick=async()=>{const tag=tgin.value.trim().replace(/^#/,'');if(!tag)return;const terms=tgq.value.split(',').map(t=>t.trim().toLowerCase()).filter(Boolean);const lim=Date.parse((tgd.value.trim()||'2025-01-01')+'T00:00:00Z')/1000||0;
+ tgb.disabled=true;tgout.style.display='none';tgc.style.display='none';const seen=new Set();const hits=[];const byb={};let before=0,pages=0,total=0,oldest=0,err='';
+ const tx=p=>{const f=c=>(c||[]).filter(b=>b&&b.type==='text').map(b=>b.text||'').join(' ');let t=f(p.content);const tr=(p.trail||[]).map(x=>f(x.content)).join(' ');t=(t+' '+tr)||String(p.summary||'');return t.replace(/\s+/g,' ').trim();};
+ while(pages<800){const r=await api('/tagged?tag='+encodeURIComponent(tag)+'&npf=true&limit=20'+(before?'&before='+before:''));const B=r&&(r.response||r);const ps=(Array.isArray(B)?B:(B&&B.posts)||[]);
+  if(!ps.length){if(r&&r.error)err=String(typeof why==='function'?why(r):r.error);break;}pages++;let mn=Infinity,nw=0;
+  for(const p of ps){const id=String(p.id_string||p.idString||p.id||'');const ts=p.timestamp||0;const fts=p.featured_timestamp||p.featuredTimestamp||ts;if(fts&&fts<mn)mn=fts;if(!id||seen.has(id))continue;seen.add(id);nw++;total++;if(ts&&(!oldest||ts<oldest))oldest=ts;
+   const bn=String(p.blog_name||p.blogName||(p.blog&&p.blog.name)||'?');if(TMINE.test(bn))continue;const t=tx(p);const tags=(p.tags||[]).join(', ');
+   if(terms.length){const hay=(bn+' '+t+' '+tags).toLowerCase();if(!terms.some(w=>hay.includes(w)))continue;}
+   byb[bn]=(byb[bn]||0)+1;hits.push({ts,bn,id,t,tags,notes:p.note_count||p.noteCount||0,rb:(p.trail||[]).length?(((p.trail[0]||{}).blog||{}).name||'?'):''});}
+  tgst.textContent='Leyendo el tag… '+total+' posts, voy por '+(oldest?new Date(oldest*1000).toISOString().slice(0,10):'?')+' · encontrados '+hits.length;
+  if(!nw||!isFinite(mn)||(before&&mn>=before))break;before=mn;if(mn<lim)break;await sleep(350);}
+ hits.sort((a,b)=>b.ts-a.ts);const out=['TAG "'+tag+'": '+total+' posts leídos, hasta '+(oldest?new Date(oldest*1000).toISOString().slice(0,10):'?')+(terms.length?'; '+hits.length+' de otros blogs llevan: '+terms.join(', '):'; '+hits.length+' son de otros blogs')+(err?' (paré por: '+err+')':''),'','POR BLOG: '+Object.entries(byb).sort((a,b)=>b[1]-a[1]).map(([k,v])=>k+' ('+v+')').join(', '),''];
+ for(const h of hits){out.push('['+new Date(h.ts*1000).toISOString().slice(0,16).replace('T',' ')+'] https://www.tumblr.com/'+h.bn+'/'+h.id+' · '+(h.rb?'REBLOG de '+h.rb:'ORIGINAL')+' · notas '+h.notes+'\n'+h.bn+': '+h.t.slice(0,1500)+(h.t.length>1500?'… [cortado]':'')+(h.tags?'\n#'+h.tags:'')+'\n');}
+ tgout.value=out.join('\n');tgout.style.display='block';tgc.style.display='block';tgst.textContent='✓ '+total+' posts leídos del tag; '+hits.length+' en el informe. Cópialo y pégamelo sin leerlo si no quieres.';tgb.disabled=false;};
+tgc.onclick=async()=>{try{await navigator.clipboard.writeText(tgout.value);tgst.textContent='Informe copiado.';}catch(e){tgout.select();document.execCommand('copy');tgst.textContent='Informe copiado.';}};
+tgbox.append($('b',{textContent:'🏷️ Buscar en un tag, hacia atrás',style:'color:#ffb066'}),$('p',{textContent:'Con tu sesión recorre el tag entero hacia atrás, no solo lo reciente, y saca los posts de otros blogs. Si pones palabras o nombres de blog, solo saca los que los llevan. No hace falta que leas el informe: lo copias y me lo pegas.',style:'font-size:14px;margin:4px 0'}),tgin,tgq,tgd,tgb,tgst,tgout,tgc);box.append(tgbox);}
+
 
 const fupd=()=>{fnote.textContent='Tope: '+CAP+' follows cada 24 horas por blog, contadas hora a hora (no se reinicia a medianoche), el límite de Tumblr. Llevas '+ftoday()+' en '+sel.value+(ftoday()>=CAP?'; puedes seguir otra vez '+fwhen():'')+'. Del 201 en adelante Tumblr dice OK pero no sigue a nadie. Los que ya sigues se saltan solos. Con el blog recién hecho, pon foto y cabecera y publica algo antes de seguir.';};
 fupd();sel.addEventListener('change',fupd);
