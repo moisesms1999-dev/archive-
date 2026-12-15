@@ -636,8 +636,11 @@ async function noShare(blog){const MK='rnc_nofol_'+blog;if(LS.get(MK,false)){nst
 async function runBlocks(auto){const blog=sel.value;if(KRUN||!blog)return;KRUN=true;bK.disabled=true;
   try{try{await noShare(blog);}catch(e){nst.textContent='✗ compartir seguidos: '+String(e&&e.message||e);}
   let t='';try{t=await (await ffetch('bloqueos.txt?'+Date.now())).text();}catch(e){}
-  const L=[...new Set(t.split(/\r?\n/).map(kname).filter(x=>/^[a-z0-9-]+$/.test(x)))];const sig=L.slice().sort().join(',');const MK='rnc_blk_'+blog;
-  if(!L.length){kst.textContent='La lista de bloqueos está vacía.';return;}
+  const L0=[...new Set(t.split(/\r?\n/).map(kname).filter(x=>/^[a-z0-9-]+$/.test(x)))];
+  /* Al entrar no se bloquea a quien tiene una respuesta fija pendiente: bloqueado antes, Tumblr no deja responderle. Esos se bloquean después (la respuesta fija los bloquea al acabar, y el botón 🚫 y el ⚡ los repasan). */
+  const DEF=new Set();if(auto){try{const RJ=await (await ffetch('respuestas.json?'+Date.now())).json();(RJ||[]).forEach(E=>{if(E&&E.post&&E.post.blog)DEF.add(String(E.post.blog).toLowerCase());((E&&E.block)||[]).forEach(b=>DEF.add(String(b).toLowerCase()));});}catch(e){}}
+  const L=L0.filter(n=>!DEF.has(n));const late=L0.filter(n=>DEF.has(n));const sig=L.slice().sort().join(',');const MK='rnc_blk_'+(auto?'a_':'')+blog;
+  if(!L0.length){kst.textContent='La lista de bloqueos está vacía.';return;}
   if(auto&&LS.get(MK,'')===sig){kst.textContent='✓ La lista de bloqueos ('+L.length+') ya está aplicada en '+blog+'.';return;}
   klog.textContent='';kst.textContent=(auto?'Al entrar: ':'')+'mirando a quién tienes ya bloqueado en '+blog+'…';const have=new Set();
   for(let off=0;off<5000;off+=20){const r=await api('/blog/'+blog+'/blocks?limit=20&offset='+off);const R=r&&(r.response||r);const B=(R&&(R.blocked_tumblelogs||R.blockedTumblelogs))||[];B.forEach(b=>have.add(String(b&&b.name||'').toLowerCase()));if(B.length<20)break;}
@@ -649,6 +652,7 @@ async function runBlocks(auto){const blog=sel.value;if(KRUN||!blog)return;KRUN=t
     klog.scrollTop=1e9;await new Promise(z=>setTimeout(z,700+Math.random()*700));}
   if(ok===todo.length)LS.set(MK,sig);
   kst.textContent=todo.length?(auto?'Al entrar: ':'')+ok+' bloqueados nuevos en '+blog+(todo.length-ok?', '+(todo.length-ok)+' no se pudieron (mira abajo): se reintentan solos la próxima vez que entres':'')+'. De la lista, bloqueados: '+(L.length-todo.length+ok)+' de '+L.length+'.':'✓ Ya los tienes a todos bloqueados en '+blog+'.';
+  if(auto&&late.length){const pend=late.filter(n=>!have.has(n));if(pend.length)kst.textContent+=' Para después de tus respuestas: '+pend.join(', ')+'.';}
   }finally{KRUN=false;bK.disabled=false;}}
 bK.onclick=()=>runBlocks(false);sel.addEventListener('change',()=>runBlocks(true));setTimeout(()=>runBlocks(true),1200);
 /* Respuestas fijas: mis respuestas en un post ajeno y luego bloquear, de un toque */
