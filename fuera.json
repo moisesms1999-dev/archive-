@@ -20,9 +20,13 @@
   83,
   90,
   92,
+  100,
+  101,
   102,
   103,
   104,
+  108,
+  109,
   110,
   111,
   116,
@@ -30,6 +34,7 @@
   119,
   121,
   123,
+  124,
   130,
   131,
   135,
@@ -461,6 +466,13 @@
    "reserva: lo de Morphine (11 dic), en el botón 🗄️ RESERVA · lo de Morphine (no sale con el botón de Choco)": [
     8,
     286
+   ],
+   "quitados por él el 15 dic (los desmarcaba a mano en cada republicación)": [
+    101,
+    102,
+    109,
+    110,
+    125
    ]
   }
  }
