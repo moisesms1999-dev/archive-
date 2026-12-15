@@ -1,6 +1,6 @@
 import json,html,re,os,io,urllib.request
 from PIL import Image
-NPFC={'#ff4930':'joey','#ff8a00':'monica','#e8d738':'rachel','#00cf35':'ross','#00b8ff':'chandler','#ff62ce':'niles','#7c5cff':'frasier'}
+NPFC={'#ff4930':'joey','#ff8a00':'monica','#00cf35':'ross','#ff62ce':'niles'}  # azul (#00b8ff), morado (#7c5cff) y amarillo van con style: sus nombres de clase no coinciden con los de Tumblr
 e=lambda s:html.escape(s,quote=False)
 def fmt_text(t,F):
     if not F: return e(t).replace('\n','<br/>')
