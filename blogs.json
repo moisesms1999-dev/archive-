@@ -1,5 +1,21 @@
 [
  {
+  "name": "choco-lmao-what-did-you-put-me-15dec",
+  "label": "Choco: hikikofreak's ask \"Lmao what did you put me in your vickchaos 'callout' post wh…\" (15 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-lmao-what-did-you-put-me-15dec/index.html"
+  ]
+ },
+ {
+  "name": "choco-im-not-the-same-person-as-15dec",
+  "label": "Choco: anon ask \"i'm not the same person as the person you're accusing in tha…\" (15 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-im-not-the-same-person-as-15dec/index.html"
+  ]
+ },
+ {
   "name": "choco-you-are-harassing-multiple-children-stop-15dec",
   "label": "Choco: anon ask \"you are harassing multiple children, stop.\" (15 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",

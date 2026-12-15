@@ -2,6 +2,36 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "iinfinity-proshipper-choco · ask de hikikofreak \"Lmao what did you put me in your vickchaos…\" (15 dic): mayúscula, guion y punto final corregidos en la respuesta",
+   "blog": "iinfinity-proshipper-choco",
+   "id": "836079645547986944",
+   "edits": [
+    [
+     "your attention starved annoying ass",
+     "your attention-starved annoying ass"
+    ],
+    [
+     "here you are looking for my attention again",
+     "here you are looking for my attention again."
+    ],
+    [
+     "also, cornball.",
+     "Also, cornball."
+    ]
+   ]
+  },
+  {
+   "label": "iinfinity-proshipper-choco · anon ask \"i'm not the same person as the person you're accusing…\" (15 dic): mayúscula inicial corregida en la respuesta",
+   "blog": "iinfinity-proshipper-choco",
+   "id": "836075154145771520",
+   "edits": [
+    [
+     "disappear from my inbox effective immediately",
+     "Disappear from my inbox effective immediately"
+    ]
+   ]
+  },
+  {
    "label": "iinfinity-proshipper-choco · anon ask \"you are harassing multiple children, stop.\" (15 dic): mayúscula inicial corregida en la respuesta",
    "blog": "iinfinity-proshipper-choco",
    "id": "836050828072714240",
