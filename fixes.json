@@ -2,6 +2,17 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "iinfinity-proshipper-choco · anon ask sobre el post de vickchaos (15 dic): guion corregido en la respuesta (\"lesser-known\")",
+   "blog": "iinfinity-proshipper-choco",
+   "id": "836081836320047104",
+   "edits": [
+    [
+     "the lesser known definition",
+     "the lesser-known definition"
+    ]
+   ]
+  },
+  {
    "label": "iinfinity-proshipper-choco · ask de hikikofreak \"Lmao what did you put me in your vickchaos…\" (15 dic): mayúscula, guion y punto final corregidos en la respuesta",
    "blog": "iinfinity-proshipper-choco",
    "id": "836079645547986944",
