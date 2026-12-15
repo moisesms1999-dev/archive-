@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-httpswwwtumblrcomvickchaos836078435141074944-15dec",
+  "label": "Choco: anon ask \"https://www.tumblr.com/vickchaos/836078435141074944/they-nee…\" (15 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-httpswwwtumblrcomvickchaos836078435141074944-15dec/index.html"
+  ]
+ },
+ {
   "name": "choco-lmao-what-did-you-put-me-15dec",
   "label": "Choco: hikikofreak's ask \"Lmao what did you put me in your vickchaos 'callout' post wh…\" (15 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
