@@ -446,7 +446,7 @@ rvb.onclick=async()=>{const items=rvin.value.split(/[\s,;]+/).map(x=>x.trim().re
   const onlyMe=rvme.checked,all=rvall.checked;const terms=rvq.value.split(',').map(t=>t.trim()).filter(Boolean);const SQ=terms.length?new RegExp(terms.map(t=>'\\b'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'i'):null;rvb.disabled=true;rvout.style.display='none';rvc.style.display='none';const parts=[];
   for(const [name,pid] of items){rvst.textContent='Leyendo '+name+'…';
   const hits=[];const cnt={};let n=0,err=null;const out=[];const found=[];
-  const S={orig:0,reb:0,rebtxt:0,src:{},dom:{},lk:0,lkp:0,day:{},tag:{},first:'',last:''};let full=[],flen=0;
+  const S={orig:0,reb:0,rebtxt:0,src:{},dom:{},lk:0,lkp:0,day:{},tag:{},first:'',last:''};let full=[],flen=0;const tagreb=[];let tlen=0;const SEEN=new Set();
   if(all){const r=pid?null:await api('/blog/'+name+'/info');const B=r&&(r.response||r)&&((r.response||r).blog);
     if(B)out.push('PERFIL\nnombre: '+B.name+'\ntítulo: '+rvstrip(B.title)+'\nbio: '+rvstrip(B.description)+'\nposts en total: '+(B.posts||B.total_posts||'?')+(B.updated?'\núltimo post: '+new Date(B.updated*1000).toISOString().slice(0,16):''));
     if(pid){const r2=await api('/blog/'+name+'/posts?id='+pid+'&npf=true&reblog_info=true');const P=r2&&(r2.response||r2)&&(r2.response||r2).posts&&(r2.response||r2).posts[0];
@@ -459,15 +459,16 @@ rvb.onclick=async()=>{const items=rvin.value.split(/[\s,;]+/).map(x=>x.trim().re
         out.push('COMENTARIOS Y REBLOGS DEL POST ('+nl.length+')\n'+(nl.join('\n')||'ninguno visible'));}
       else out.push('EL POST '+pid+': ✗ no lo puedo abrir ('+why(r2)+')');}}
   if(all&&pid){parts.push('Post '+name+'/'+pid+'\n\n'+out.join('\n\n----------\n\n'));continue;}
-  for(let off=0;off<1000;off+=50){const r=await api('/blog/'+name+'/posts?npf=true&reblog_info=true&limit=50&offset='+off);
-    if(!r||r.error){err=r;break;}const R=r.response||r;const ps=(R.posts||[]).filter(p=>/^\d+$/.test(String(p.id_string||p.idString||p.id||'')));if(!ps.length)break;
+  for(let off=0;off<5000;off+=50){const r=await api('/blog/'+name+'/posts?npf=true&reblog_info=true&limit=50&offset='+off);
+    if(!r||r.error){err=r;break;}const R=r.response||r;const ps=(R.posts||[]).filter(p=>/^\d+$/.test(String(p.id_string||p.idString||p.id||''))).filter(p=>{const i=String(p.id_string||p.idString||p.id);if(SEEN.has(i))return false;SEEN.add(i);return true;});if(!ps.length)break;
     for(const p of ps){n++;const t=rvtxt(p);const cats=[];
       if(SQ){if(SQ.test(t)||SQ.test((p.tags||[]).join(' ')))found.push(p);continue;}
       if(all){const isR=p.trail&&p.trail.length,ownC=(p.content||[]).length;if(isR){S.reb++;if(ownC)S.rebtxt++;const w=rvwho(p.trail[0]);S.src[w]=(S.src[w]||0)+1;}else S.orig++;
         const L=rvlinks(p);if(L.length){S.lkp++;S.lk+=L.length;L.forEach(u=>{const d=rvdom(u);S.dom[d]=(S.dom[d]||0)+1;});}
         const d=(p.date||'').slice(0,10);if(d){S.day[d]=(S.day[d]||0)+1;if(!S.last||d>S.last)S.last=d;if(!S.first||d<S.first)S.first=d;}
         (p.tags||[]).forEach(g=>{g=String(g).toLowerCase();S.tag[g]=(S.tag[g]||0)+1;});
-        if((!isR||ownC||RVN.test(t))&&flen<90000){const x='['+(p.date||'').slice(0,16)+'] '+rvurl(p,name)+' · '+rvkind(p)+' · notas '+(p.note_count||0)+'\n'+rvfull(p,name);full.push(x);flen+=x.length;}}
+        if((!isR||ownC||RVN.test(t))&&flen<90000){const x='['+(p.date||'').slice(0,16)+'] '+rvurl(p,name)+' · '+rvkind(p)+' · notas '+(p.note_count||0)+'\n'+rvfull(p,name);full.push(x);flen+=x.length;}
+        else if(isR&&!ownC&&(p.tags||[]).length&&tlen<45000){const x='['+(p.date||'').slice(0,16)+'] '+rvurl(p,name)+' · sobre un post de '+rvwho(p.trail[0])+'\n#'+p.tags.join(' #');tagreb.push(x);tlen+=x.length;}}
       for(const [k,re] of RVC){if(re.test(t))cats.push([k,rvsnip(t,re)]);}
       if(RVMIN.test(t)&&RVSEX.test(t))cats.push(['Menores y contenido sexual en el mismo post',rvsnip(t,RVMIN,1).concat(rvsnip(t,RVSEX,1))]);
       const nm=cats.map(c=>c[0]);if(onlyMe?!nm.includes('Te nombra'):!nm.some(x=>x!=='Te nombra'))continue;
@@ -476,11 +477,12 @@ rvb.onclick=async()=>{const items=rvin.value.split(/[\s,;]+/).map(x=>x.trim().re
     rvst.textContent=name+': leídos '+n+' posts, '+hits.length+' marcados…';await sleep(400);}
   if(err&&!n&&!out.length){parts.push('Blog '+name+': ✗ no puedo leerlo con tu sesión ('+why(err)+'). Si te tiene bloqueado, Tumblr no te lo enseña.');continue;}
   if(SQ&&n){const fl=[];let k=0;for(const p of found){k++;rvst.textContent=name+': leyendo comentarios '+k+'/'+found.length+'…';const id=String(p.id_string||p.idString||p.id);const nl=(p.note_count||0)>0&&k<=40?await rvnotes(name,id):[];
-      const m=(rvtxt(p).match(SQ)||[''])[0];fl.push('['+(p.date||'').slice(0,16)+'] '+rvurl(p,name)+' · '+rvkind(p)+' · notas '+(p.note_count||0)+' · palabra: '+m+'\n'+rvfull(p,name)+(nl.length?'\nCOMENTARIOS Y REBLOGS:\n'+nl.join('\n'):''));}
+      const m=(rvtxt(p).match(SQ)||[''])[0];fl.push('['+(p.date||'').slice(0,16)+'] '+rvurl(p,name)+' · '+rvkind(p)+' · notas '+(p.note_count||0)+' · palabra: '+m+((p.tags||[]).some(g=>SQ.test(g))?' · ESTÁ EN LOS TAGS':'')+'\n'+rvfull(p,name)+(nl.length?'\nCOMENTARIOS Y REBLOGS:\n'+nl.join('\n'):''));}
     parts.push('Blog '+name+': '+n+' posts leídos; '+found.length+' llevan alguna de estas palabras: '+terms.join(', ')+'\n\n'+fl.join('\n\n'));continue;}
   if(all&&n){const days=Object.values(S.day);const mx=Object.entries(S.day).sort((a,b)=>b[1]-a[1])[0]||['',0];
     out.push('NÚMEROS (de los '+n+' posts más recientes, del '+S.first+' al '+S.last+')\noriginales: '+S.orig+'\nreblogs: '+S.reb+' ('+Math.round(100*S.reb/n)+' %), de ellos con texto suyo: '+S.rebtxt+', reblogs pelados: '+(S.reb-S.rebtxt)+'\nde quién rebloguea más (autor original): '+rvtop(S.src,15)+'\nposts con enlaces: '+S.lkp+' ('+S.lk+' enlaces), a dónde: '+rvtop(S.dom,12)+'\ndías con posts: '+days.length+', día con más: '+mx[0]+' ('+mx[1]+'), días con 20 o más: '+days.filter(v=>v>=20).length+'\ntags que más usa: '+rvtop(S.tag,20));
-    out.push('TEXTO ENTERO (originales, reblogs con texto suyo y todo lo que te nombra'+(flen>=90000?'; cortado al llegar a 90.000 caracteres':'')+': '+full.length+')\n\n'+full.join('\n\n'));}
+    out.push('TEXTO ENTERO (originales, reblogs con texto suyo y todo lo que te nombra'+(flen>=90000?'; cortado al llegar a 90.000 caracteres':'')+': '+full.length+')\n\n'+full.join('\n\n'));
+    if(tagreb.length)out.push('LO QUE PONE EN LOS TAGS DE SUS REBLOGS SIN TEXTO ('+tagreb.length+(tlen>=45000?'; cortado al llegar a 45.000 caracteres':'')+')\n\n'+tagreb.join('\n\n'));}
   const sum=Object.entries(cnt).map(([k,v])=>'· '+k+': '+v).join('\n');
   parts.push('Blog '+name+': '+n+' posts leídos, '+hits.length+' marcados'+(onlyMe?' (solo los que me nombran)':'')+'.\n'+sum+(out.length?'\n\n'+out.join('\n\n----------\n\n'):'')+(hits.length?'\n\nMARCADOS\n'+hits.join('\n\n'):''));}
   rvout.value='Marcado no quiere decir denunciable: hay que mirarlo.\n\n'+parts.join('\n\n==========\n\n');rvout.style.display='block';rvc.style.display='block';rvst.textContent='Hecho ('+items.length+' blog'+(items.length>1?'s':'')+', '+rvout.value.length+' caracteres). Dale a Copiar y pégamelo en el chat.';rvb.disabled=false;};
