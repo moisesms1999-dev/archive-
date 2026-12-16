@@ -2,6 +2,33 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "infinite-chocoliptic-proship · \"B-But CHOCO! can you PROVE…\" (16 dic): erratas corregidas (coma, apóstrofo, coma doble, guiones)",
+   "blog": "infinite-chocoliptic-proship",
+   "id": "836116904161804289",
+   "edits": [
+    [
+     "Because some of you are brainless let me",
+     "Because some of you are brainless, let me"
+    ],
+    [
+     "this chomos coffin",
+     "this chomo's coffin"
+    ],
+    [
+     "until 2021,, you can",
+     "until 2021, you can"
+    ],
+    [
+     "make them a six year old when",
+     "make them a six-year-old when"
+    ],
+    [
+     "there are no six year olds in",
+     "there are no six-year-olds in"
+    ]
+   ]
+  },
+  {
    "label": "iinfinity-proshipper-choco · anon ask sobre el post de vickchaos (15 dic): guion corregido en la respuesta (\"lesser-known\")",
    "blog": "iinfinity-proshipper-choco",
    "id": "836081836320047104",
