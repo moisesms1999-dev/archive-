@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-do-you-genuinely-post-anything-other-16dec",
+  "label": "Choco: anon ask \"Do you genuinely post anything other than discourse and dram…\" (16 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-do-you-genuinely-post-anything-other-16dec/index.html"
+  ]
+ },
+ {
   "name": "choco-b-but-choco-can-you-prove-16dec",
   "label": "Choco: \"'B-But CHOCO! can you PROVE that this pedophile is an adult…\" (16 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
