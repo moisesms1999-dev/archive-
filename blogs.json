@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-reading-proship-froggo-bitching-at-antis-17dec",
+  "label": "victimagaimstabusersssssss: 17 dic, anon ask \"Reading Proship Froggo bitching at antis like them and Nier…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-reading-proship-froggo-bitching-at-antis-17dec/index.html"
+  ]
+ },
+ {
   "name": "choco-so-funny-how-people-who-always-16dec",
   "label": "Choco: anon ask \"So funny how people who always send anon hate try to pretend…\" (16 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2663,7 +2671,8 @@
     461,
     462,
     463,
-    466
+    466,
+    481
    ]
   },
   "strict": true,
