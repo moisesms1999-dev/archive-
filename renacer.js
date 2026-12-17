@@ -400,7 +400,45 @@ bP.onclick=async()=>{const blog=sel.value;const S=PROF&&PROF.sets[+psel.value];i
     pst.textContent='Perfil puesto en '+blog+'.';
   }catch(e){say('✗ '+String(e&&(e.message||e)));pst.textContent='Algo falló; mira el registro.';}
   bP.disabled=false;};
-pbox.append($('b',{textContent:'🪪 Perfil',style:'color:#ffb066'}),psel,phsel,$('div',{},lT,lB,lA,lH,lC,lP),pnote,bP,pst,plog);box.append(pbox);
+/* 🎲 Nombre nuevo: propone un nombre sin usar para el blog de Choco o el de victims y, si Tumblr deja, se lo pone al blog elegido arriba. */
+let NMREPO=null;const nmRepo=async()=>{if(NMREPO)return NMREPO;try{const j=await (await ffetch('nombres.json?'+Date.now())).json();NMREPO=(j&&j.usados)||[];}catch(e){NMREPO=[];}return NMREPO;};
+const nmUsed=()=>{const S=new Set();const add=n=>{n=String(n||'').toLowerCase().trim();if(n)S.add(n);};try{Object.values((LK&&LK.t)||{}).forEach(v=>add(v&&v.b));}catch(e){}try{Object.values(MYB||{}).forEach(add);}catch(e){}try{Object.values(MYREPO||{}).forEach(add);}catch(e){}try{Object.keys(LS.get('rnc_links',{})||{}).forEach(add);}catch(e){}try{[...sel.options].forEach(o=>add(o.value));}catch(e){}try{(LS.get('rnc_names_used',[])||[]).forEach(add);}catch(e){}(NMREPO||[]).forEach(add);return S;};
+const nmR=a=>a[Math.floor(Math.random()*a.length)];
+const nmDbl=(w,from)=>{const ix=[];for(let i=from||0;i<w.length;i++)if('aeiouy'.includes(w[i]))ix.push(i);if(!ix.length)return w;const i=nmR(ix);return w.slice(0,i)+w[i]+w.slice(i);};
+const nmChoco=()=>{const A0=nmR(['infinite','infinite','infinite','infinity','infinitely','infinito','infinitey']);const C0=nmR(['choco','choco','chocolipsis','chocoliptic','chocolipsiis']);const B0=/chocolip/.test(C0)?nmR(['proship','proship','proshipper','proshiip']):nmR(['proship','proshipper','proshiip','chocoliptic','chocolipsis']);
+  const A=Math.random()<0.45?nmDbl(A0,6):A0,B=Math.random()<0.5?nmDbl(B0,/^choco/.test(B0)?4:0):B0,C=Math.random()<0.4?nmDbl(C0,4):C0;const P=nmR([[A,B,C],[A,B,C],[A,C,B],[C,B,A]]);return P.join(Math.random()<0.85?'-':'');};
+const nmVict=()=>{let v=nmR(['victims','victims','victims','victim']),g=nmR(['against','against','against','vs','against-all']),a=nmR(['abusers','abusers','abusers','abuse']);
+  const M=[()=>{v=v.replace(/i(?=ms?$)/,'l');},()=>{v=v.replace('i','l');},()=>{a=a.replace('u','u'.repeat(2+Math.floor(Math.random()*3)));},()=>{if(/rs$/.test(a))a+='s'.repeat(1+Math.floor(Math.random()*5));else a+='e';},()=>{g=g.replace('ai','aii');},()=>{g=g.replace('ain','aln');},()=>{a=a.replace(/e(?=rs)/,'ee');}];
+  const n=1+(Math.random()<0.4?1:0);const pick=[];while(pick.length<n){const f=nmR(M);if(!pick.includes(f))pick.push(f);}pick.forEach(f=>f());const sep=Math.random()<0.7?'':'-';if(!sep)g=g.replace(/-/g,'');return [v,g,a].join(sep);};
+const nmOk=(n,role)=>n.length<=32&&/^[a-z0-9]([a-z0-9-]*[a-z0-9])?$/.test(n)&&!/--/.test(n)&&roleOf(n)===role&&(role!=='choco'||(/infinit/.test(n)&&/choco/.test(n)));
+const nmOut=$('input',{readOnly:true,style:selst+';font-family:monospace;font-size:16px'});
+const nmB2=$('button',{textContent:'📋 Copiar este nombre',style:bstyle}),nmB1=$('button',{textContent:'🎲 Dame otro nombre',style:bstyle}),nmB3=$('button',{textContent:'✏️ Ponerle este nombre al blog de arriba',style:bstyle});
+const nmLk=$('a',{textContent:'⚙️ Abrir los ajustes de este blog para pegarlo',target:'_blank',rel:'noopener',style:'display:none;margin-top:6px;color:#ffb066;font-weight:700'});
+const nmSt=$('div',{style:'font-size:12px;color:#a58a6a;margin-top:4px;min-height:1.2em'});
+const nmRow=$('div',{style:'display:none;margin-top:8px;padding-top:6px;border-top:1px solid #5a3a1e'},$('div',{textContent:'🎲 Nombre nuevo para el blog',style:'color:#ffb066;font-weight:700;font-size:14px'}),nmOut,nmB2,nmB1,nmB3,nmLk,nmSt);
+const nmRoleNow=()=>{const S=PROF&&PROF.sets[+psel.value];return S&&(S.id==='choco'||S.id==='victims')?S.id:null;};
+const nmMark=n=>{try{const U=LS.get('rnc_names_used',[])||[];if(n&&!U.includes(n)){U.push(n);LS.set('rnc_names_used',U.slice(-300));}}catch(e){}};
+let nmBusy=false,nmRoleLast=null;
+const nmNew=async()=>{const role=nmRoleNow();nmRow.style.display=role?'block':'none';if(!role||nmBusy)return;nmBusy=true;nmLk.style.display='none';nmSt.textContent='Buscando un nombre sin usar…';
+  try{await links();await nmRepo();const U=nmUsed();let got=null,asked=0;for(let k=0;k<600&&!got&&asked<8;k++){const n=(role==='choco'?nmChoco():nmVict()).toLowerCase();if(U.has(n)||!nmOk(n,role))continue;asked++;let taken=false;try{const r=await api('/blog/'+n+'/info',{},15000);const B=r&&(r.response||r);if(B&&B.blog&&B.blog.name)taken=true;}catch(e){}if(taken){U.add(n);nmMark(n);continue;}got=n;}
+    nmOut.value=got||'';nmSt.textContent=got?'Sin usar en tus blogs y libre ahora mismo. Tumblr tiene la última palabra al guardarlo.':'No he encontrado ninguno libre: dale a «Dame otro nombre».';}
+  catch(e){nmSt.textContent='No pude generar el nombre: '+String(e&&(e.message||e));}nmBusy=false;};
+const nmSync=()=>{const r=nmRoleNow();nmRow.style.display=r?'block':'none';if(r&&r!==nmRoleLast){nmRoleLast=r;nmNew();}};
+nmB1.onclick=()=>{nmNew();};
+nmB2.onclick=async()=>{const n=nmOut.value;if(!n)return;const ok=await copy(n);nmMark(n);nmSt.textContent=ok?'✓ Copiado: '+n:'No pude copiarlo; mantén pulsado el nombre y cópialo.';};
+nmB3.onclick=async()=>{const old=String(sel.value||''),nw=String(nmOut.value||'');if(!old||!nw){nmSt.textContent='Elige el blog arriba y espera a que salga un nombre.';return;}if(old.toLowerCase()===nw){nmSt.textContent='Ese blog ya se llama así.';return;}nmB3.disabled=true;nmLk.style.display='none';nmSt.textContent='Probando a cambiar '+old+' → '+nw+'…';let ok=false,r=null;
+  try{let uuid=null;try{const i0=await api('/blog/'+old+'/info');const B0=i0&&(i0.response||i0);uuid=B0&&B0.blog&&B0.blog.uuid;}catch(e){}
+    r=await api('/blog/'+old+'/settings',{method:'POST',body:{name:nw}});await new Promise(z=>setTimeout(z,3000));
+    const i1=await api('/blog/'+nw+'/info');const B1=i1&&(i1.response||i1);if(uuid&&B1&&B1.blog&&String(B1.blog.name||'').toLowerCase()===nw&&B1.blog.uuid===uuid)ok=true;}catch(e){r={error:String(e&&(e.message||e))};}
+  if(ok){nmMark(old);nmMark(nw);
+    try{const L=LS.get('rnc_links',{})||{};if(L[old]&&!L[nw]){L[nw]=JSON.parse(JSON.stringify(L[old]).split('tumblr.com/'+old+'/').join('tumblr.com/'+nw+'/'));delete L[old];LS.set('rnc_links',L);}}catch(e){}
+    try{const b=(blogs||[]).find(x=>String(x.name||'').toLowerCase()===old.toLowerCase());if(b)b.name=nw;}catch(e){}
+    try{const o=[...sel.options].find(o=>o.value===old);if(o){o.textContent=String(o.textContent).split(old).join(nw);o.value=nw;}sel.value=nw;try{myCalc();}catch(e){}sel.dispatchEvent(new Event('change'));}catch(e){}
+    nmSt.textContent='✓ El blog ahora se llama '+nw+'.';}
+  else{const c=await copy(nw);nmMark(nw);nmLk.href='https://www.tumblr.com/settings/blog/'+old;nmLk.style.display='block';nmSt.textContent='Tumblr no dejó cambiarlo desde aquí'+(r&&(r.error||r.errors)?' ('+String(why(r)).trim()+')':'')+'. '+(c?'El nombre ya está copiado: ':'Copia el nombre y ')+'pégalo en los ajustes del blog.';}
+  nmB3.disabled=false;};
+prof().then(()=>{setTimeout(nmSync,60);});sel.addEventListener('change',()=>setTimeout(nmSync,40));psel.addEventListener('change',()=>setTimeout(nmSync,0));
+pbox.append($('b',{textContent:'🪪 Perfil',style:'color:#ffb066'}),psel,nmRow,phsel,$('div',{},lT,lB,lA,lH,lC,lP),pnote,bP,pst,plog);box.append(pbox);
 /* Revisar un blog: con tu sesión lee los posts de un blog y saca los que pueden ir contra las normas de Tumblr (o solo los que te nombran), para revisarlos antes de denunciar */
 const rvbox=$('div',{style:'background:#2a1a0e;border:1px solid #5a3a1e;border-radius:12px;padding:10px;margin:0 0 12px'});
 const rvin=$('input',{value:'proship-froggo',placeholder:'nombre del blog o enlace de un post',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
@@ -976,7 +1014,7 @@ async function publishOne(...A){const gap=!!(A[4]&&GAPK.has(A[4]));if(gap&&(NODA
 const REPO=/moisesms1999-dev/i;let NOFULLSAID=false;
 async function goneQ(blog,id){const g=await api('/blog/'+blog+'/posts/'+id+'?npf=true',{},20000);const G=g&&(g.response||g);if(g&&!g.error&&G&&(G.content||G.id_string||G.idString||G.id||(G.posts&&G.posts.length)))return 0;if(g&&g.error&&/404|not found|no such|no encontr/i.test(why(g)+' '+String(g.error)))return 1;return -1;}
 function knownIds(blog,key){const out=[];const T=(LK&&LK.t)||{};const M=(LS.get('rnc_links',{})[blog])||{};(((LK&&LK.k)||{})[key]||[]).forEach(id0=>{const id=String(id0);if(T[id]&&T[id].b===blog&&!out.includes(id))out.push(id);const m=String(M[id]||'').match(/\/(\d{15,})(?:[\/?#]|$)/);if(m&&!out.includes(m[1]))out.push(m[1]);});return out;}
-function roleOf(n){n=String(n||'').toLowerCase();if(!n)return null;if(/chomorphine/.test(n))return 'chomorphine';if(/victim/.test(n))return 'victims';if(/psychlcreaper|isuggestkilling/.test(n))return 'espejo';if(/choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco/.test(n)&&!/clown|anti/.test(n))return 'choco';return null;}
+function roleOf(n){n=String(n||'').toLowerCase();if(!n)return null;if(/chomorphine/.test(n))return 'chomorphine';if(/victim|v[il1]ct[il1]m/.test(n))return 'victims';if(/psychlcreaper|isuggestkilling/.test(n))return 'espejo';if(/choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco/.test(n)&&!/clown|anti/.test(n))return 'choco';return null;}
 function roleT(t){t=String(t||'');if(/syskid/i.test(t))return 'choco';if(/grooming\s+ri\w*|against\s+a\s+grooming|against\s+(choco.?s\s+)?abusers/i.test(t))return 'victims';return null;}
 function roleB(n){const r=roleOf(n);if(r)return r;const b=(blogs||[]).find(x=>String(x.name||'').toLowerCase()===String(n||'').toLowerCase());return b?roleT(b.title):null;}
 function myCalc(){const own=blogs.map(b=>String(b.name||'').toLowerCase());const mem=LS.get('rnc_my',{})||{};let ch=false;const out={};new Set(['choco','victims','chomorphine','espejo'].concat(Object.keys(MYREPO||{}),Object.keys(mem))).forEach(r=>{const om0=own.filter(n=>roleB(n)===r);const omT=om0.filter(n=>{const b=blogs.find(x=>String(x.name||'').toLowerCase()===n);return b&&roleT(b.title)===r;});const om=om0.length>1&&omT.length===1?omT:om0;if(om.length===1&&mem[r]!==om[0]&&!(mem[r]&&own.includes(String(mem[r]).toLowerCase())&&roleOf(mem[r])===null)){mem[r]=om[0];ch=true;}
