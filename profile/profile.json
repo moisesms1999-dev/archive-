@@ -116,7 +116,19 @@
     "show_description": true,
     "avatar_shape": "circle"
    },
-   "pinned": null,
+   "pinned": {
+    "id": "834833419947114496",
+    "page": "choco-export-27oct-plus/index.html",
+    "i": 357,
+    "whole": "victims-against-abusers-entero",
+    "alt": [
+     {
+      "id": "836225135243624448",
+      "key": "victimsagainstabusers-the-bigger-person-1dec/index.html#0"
+     }
+    ],
+    "about": "El pinned de victims desde el 17 dic 2026: el ask anónimo «THE BIGGER PERSON! THEM!…» sobre proship-froggo, en su versión larga"
+   },
    "settings": {
     "ask_enabled": true,
     "ask_allow_anonymous": true,
