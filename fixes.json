@@ -2,6 +2,41 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "chocolipsis-proship-infinity · anon ask sobre el post de vickchaos, versión del 17 dic: \"6-year-old\", \"have led a very\", \"DPC\", \"operates in Ireland\", \"one-on-one\", \"committed\"",
+   "blog": "chocolipsis-proship-infinity",
+   "id": "836217037645905920",
+   "edits": [
+    [
+     "no 6 year old exists",
+     "no 6-year-old exists"
+    ],
+    [
+     "have lead a very. \"I'm",
+     "have led a very \"I'm"
+    ],
+    [
+     "escalated it to the DCP",
+     "escalated it to the DPC"
+    ],
+    [
+     "Tumblr operates on Ireland",
+     "Tumblr operates in Ireland"
+    ],
+    [
+     "in one on one interactions",
+     "in one-on-one interactions"
+    ],
+    [
+     "have commited",
+     "have committed"
+    ],
+    [
+     "the lesser known definition",
+     "the lesser-known definition"
+    ]
+   ]
+  },
+  {
    "label": "infinite-chocoliptic-proship · \"B-But CHOCO! can you PROVE…\" (16 dic): erratas corregidas (coma, apóstrofo, coma doble, guiones)",
    "blog": "infinite-chocoliptic-proship",
    "id": "836116904161804289",
