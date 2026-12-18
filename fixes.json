@@ -2,6 +2,17 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "infinito-chocoo-chocoliptic · anon ask \"BRO ACTUALLY DID IT AND BANNED…\" (18 dic): \"solicit\"",
+   "blog": "infinito-chocoo-chocoliptic",
+   "id": "836350843070595072",
+   "edits": [
+    [
+     "to solicite children",
+     "to solicit children"
+    ]
+   ]
+  },
+  {
    "label": "infinity-chocolipsis-proship · anon ask sobre el post de vickchaos, versión del 17 dic por la noche: \"Everyone hates you\", coma tras \"Nazi\", \"keep shattering\", punto final",
    "blog": "infinity-chocolipsis-proship",
    "id": "836279084855312384",

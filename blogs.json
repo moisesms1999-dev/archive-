@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-bro-actually-did-it-and-banned-18dec",
+  "label": "Choco: anon ask \"BRO ACTUALLY DID IT AND BANNED the buttcrs vickchaos PEDO LE…\" (18 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-bro-actually-did-it-and-banned-18dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-reading-proship-froggo-bitching-at-antis-17dec",
   "label": "victimagaimstabusersssssss: 17 dic, anon ask \"Reading Proship Froggo bitching at antis like them and Nier…\"",
   "match": "victim",
