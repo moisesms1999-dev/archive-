@@ -13,7 +13,8 @@
  },
  "isuggestkillingpedophiles": {
   "st": "down",
-  "t": 1796293821
+  "t": 1796293821,
+  "unk": 1
  },
  "_avisados": [
   "834878971325956096",
@@ -128,7 +129,8 @@
  },
  "chomorphine-rlp": {
   "st": "down",
-  "t": 1796764209
+  "t": 1796764209,
+  "unk": 1
  },
  "infinite-shippity-choco": {
   "st": "down",
@@ -233,5 +235,13 @@
  "vlctimagainstabusers": {
   "st": "down",
   "t": 1797682352
+ },
+ "infinityy-proshiip-chocolipsis": {
+  "st": "up",
+  "t": 1797768738
+ },
+ "vlctims-against-abuseers": {
+  "st": "up",
+  "t": 1797768748
  }
 }
