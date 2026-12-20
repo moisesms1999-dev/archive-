@@ -1,5 +1,61 @@
 [
  {
+  "name": "choco-the-amount-of-cope-and-role-20dec",
+  "label": "Choco: \"I have a long, long, loooong history of calling them out for…\" (20 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-the-amount-of-cope-and-role-20dec/index.html"
+  ]
+ },
+ {
+  "name": "choco-keep-lying-because-i-called-you-20dec",
+  "label": "Choco: \"Pmo because who does a radqueer who straight up lied in fron…\" (20 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-keep-lying-because-i-called-you-20dec/index.html"
+  ]
+ },
+ {
+  "name": "choco-im-gonna-be-clear-hikikofreak-isnt-20dec",
+  "label": "Choco: \"They don't get if I wanted the popularity I wouldn't call th…\" (20 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-im-gonna-be-clear-hikikofreak-isnt-20dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-the-amount-of-cope-and-role-20dec",
+  "label": "vlctims-against-abuseers: 20 dic, infinityy-proshiip-chocolipsis's ask \"The amount of cope and role reversal in the comments is maki…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-the-amount-of-cope-and-role-20dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-keep-lying-because-i-called-you-20dec",
+  "label": "vlctims-against-abuseers: 20 dic, infinityy-proshiip-chocolipsis's ask \"Keep lying because I called you out, I'm sure that'll make y…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-keep-lying-because-i-called-you-20dec/index.html"
+  ]
+ },
+ {
+  "name": "choco-hikikofreak-b-but-choco-should-post-20dec",
+  "label": "Choco: anon ask \"hikikofreak: B-but Choco should post proof of important thin…\" (20 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-hikikofreak-b-but-choco-should-post-20dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-im-gonna-be-clear-hikikofreak-isnt-20dec",
+  "label": "vlctims-against-abuseers: 20 dic, infinityy-proshiip-chocolipsis's ask \"I'm gonna be clear. hikikofreak isn't just a bad person beca…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-im-gonna-be-clear-hikikofreak-isnt-20dec/index.html"
+  ]
+ },
+ {
   "name": "choco-its-genuinely-so-funny-watching-buttcrs-18dec",
   "label": "Choco: anon ask \"It's genuinely so funny watching buttcrs get termed and come…\" (18 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2688,7 +2744,10 @@
     462,
     463,
     466,
-    481
+    481,
+    484,
+    486,
+    487
    ]
   },
   "strict": true,
@@ -2707,7 +2766,10 @@
     428,
     459,
     463,
-    466
+    466,
+    484,
+    486,
+    487
    ]
   }
  },
