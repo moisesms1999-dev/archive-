@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-people-dont-have-to-do-anything-20dec",
+  "label": "vlctims-against-abuseers: 20 dic, infinityy-proshiip-chocolipsis's ask \"Extremely bold and presumptuous of you to act like we are no…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-people-dont-have-to-do-anything-20dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-this-troll-was-particularly-disgusting-so-20dec",
   "label": "vlctims-against-abuseers: 20 dic, infinityy-proshiip-chocolipsis's ask \"This troll was particularly disgusting so I wanted to proper…\"",
   "match": "victim",
@@ -2782,7 +2790,8 @@
     487,
     492,
     493,
-    494
+    494,
+    495
    ]
   },
   "strict": true,
@@ -2807,7 +2816,8 @@
     487,
     492,
     493,
-    494
+    494,
+    495
    ]
   }
  },

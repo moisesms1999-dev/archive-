@@ -2,6 +2,17 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "vlctims-against-abuseers · \"Radqueers at the scene of crime…\" (20 dic): erratas",
+   "blog": "vlctims-against-abuseers",
+   "id": "836553071625633792",
+   "edits": [
+    [
+     "at the scene of crime as usual",
+     "at the scene of the crime as usual"
+    ]
+   ]
+  },
+  {
    "label": "vlctims-against-abuseers · 812672 (20 dic): erratas",
    "blog": "vlctims-against-abuseers",
    "id": "836523855286812672",
