@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-dude-how-are-you-still-persevering-20dec",
+  "label": "Choco: anon ask \"Dude how are you still persevering 😭 I could never.\" (20 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-dude-how-are-you-still-persevering-20dec/index.html"
+  ]
+ },
+ {
   "name": "choco-the-amount-of-cope-and-role-20dec",
   "label": "Choco: \"I have a long, long, loooong history of calling them out for…\" (20 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",

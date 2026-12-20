@@ -2,6 +2,56 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "infinityy-proshiip-chocolipsis · \"Dude how are you still persevering…\" (20 dic): erratas",
+   "blog": "infinityy-proshiip-chocolipsis",
+   "id": "836515486421467136",
+   "edits": [
+    [
+     "Nothing they in the cult says or does",
+     "Nothing they in the cult say or do"
+    ]
+   ]
+  },
+  {
+   "label": "infinityy-proshiip-chocolipsis · \"hikikofreak: B-but Choco should post proof…\" (20 dic): erratas",
+   "blog": "infinityy-proshiip-chocolipsis",
+   "id": "836502571783012352",
+   "edits": [
+    [
+     "get a reaction out me and",
+     "get a reaction out of me and"
+    ],
+    [
+     "the outrage pert of my statement",
+     "the outrage part of my statement"
+    ],
+    [
+     "your irremisible actions",
+     "your irremissible actions"
+    ],
+    [
+     "the work i have spent years",
+     "the work I have spent years"
+    ],
+    [
+     "In either case It was cathartic",
+     "In either case it was cathartic"
+    ],
+    [
+     "on the internet ever again..",
+     "on the internet ever again."
+    ],
+    [
+     "real quick I'm real life you do this",
+     "real quick, in real life you do this"
+    ],
+    [
+     "already has any you go back",
+     "already has any of you go back"
+    ]
+   ]
+  },
+  {
    "label": "infinityy-proshiip-chocolipsis · \"I have a long, long, loooong history of calling …\" (20 dic): erratas",
    "blog": "infinityy-proshiip-chocolipsis",
    "id": "836513984176848896",
@@ -43,37 +93,6 @@
     [
      "MIrmo situation,  Nathan situation",
      "Mirmo situation, Nathan situation"
-    ]
-   ]
-  },
-  {
-   "label": "infinityy-proshiip-chocolipsis · \"hikikofreak: B-but Choco should post proof of im…\" (20 dic): erratas",
-   "blog": "infinityy-proshiip-chocolipsis",
-   "id": "836502571783012352",
-   "edits": [
-    [
-     "get a reaction out me and",
-     "get a reaction out of me and"
-    ],
-    [
-     "the outrage pert of my statement",
-     "the outrage part of my statement"
-    ],
-    [
-     "your irremisible actions",
-     "your irremissible actions"
-    ],
-    [
-     "the work i have spent years",
-     "the work I have spent years"
-    ],
-    [
-     "In either case It was cathartic",
-     "In either case it was cathartic"
-    ],
-    [
-     "on the internet ever again..",
-     "on the internet ever again."
     ]
    ]
   },
