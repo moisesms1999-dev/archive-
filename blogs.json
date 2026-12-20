@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-choco-situation-has-been-a-2-20dec",
+  "label": "Choco: anon ask \"Choco situation has been a 2 year long thing but like, ik so…\" (20 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-choco-situation-has-been-a-2-20dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-httpswwwtumblrcomhikikofreak8364846783567790-20dec",
   "label": "vlctims-against-abuseers: 20 dic, anon ask \"https://www.tumblr.com/hikikofreak/836484678356779008?source…\"",
   "match": "victim",
