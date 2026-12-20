@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-this-troll-was-particularly-disgusting-so-20dec",
+  "label": "vlctims-against-abuseers: 20 dic, infinityy-proshiip-chocolipsis's ask \"This troll was particularly disgusting so I wanted to proper…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-this-troll-was-particularly-disgusting-so-20dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-and-thats-a-wrap-for-today-20dec",
   "label": "vlctims-against-abuseers: 20 dic, infinityy-proshiip-chocolipsis's ask \"And that's a wrap for today!\"",
   "match": "victim",
@@ -2773,7 +2781,8 @@
     486,
     487,
     492,
-    493
+    493,
+    494
    ]
   },
   "strict": true,
@@ -2797,7 +2806,8 @@
     486,
     487,
     492,
-    493
+    493,
+    494
    ]
   }
  },
