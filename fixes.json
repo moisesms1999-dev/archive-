@@ -2,6 +2,17 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "vlctims-against-abuseers · 812672 (20 dic): erratas",
+   "blog": "vlctims-against-abuseers",
+   "id": "836523855286812672",
+   "edits": [
+    [
+     "you've right to gatekeep",
+     "you're right to gatekeep"
+    ]
+   ]
+  },
+  {
    "label": "infinityy-proshiip-chocolipsis · \"Dude how are you still persevering…\" (20 dic): erratas",
    "blog": "infinityy-proshiip-chocolipsis",
    "id": "836515486421467136",

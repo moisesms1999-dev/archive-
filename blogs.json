@@ -1,5 +1,21 @@
 [
  {
+  "name": "victimsagainstabusers-and-thats-a-wrap-for-today-20dec",
+  "label": "vlctims-against-abuseers: 20 dic, infinityy-proshiip-chocolipsis's ask \"And that's a wrap for today!\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-and-thats-a-wrap-for-today-20dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-m-wanted-to-have-a-word-20dec",
+  "label": "vlctims-against-abuseers: 20 dic, infinityy-proshiip-chocolipsis's ask \"M wanted to have a word and got tired of people's bullshit e…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-m-wanted-to-have-a-word-20dec/index.html"
+  ]
+ },
+ {
   "name": "choco-dude-how-are-you-still-persevering-20dec",
   "label": "Choco: anon ask \"Dude how are you still persevering 😭 I could never.\" (20 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2755,7 +2771,9 @@
     481,
     484,
     486,
-    487
+    487,
+    492,
+    493
    ]
   },
   "strict": true,
@@ -2777,7 +2795,9 @@
     466,
     484,
     486,
-    487
+    487,
+    492,
+    493
    ]
   }
  },
