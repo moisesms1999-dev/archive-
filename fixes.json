@@ -2,25 +2,6 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "vlctims-against-abuseers · \"Time to call them out again…\" (21 dic): erratas del trozo nuevo (\"selective amnesia\", \"shown\", \"users\")",
-   "blog": "vlctims-against-abuseers",
-   "id": "836651047915274240",
-   "edits": [
-    [
-     "having selectiva amnèsia and forgetting",
-     "having selective amnesia and forgetting"
-    ],
-    [
-     "someone who has always showed evidence",
-     "someone who has always shown evidence"
-    ],
-    [
-     "some of the user's already banned for hate speech, i won't go over",
-     "some of the users already banned for hate speech, I won't go over"
-    ]
-   ]
-  },
-  {
    "label": "infinityy-proshiip-chocolipsis · 📌 fijado: añadir arriba, en rojo, la línea con el enlace a la bio (las reglas y la lista)",
    "blog": "infinityy-proshiip-chocolipsis",
    "id": "836440708735025152",
