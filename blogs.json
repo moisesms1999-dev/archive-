@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-what-do-you-know-about-the-21dec",
+  "label": "Choco: anon ask \"what do you know about the permamonkia/Jay stuff im compilin…\" (21 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-what-do-you-know-about-the-21dec/index.html"
+  ]
+ },
+ {
   "name": "choco-buttcrs-you-sick-freak-you-know-20dec",
   "label": "Choco: anon ask \"buttcrs you sick freak you know what you are. You deleted yo…\" (20 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
