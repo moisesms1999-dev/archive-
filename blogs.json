@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-i-still-find-it-baffling-chloroporn-21dec",
+  "label": "vlctims-against-abuseers: 21 dic, infinityy-proshiip-chocolipsis's ask \"I still find it baffling Chloroporn who started trying to in…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-i-still-find-it-baffling-chloroporn-21dec/index.html"
+  ]
+ },
+ {
   "name": "choco-the-order-of-events-21dec",
   "label": "Choco: M, \"The order of events\", cronología (21 dic) · NUEVO, sin publicar",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2832,7 +2840,8 @@
     493,
     494,
     495,
-    496
+    496,
+    500
    ]
   },
   "strict": true,
@@ -2858,7 +2867,8 @@
     492,
     493,
     494,
-    495
+    495,
+    500
    ]
   }
  },
