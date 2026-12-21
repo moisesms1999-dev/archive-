@@ -2,6 +2,41 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "vlctims-against-abuseers · \"Time to call them out again…\" (21 dic): erratas y la frase de \"the derivative\"",
+   "blog": "vlctims-against-abuseers",
+   "id": "836651047915274240",
+   "edits": [
+    [
+     "Mayday and Geavekandy",
+     "Mayday and Gravekandy"
+    ],
+    [
+     "dropped off your sospbox",
+     "dropped off your soapbox"
+    ],
+    [
+     "do you have no shame?how many",
+     "do you have no shame? How many"
+    ],
+    [
+     "you out yourselves into these situations",
+     "you put yourselves into these situations"
+    ],
+    [
+     "everybody whose ever provoked them",
+     "everybody who's ever provoked them"
+    ],
+    [
+     "secondary victimization is a widely documented phenomena,",
+     "Secondary victimization is a widely documented phenomenon,"
+    ],
+    [
+     "common knowledge but the derivative because \"Choco is the dangerous one actually!\" nobody has ever made a credible claim if Choco being one",
+     "common knowledge, and the derivative is \"Choco is the dangerous predatory one, actually!\", nobody has ever made a credible claim of Choco being one"
+    ]
+   ]
+  },
+  {
    "label": "infinityy-proshiip-chocolipsis · 📌 fijado: añadir arriba, en rojo, la línea con el enlace a la bio (las reglas y la lista)",
    "blog": "infinityy-proshiip-chocolipsis",
    "id": "836440708735025152",
