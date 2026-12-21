@@ -2,6 +2,36 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "📌 Cadena del fijado: colgarla otra vez de su sitio, con la bio en rojo dentro, sin republicar nada (mismas notas y misma fecha)",
+   "blog": "infinityy-proshiip-chocolipsis",
+   "id": "836440708735025152",
+   "reparent": {
+    "must": "836440665174016000",
+    "steps": [
+     {
+      "name": "Dovelytea 2/3 (los vídeos)",
+      "id": "836440673776451584",
+      "parent": "836440671685672960"
+     },
+     {
+      "name": "Dovelytea 3/3 (el masterpost)",
+      "id": "836440681196158976",
+      "parent": "836440673776451584"
+     },
+     {
+      "name": "«Everyone I called out…»",
+      "id": "836440683248222208",
+      "parent": "836440681196158976"
+     },
+     {
+      "name": "El fijado (el post a mister-morbid)",
+      "id": "836440708735025152",
+      "parent": "836440683248222208"
+     }
+    ]
+   }
+  },
+  {
    "label": "infinityy-proshiip-chocolipsis · anon \"what do you know about the permamonkia/Jay stuff\" (21 dic): errata",
    "blog": "infinityy-proshiip-chocolipsis",
    "id": "836568130302214144",
