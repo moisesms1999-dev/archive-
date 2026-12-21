@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-the-order-of-events-21dec",
+  "label": "Choco: M, \"The order of events\", cronología (21 dic) · NUEVO, sin publicar",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-the-order-of-events-21dec/index.html"
+  ]
+ },
+ {
   "name": "choco-what-do-you-know-about-the-21dec",
   "label": "Choco: anon ask \"what do you know about the permamonkia/Jay stuff im compilin…\" (21 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
