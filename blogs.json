@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-buttcrs-you-sick-freak-you-know-20dec",
+  "label": "Choco: anon ask \"buttcrs you sick freak you know what you are. You deleted yo…\" (20 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-buttcrs-you-sick-freak-you-know-20dec/index.html"
+  ]
+ },
+ {
   "name": "choco-choco-situation-has-been-a-2-20dec",
   "label": "Choco: anon ask \"Choco situation has been a 2 year long thing but like, ik so…\" (20 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
