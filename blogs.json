@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-i-find-it-rather-silly-how-22dec",
+  "label": "vlctims-against-abuseers: 22 dic, anon ask \"I find it rather silly how slashmoth thinks it can just, lie…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-i-find-it-rather-silly-how-22dec/index.html"
+  ]
+ },
+ {
   "name": "choco-proship-communitys-isff-and-lilly-orchards-22dec",
   "label": "Choco: \"Proship community's ISFF and Lilly Orchards hybrid Gravepste…\" (22 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2875,7 +2883,8 @@
     496,
     500,
     501,
-    502
+    502,
+    505
    ]
   },
   "strict": true,
