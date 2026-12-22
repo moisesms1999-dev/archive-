@@ -2,6 +2,29 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "infinityy-proshiip-chocolipsis · reblog \"This is done to teach people there is a person behind the screen…\" (22 dic): erratas (\"consequences\", \"reasons\", \"who's\", \"pertains\")",
+   "blog": "infinityy-proshiip-chocolipsis",
+   "id": "836662712705646593",
+   "edits": [
+    [
+     "you don't feel there are consequènces because",
+     "you don't feel there are consequences because"
+    ],
+    [
+     "three ressons.",
+     "three reasons."
+    ],
+    [
+     "someone whose already laughing at you",
+     "someone who's already laughing at you"
+    ],
+    [
+     "lolcows or horrorcows pertain to the people",
+     "lolcows or horrorcows pertains to the people"
+    ]
+   ]
+  },
+  {
    "label": "vlctims-against-abuseers · anon \"I find it rather silly how slashmoth thinks it can just, lie?\" (22 dic): \"neither one is ever decided\"",
    "blog": "vlctims-against-abuseers",
    "id": "836660701167747072",
