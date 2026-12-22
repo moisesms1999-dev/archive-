@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-please-never-stop-doing-what-you-22dec",
+  "label": "Choco: anon ask \"Please never stop doing what you do, I have been a fan of yo…\" (22 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-please-never-stop-doing-what-you-22dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-antichocos-are-the-reason-proshippers-get-22dec",
   "label": "vlctims-against-abuseers: 22 dic, anon ask \"Antichocos are the reason Proshippers get a bad name, they j…\"",
   "match": "victim",
