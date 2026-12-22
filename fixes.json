@@ -2,6 +2,29 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "infinityy-proshiip-chocolipsis · \"Proship community's ISFF and Lilly Orchards hybrid…\" (22 dic): erratas (\"epileptics\", \"emergencies\", \"multiple\", \"he promises\")",
+   "blog": "infinityy-proshiip-chocolipsis",
+   "id": "836658056926461952",
+   "edits": [
+    [
+     "strobe to epilèptics sending",
+     "strobe to epileptics sending"
+    ],
+    [
+     "causing medical emergències while  following",
+     "causing medical emergencies while following"
+    ],
+    [
+     "banned his account múltiple times",
+     "banned his account multiple times"
+    ],
+    [
+     "looped on repeat be promises everybody",
+     "looped on repeat, he promises everybody"
+    ]
+   ]
+  },
+  {
    "label": "infinityy-proshiip-chocolipsis · 📌 fijado: añadir arriba, en rojo, la línea con el enlace a la bio (las reglas y la lista)",
    "blog": "infinityy-proshiip-chocolipsis",
    "id": "836440708735025152",
