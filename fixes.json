@@ -2,13 +2,17 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "infinityy-proshiip-chocolipsis · anon \"Please never stop doing what you do…\" (22 dic): \"when they try to\"",
+   "label": "infinityy-proshiip-chocolipsis · anon \"Please never stop doing what you do…\" (22 dic): \"when they try to do so\"",
    "blog": "infinityy-proshiip-chocolipsis",
    "id": "836712207620423680",
    "edits": [
     [
-     "they better pray to a God of their choosing when they try so.",
-     "they better pray to a God of their choosing when they try to."
+     "when they try so.",
+     "when they try to do so."
+    ],
+    [
+     "when they try to.",
+     "when they try to do so."
     ]
    ]
   },
