@@ -2,17 +2,6 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "infinityy-proshiip-chocolipsis · reblog \"This is done to teach people there is a person behind the screen…\" (22 dic): errata (\"it ends with people regretting\")",
-   "blog": "infinityy-proshiip-chocolipsis",
-   "id": "836662712705646593",
-   "edits": [
-    [
-     "without exception, in ends with people regret trying to cross me",
-     "without exception, it ends with people regretting trying to cross me"
-    ]
-   ]
-  },
-  {
    "label": "infinityy-proshiip-chocolipsis · \"Proship community's ISFF and Lilly Orchards hybrid…\" (22 dic): erratas (\"epileptics\", \"emergencies\", \"multiple\", \"it's\")",
    "blog": "infinityy-proshiip-chocolipsis",
    "id": "836658056926461952",
@@ -7136,6 +7125,17 @@
     [
      "anonymous messages of Microblogging platform Tumblr",
      "anonymous messages on the microblogging platform Tumblr"
+    ]
+   ]
+  },
+  {
+   "label": "infinityy-proshiip-chocolipsis · reblog \"This is done to teach people there is a person behind the screen…\" (22 dic): errata (\"baiting\")",
+   "blog": "infinityy-proshiip-chocolipsis",
+   "id": "836662712705646593",
+   "edits": [
+    [
+     "you're not bating anybody",
+     "you're not baiting anybody"
     ]
    ]
   }
