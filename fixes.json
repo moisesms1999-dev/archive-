@@ -2,25 +2,6 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "vlctims-against-abuseers · anon \"I find it rather silly how slashmoth thinks it can just, lie?\" (22 dic): erratas (\"Choco's\", \"conflating\", \"if you can\")",
-   "blog": "vlctims-against-abuseers",
-   "id": "836660701167747072",
-   "edits": [
-    [
-     "make Chocos claims look false",
-     "make Choco's claims look false"
-    ],
-    [
-     "confliating the times",
-     "conflating the times"
-    ],
-    [
-     "that's your problem, it you can source it",
-     "that's your problem, if you can source it"
-    ]
-   ]
-  },
-  {
    "label": "infinityy-proshiip-chocolipsis · \"Proship community's ISFF and Lilly Orchards hybrid…\" (22 dic): erratas (\"epileptics\", \"emergencies\", \"multiple\", \"it's\")",
    "blog": "infinityy-proshiip-chocolipsis",
    "id": "836658056926461952",
