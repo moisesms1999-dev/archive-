@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-so-this-is-a-lot-earlier-23dec",
+  "label": "vlctims-against-abusers: 23 dic, infiniteely-proshipper-chocoo's ask \"We are calling out this tarpit for the last time everybody,…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-so-this-is-a-lot-earlier-23dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-im-sorry-but-this-why-i-23dec",
   "label": "vlctims-against-abuseers: 23 dic, anon ask \"I'm sorry but this why I can never take any of you seriously…\"",
   "match": "victim",
@@ -2934,7 +2942,8 @@
     502,
     505,
     507,
-    511
+    511,
+    512
    ]
   },
   "strict": true,
@@ -2963,7 +2972,8 @@
     495,
     500,
     501,
-    502
+    502,
+    512
    ]
   }
  },
