@@ -2,6 +2,21 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "infiniteely-proshipper-chocoo · anon \"https://www.tumblr.com/slashmoth/836818573932544000…\" (23 dic): dos erratas de tu respuesta (\"victims speak up\", \"go on to disrespect\")",
+   "blog": "infiniteely-proshipper-chocoo",
+   "id": "836825499726675968",
+   "edits": [
+    [
+     "victim's speak up",
+     "victims speak up"
+    ],
+    [
+     "you go on disrespect victims",
+     "you go on to disrespect victims"
+    ]
+   ]
+  },
+  {
    "label": "vlctims-against-abusers · anon \"I'm sorry but this is why I can never take any of you seriously…\" (23 dic): erratas del párrafo nuevo (\"in ten times worse conditions\", \"if you follow\", \"38 different\")",
    "blog": "vlctims-against-abusers",
    "id": "836788839827865600",
