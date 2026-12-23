@@ -2,6 +2,25 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "vlctims-against-abusers · anon \"I'm sorry but this is why I can never take any of you seriously…\" (23 dic): erratas del párrafo nuevo (\"in ten times worse conditions\", \"if you follow\", \"38 different\")",
+   "blog": "vlctims-against-abusers",
+   "id": "836788839827865600",
+   "edits": [
+    [
+     "worse on ten times worse conditions",
+     "worse in ten times worse conditions"
+    ],
+    [
+     "skin of them all is you follow their account",
+     "skin of them all if you follow their account"
+    ],
+    [
+     "38 Different times",
+     "38 different times"
+    ]
+   ]
+  },
+  {
    "label": "infinityy-proshiip-chocolipsis · anon \"twerpyloserkid is buttcrs ban evading…\" (23 dic): erratas (\"grooming tactics work\", \"pleads\")",
    "blog": "infinityy-proshiip-chocolipsis",
    "id": "836769469046095872",
