@@ -2,17 +2,25 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "infiniteely-proshipper-chocoo · anon \"https://www.tumblr.com/slashmoth/836818573932544000…\" (23 dic): dos erratas de tu respuesta (\"victims speak up\", \"go on to disrespect\")",
+   "label": "infiniteely-proshipper-chocoo · anon \"https://www.tumblr.com/slashmoth/836818573932544000…\" (23 dic): erratas de lo que añadiste (\"reality checks\", \"you two\", \"but… time\", \"21 year old\")",
    "blog": "infiniteely-proshipper-chocoo",
    "id": "836825499726675968",
    "edits": [
     [
-     "victim's speak up",
-     "victims speak up"
+     "also realty checks, losers",
+     "also reality checks, losers"
     ],
     [
-     "you go on disrespect victims",
-     "you go on to disrespect victims"
+     "It's libel, you too don't know",
+     "It's libel, you two don't know"
+    ],
+    [
+     "Ok, vut it's not the first Time adults",
+     "Ok, but it's not the first time adults"
+    ],
+    [
+     "is it? here's a 21 yese old",
+     "is it? Here's a 21 year old"
     ]
    ]
   },
