@@ -2,6 +2,25 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "vlctims-against-abusers · anon \"I'm sorry but this is why I can never take any of you seriously…\" (23 dic): erratas del párrafo nuevo (\"thinnest\", \"who's\", \"whilst\")",
+   "blog": "vlctims-against-abusers",
+   "id": "836788839827865600",
+   "edits": [
+    [
+     "the thinniest skin",
+     "the thinnest skin"
+    ],
+    [
+     "the person whose singlehandedly dealt",
+     "the person who's singlehandedly dealt"
+    ],
+    [
+     "by themself, whitest you can't",
+     "by themself, whilst you can't"
+    ]
+   ]
+  },
+  {
    "label": "infinityy-proshiip-chocolipsis · anon \"twerpyloserkid is buttcrs ban evading…\" (23 dic): erratas (\"grooming tactics work\", \"pleads\")",
    "blog": "infinityy-proshiip-chocolipsis",
    "id": "836769469046095872",
