@@ -2,6 +2,29 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "infiniteely-proshipper-chocoo · anon \"https://www.tumblr.com/antishipper-culture-is/836805271009525760…\" (23 dic): cuatro erratas de tu respuesta (\"IN A WHILE\", \"they are (1)\", \"antishippers, Choco\", \"my bio, let me\")",
+   "blog": "infiniteely-proshipper-chocoo",
+   "id": "836828017597775872",
+   "edits": [
+    [
+     "IN AWHILE",
+     "IN A WHILE"
+    ],
+    [
+     "if there are two things you don't have are (1)",
+     "if there are two things you don't have, they are (1)"
+    ],
+    [
+     "I call out  faux pro and antishippers Choco",
+     "I call out faux pro and antishippers, Choco"
+    ],
+    [
+     "showing my my bio let me",
+     "showing my bio, let me"
+    ]
+   ]
+  },
+  {
    "label": "infiniteely-proshipper-chocoo · anon \"https://www.tumblr.com/slashmoth/836818573932544000…\" (23 dic): erratas de lo que añadiste (\"reality checks\", \"you two\", \"but… time\", \"21 year old\")",
    "blog": "infiniteely-proshipper-chocoo",
    "id": "836825499726675968",
