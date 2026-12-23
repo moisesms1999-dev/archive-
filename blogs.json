@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-have-your-stalkers-considered-that-nobody-23dec",
+  "label": "Choco: anon ask \"have your stalkers considered that nobody cares\" (23 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-have-your-stalkers-considered-that-nobody-23dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-so-this-is-a-lot-earlier-23dec",
   "label": "vlctims-against-abusers: 23 dic, infiniteely-proshipper-chocoo's ask \"We are calling out this tarpit for the last time everybody,…\"",
   "match": "victim",
