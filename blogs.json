@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-im-sorry-but-this-why-i-23dec",
+  "label": "vlctims-against-abuseers: 23 dic, anon ask \"I'm sorry but this why I can never take any of you seriously…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-im-sorry-but-this-why-i-23dec/index.html"
+  ]
+ },
+ {
   "name": "choco-twerpyloserkid-is-buttcrs-ban-evading-block-23dec",
   "label": "Choco: anon ask \"twerpyloserkid is buttcrs ban evading block and report this…\" (23 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2925,7 +2933,8 @@
     501,
     502,
     505,
-    507
+    507,
+    511
    ]
   },
   "strict": true,
