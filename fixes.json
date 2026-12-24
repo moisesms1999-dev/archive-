@@ -2,6 +2,17 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "vlctims-against-abusers · tu ask \"Is Mad in the room with us???\" (24 dic): una errata (\"COMMITTED\")",
+   "blog": "vlctims-against-abusers",
+   "id": "836853874140774400",
+   "edits": [
+    [
+     "I COMMITED LEGALLY PUNISHABLE CRIMES",
+     "I COMMITTED LEGALLY PUNISHABLE CRIMES"
+    ]
+   ]
+  },
+  {
    "label": "vlctims-against-abusers · tu ask \"Looks like something can dish it out but can't take it…\" (24 dic): doce erratas (\"now the one\", \"of somebody\", \"means\", \"differently\", \"its intended\", \"get a life\", \"deplatform\", \"still sending\", \"calls them out\", \"a tag\"…)",
    "blog": "vlctims-against-abusers",
    "id": "836845301555970048",
