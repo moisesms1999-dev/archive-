@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-im-so-sorry-that-oblivious-to-24dec",
+  "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"I'm so sorry that oblivious to oblivion is apparently 34 yea…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-im-so-sorry-that-oblivious-to-24dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-51420672-24dec",
   "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"Ok I'm done with Slashmoth from now on I'm either going to i…\"",
   "match": "victim",
@@ -3046,7 +3054,8 @@
     521,
     522,
     523,
-    524
+    524,
+    525
    ]
   },
   "strict": true,
@@ -3083,7 +3092,8 @@
     521,
     522,
     523,
-    524
+    524,
+    525
    ]
   }
  },
