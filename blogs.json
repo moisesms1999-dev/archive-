@@ -1,5 +1,21 @@
 [
  {
+  "name": "victimsagainstabusers-51420672-24dec",
+  "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"Ok I'm done with Slashmoth from now on I'm either going to i…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-51420672-24dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-choco-hate-is-my-tag-btw-24dec",
+  "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"Slashmoth when they make an essay obsessing over u and they…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-choco-hate-is-my-tag-btw-24dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-and-now-about-legal-action-im-24dec",
   "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"And now about legal action, I'm tired of pretending this is…\"",
   "match": "victim",
@@ -3028,7 +3044,9 @@
     519,
     520,
     521,
-    522
+    522,
+    523,
+    524
    ]
   },
   "strict": true,
@@ -3063,7 +3081,9 @@
     519,
     520,
     521,
-    522
+    522,
+    523,
+    524
    ]
   }
  },
