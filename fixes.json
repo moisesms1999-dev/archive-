@@ -2,6 +2,22 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "infiniteely-proshipper-chocoo · \"I'm autistic as fuck, why does incompetency bother me so much?\" (24 dic): dos tags (\"in a particular field\", un espacio doble)",
+   "blog": "infiniteely-proshipper-chocoo",
+   "id": "836875416274862080",
+   "edits": [],
+   "retag": [
+    [
+     "If I know I'm not competent on a particular field I listen and try to learn what I can.",
+     "If I know I'm not competent in a particular field I listen and try to learn what I can."
+    ],
+    [
+     "Why do you wanna hear yourself yap when nobody cares and you're not  even remotely qualified to do so?",
+     "Why do you wanna hear yourself yap when nobody cares and you're not even remotely qualified to do so?"
+    ]
+   ]
+  },
+  {
    "label": "infiniteely-proshipper-chocoo · anon \"Antichocos should be criticized for a living.\" (24 dic): tres arreglos en tu respuesta (\"as daft as they get\", \"Dunning-Kruger\", \"The only word\")",
    "blog": "infiniteely-proshipper-chocoo",
    "id": "836874575584329728",

@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-im-autistic-as-fuck-why-does-24dec",
+  "label": "Choco: \"I'm autistic as fuck, why does incompetency bother me so muc…\" (24 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-im-autistic-as-fuck-why-does-24dec/index.html"
+  ]
+ },
+ {
   "name": "choco-antichocos-should-be-criticized-for-a-24dec",
   "label": "Choco: anon ask \"Antichocos should be criticized for a living.\" (24 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
