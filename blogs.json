@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-and-now-for-your-selective-amnesia-24dec",
+  "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"I know FULL WELL 14 year old Tumblr user 'Oblivious to Obliv…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-and-now-for-your-selective-amnesia-24dec/index.html"
+  ]
+ },
+ {
   "name": "choco-anyone-gonna-tell-attention-seeking-slashmoth-24dec",
   "label": "Choco: patientbeelair's ask \"Anyone gonna tell attention (s)eeking (s)lashmoth they alrea…\" (24 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -3071,7 +3079,8 @@
     522,
     523,
     524,
-    525
+    525,
+    528
    ]
   },
   "strict": true,
@@ -3109,7 +3118,8 @@
     522,
     523,
     524,
-    525
+    525,
+    528
    ]
   }
  },
