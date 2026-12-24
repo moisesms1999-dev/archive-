@@ -1,21 +1,5 @@
 [
  {
-  "name": "victimsagainstabusers-and-now-about-legal-action-im-24dec-464256",
-  "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"And now about legal action, I'm tired of pretending this is…\"",
-  "match": "victim",
-  "pages": [
-   "victimsagainstabusers-and-now-about-legal-action-im-24dec-464256/index.html"
-  ]
- },
- {
-  "name": "victimsagainstabusers-is-mad-in-the-room-with-24dec-774400",
-  "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"Is Mad in the room with us???\"",
-  "match": "victim",
-  "pages": [
-   "victimsagainstabusers-is-mad-in-the-room-with-24dec-774400/index.html"
-  ]
- },
- {
   "name": "victimsagainstabusers-if-only-your-deactivated-wasnt-manually-24dec",
   "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"SO close!\"",
   "match": "victim",
@@ -3026,9 +3010,7 @@
     512,
     518,
     520,
-    521,
-    523,
-    524
+    521
    ]
   },
   "strict": true,
@@ -3061,9 +3043,7 @@
     512,
     518,
     520,
-    521,
-    523,
-    524
+    521
    ]
   }
  },
