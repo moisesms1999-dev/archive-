@@ -446,6 +446,21 @@ try{const cbx=$('div',{style:'background:#2a1f0b;border:3px solid #ffb02a;border
    {const V0=(P.content||[]).filter(x=>x&&x.type==='video');if(V0.length){const P5=await getPost(it.blog,it.id,2);const V1=((P5&&P5.content)||[]).filter(x=>x&&x.type==='video');if(P5&&V1.length<V0.length){fxst.textContent='⚠️ Corregido, pero Tumblr se ha comido el vídeo. Vuelve a pegarlo en el post:\n'+V0.map(x=>x.url||'').join('\n');b.disabled=false;return;}}}
    const hadQ=(P.layout||[]).some(l=>l&&l.type==='ask');let qmsg='';if(hadQ){let P2=await getPost(it.blog,it.id,2);if(P2&&!(P2.layout||[]).some(l=>l&&l.type==='ask')){await api('/blog/'+it.blog+'/posts/'+it.id,{method:'PUT',body:Object.assign({},BD,{layout:P.layout})},180000);P2=await getPost(it.blog,it.id,2);if(P2&&!(P2.layout||[]).some(l=>l&&l.type==='ask')){await api('/blog/'+it.blog+'/posts/'+it.id,{method:'PUT',body:Object.assign({},BD,{content:P.content,layout:P.layout})},180000);fxst.textContent='✗ Tumblr quitaba la cajita del ask al corregirlo, así que lo he dejado como estaba. No he cambiado nada.';b.disabled=false;return;}}qmsg=' La cajita del ask sigue en su sitio.';}
    let left=0;try{const Pv=await getPost(it.blog,it.id,2);const tv=((Pv&&Pv.content)||[]).filter(x=>x&&x.type==='text').map(x=>x.text||'').join('\n');left=(it.edits||[]).filter(e=>e&&e[0]&&String(e[1]||'').indexOf(e[0])<0&&tv.indexOf(e[0])>=0).length;}catch(e){}if(left){fxst.textContent='⚠️ '+left+' cambio(s) NO han entrado: están dentro de la pregunta del ask, y Tumblr no deja cambiar la pregunta de un ask ya publicado. Lo demás sí ha entrado.'+qmsg;b.disabled=false;return;}fxst.textContent='✓ Hecho: '+n+' corrección(es) puestas en '+it.blog+'.'+qmsg;b.textContent='✓ '+it.label;};});
+ {const BS=[...fxbox.querySelectorAll('button')];const own=new Set((blogs||[]).map(x=>String(x.name||'').toLowerCase()));
+  const mine=FXL.items.map((it,k)=>[it,BS[k]]).filter(([it,b])=>b&&own.has(String(it.blog||'').toLowerCase())&&!it.reparent&&!it.reask);
+  const todo=mine.filter(([it])=>!it.askq),qs=mine.length-todo.length;
+  const bA=$('button',{textContent:'✏️✏️ PONER DE UNA VEZ TODAS LAS CORRECCIONES DE ESTA CUENTA ('+todo.length+')',style:'display:block;width:100%;background:#ffd23a;color:#1a0b05;border:0;border-radius:14px;padding:20px;font-weight:900;font-size:19px;margin:8px 0 0;text-align:left'});
+  const alog=$('div',{style:'color:#ffe9b0;font-size:14px;white-space:pre-wrap;margin-top:6px'});
+  if(BS[0]){fxbox.insertBefore(bA,BS[0]);fxbox.insertBefore(alog,BS[0]);}else{fxbox.insertBefore(bA,fxst);fxbox.insertBefore(alog,fxst);}
+  if(!todo.length){bA.disabled=true;bA.textContent='✏️✏️ No hay correcciones para los blogs de esta cuenta';}
+  bA.onclick=async()=>{bA.disabled=true;alog.textContent='';let ok=0,same=0,no=0;
+   for(let k=0;k<todo.length;k++){const it=todo[k][0],b=todo[k][1];bA.textContent='✏️✏️ Corrigiendo '+(k+1)+' de '+todo.length+'…';const short=String(it.label||'').slice(0,80);
+    if(b.disabled&&/^✓/.test(b.textContent)){same++;continue;}
+    let msg='';try{await b.onclick();msg=String(fxst.textContent||'');}catch(e){msg='✗ '+String(e&&(e.message||e));b.disabled=false;}
+    if(/^✓/.test(msg)){ok++;alog.textContent+='✓ '+short+'\n';}else if(/^= Ya estaba/.test(msg)){same++;}else{no++;alog.textContent+='⚠️ '+short+'\n   '+msg.split('\n')[0]+'\n';}
+    await sleep(1200);}
+   fxst.textContent='';if(qs)alog.textContent+='↷ '+qs+' más son de la pregunta de un ask: esas no se pueden cambiar aquí, van reenviando el ask.\n';
+   bA.textContent='✏️✏️ Hecho: '+ok+' corregidos, '+same+' ya estaban'+(no?', '+no+' no se pudieron (mira abajo)':'');bA.disabled=false;};}
  fxst.textContent='';})();
 const hbox=$('div',{style:'background:#2a1a0e;border:1px solid #ff9a3c;border-radius:12px;padding:10px;margin:0 0 12px'});
 const hst=$('div',{style:'color:#9be59b;font-size:14px;min-height:1.2em;margin-top:6px'});const hlog=$('div',{style:'font-size:13px;color:#e7b98a;white-space:pre-wrap;max-height:30vh;overflow:auto;margin-top:6px'});
