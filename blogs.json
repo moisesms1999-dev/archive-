@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-48278272-24dec",
+  "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"'Spitemap' 😭 bitch you're a pedophile you ain't spiting noth…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-48278272-24dec/index.html"
+  ]
+ },
+ {
   "name": "choco-im-autistic-as-fuck-why-does-24dec",
   "label": "Choco: \"I'm autistic as fuck, why does incompetency bother me so muc…\" (24 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -3096,7 +3104,8 @@
     523,
     524,
     525,
-    528
+    528,
+    531
    ]
   },
   "strict": true,
@@ -3135,7 +3144,8 @@
     523,
     524,
     525,
-    528
+    528,
+    531
    ]
   }
  },
