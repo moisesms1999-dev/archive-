@@ -257,6 +257,44 @@ try{const ibx=$('div',{style:'background:#0b2a3a;border:3px solid #2ab8ff;border
     if(r&&r.error){errs.push(why(r).trim());ist.textContent='✗ Tumblr no dejó publicarlo:\n  '+errs.join('\n  ');b.disabled=false;return;}
     ist.textContent+='✓ Publicado en '+blog+' con su cajita. Ya no está en el buzón.';b.remove();};});};
 }catch(e){}
+try{const cbx=$('div',{style:'background:#2a1f0b;border:3px solid #ffb02a;border-radius:16px;padding:14px;margin:0 0 14px'});const cst=$('div',{style:'color:#9be59b;font-size:15px;white-space:pre-wrap;margin-top:8px'});const CK='rnc_carry';
+ const CST='width:100%;box-sizing:border-box;padding:11px;border-radius:10px;background:#241a08;color:#fff1d6;border:1px solid #8a6a1e;margin-top:6px;font-size:16px';
+ const CBL=(typeof blogs!=='undefined'&&blogs)||[];const csel=$('select',{style:CST});CBL.forEach(b=>csel.append($('option',{value:b.name,textContent:b.name})));
+ const cln=b=>{if(!b||!b.type)return null;
+  if(b.type==='image'){const M=(b.media||[]).filter(m=>m&&m.url).sort((x,y)=>(y.width||0)-(x.width||0))[0];if(!M)return null;const o={type:'image',media:[{url:M.url}]};if(b.alt_text)o.alt_text=b.alt_text;if(b.caption)o.caption=b.caption;return o;}
+  if(b.type==='text'){const o={type:'text',text:b.text||''};if(b.subtype)o.subtype=b.subtype;if(b.indent_level)o.indent_level=b.indent_level;if(b.formatting&&b.formatting.length)o.formatting=b.formatting;return o;}
+  if(b.type==='link'){if(!b.url)return null;const o={type:'link',url:b.url};['title','description','author','site_name','display_url'].forEach(k=>{if(b[k])o[k]=b[k];});return o;}
+  if(b.type==='video'){if(b.url&&!(b.media&&/tumblr\.com/i.test(String(b.media.url||''))))return {type:'video',url:b.url};if(b.media&&b.media.url)return {type:'video',media:{url:b.media.url,type:b.media.type||'video/mp4'}};return null;}
+  if(b.type==='audio'){if(b.url)return {type:'audio',url:b.url};if(b.media&&b.media.url)return {type:'audio',media:{url:b.media.url,type:b.media.type||'audio/mp3'}};return null;}
+  return null;};
+ const bG=$('button',{textContent:'① Coger un borrador de este blog',style:'display:block;width:100%;background:#ffb02a;color:#1c1204;border:0;border-radius:14px;padding:16px;font-weight:900;font-size:18px;margin:10px 0 0'});const clist=$('div');
+ const bP=$('button',{style:'display:block;width:100%;background:#3aff9a;color:#04130b;border:0;border-radius:14px;padding:16px;font-weight:900;font-size:18px;margin:10px 0 0'});
+ const bX=$('button',{textContent:'Olvidar el borrador que traigo',style:'display:block;width:100%;background:transparent;color:#e7b98a;border:1px solid #8a6a1e;border-radius:12px;padding:10px;font-size:14px;margin:8px 0 0'});
+ const paint=()=>{const C=LS.get(CK,null);bP.style.display=C?'block':'none';bX.style.display=C?'block':'none';if(C)bP.textContent='② Publicar aquí el borrador que traigo de '+C.from+(C.label?' («'+C.label+'…»)':'');const pv=CBL.find(b=>C?/victim/i.test(b.name):/choco/i.test(b.name));if(pv)csel.value=pv.name;};
+ cbx.append($('div',{textContent:'📤 LLEVAR UN BORRADOR A OTRA CUENTA',style:'color:#ffd27f;font-weight:900;font-size:20px'}),$('p',{textContent:'Para cuando llegas al tope de posts del día. 1) En la cuenta donde está el borrador, pulsa ① y elige cuál. 2) Cambia de cuenta en este mismo navegador, abre el Renacer y pulsa ②: sale publicado tal cual, con sus imágenes, sus enlaces, sus tags y su cajita. El borrador original no se toca.',style:'color:#f7e6bf;margin:4px 0 8px;font-size:14px'}),csel,bG,clist,bP,bX,cst);box.prepend(cbx);paint();
+ bX.onclick=()=>{LS.set(CK,null);paint();cst.textContent='Olvidado. El borrador sigue en su blog.';};
+ bG.onclick=async()=>{const blog=csel.value;if(!blog)return;bG.disabled=true;clist.textContent='';cst.textContent='Leyendo los borradores de '+blog+'…';
+  const g=await api('/blog/'+blog+'/posts/draft?npf=true');bG.disabled=false;const G=g&&(g.response||g);const P=(G&&G.posts)||[];
+  if(!g||g.error){cst.textContent='✗ No pude leer los borradores: '+why(g||{}).trim();return;}
+  if(!P.length){cst.textContent='No hay borradores en '+blog+'.';return;}
+  cst.textContent=P.length+' borrador(es). Pulsa el que quieras llevarte.';
+  P.forEach(p=>{const all=p.content||[];const L=(p.layout||[]).find(l=>l&&l.type==='ask');const nq=(L&&L.blocks&&L.blocks.length)||0;const Q=all.slice(0,nq).map(cln).filter(Boolean),A=all.slice(nq).map(cln).filter(Boolean);
+   const tx=C=>C.map(b=>b.text||'').join(' ').replace(/\s+/g,' ').trim();const t=tx(A)||tx(Q);const ni=A.concat(Q).filter(b=>b.type==='image').length;const lost=all.length-Q.length-A.length;
+   const b=$('button',{textContent:'📝 '+(nq?'[ask] ':'')+t.slice(0,90)+(t.length>90?'…':'')+' · '+ni+' img',style:'display:block;width:100%;background:#3d2c0c;color:#fff1d6;border:1px solid #ffb02a;border-radius:12px;padding:14px;font-weight:700;font-size:16px;margin:8px 0 0;text-align:left'});clist.append(b);
+   b.onclick=()=>{const at=L&&L.attribution;const who=(at&&at.blog&&at.blog.name)||'Anonymous';LS.set(CK,{Q,A,tags:p.tags||[],who,from:blog,id:String(p.id_string||p.id||''),t:Date.now(),label:t.slice(0,50)});const back=LS.get(CK,null);clist.textContent='';paint();csel.value=blog;
+    cst.textContent=(back&&back.A&&back.A.length===A.length?'✓ Guardado en este navegador: ':'⚠️ Guardado solo hasta que cierres esta pestaña (el navegador está lleno): ')+(Q.length+A.length)+' bloques, '+ni+' imágenes'+(lost?' ('+lost+' bloque(s) de un tipo que no sé llevar se quedan fuera)':'')+'.\nAhora cambia a la otra cuenta en este mismo navegador, abre el Renacer y pulsa «② Publicar aquí el borrador que traigo».';};});};
+ bP.onclick=async()=>{const C=LS.get(CK,null);const blog=csel.value;if(!C||!blog)return;if(String(C.from).toLowerCase()===String(blog).toLowerCase()){cst.textContent='Ese es el blog del que viene el borrador. Elige el otro blog (o cambia de cuenta) y pulsa otra vez.';return;}
+  bP.disabled=true;cst.textContent='Publicando en '+blog+'…\n';const say=t=>{cst.textContent+=t+'\n';};const tags=(C.tags||[]).join(',');let r=null;const Q0=C.Q||[],A0=C.A||[];
+  const post=content=>api('/blog/'+blog+'/posts',{method:'POST',body:{content,layout:[],state:'published',tags,send_to_facebook:false,send_to_twitter:false}});
+  try{if(Q0.length&&A0.length){const Q=[],pre=[];Q0.forEach(b=>{if(b.type==='text')Q.push(b);else if(b.type==='link'&&b.url)Q.push({type:'text',text:b.url});else pre.push(b);});const A=pre.concat(A0);
+    if(Q.length){try{CAJWHY='';}catch(e){}r=await askInbox(blog,{content:Q.concat(A),layout:[{type:'ask',blocks:Q.map((_,k)=>k)}]},tags,null,say);}
+    if(!r){if(!LS.get('rnc_asktext',true)){say('✗ Tumblr no dio la cajita del ask'+((typeof CAJWHY!=='undefined'&&CAJWHY)?' ('+CAJWHY+')':'')+' y tienes desmarcado que entre como texto. No he publicado nada.');bP.disabled=false;return;}
+     say('(Tumblr no dio la cajita del ask: lo publico como texto, con la pregunta citada)');const hd=(C.who||'Anonymous')+' asked:';
+     const g=await post([{type:'text',text:hd,formatting:[{type:'bold',start:0,end:Array.from(hd).length}]}].concat(Q0.map(b=>b.type==='text'?Object.assign({},b,{subtype:'indented'}):b),A0));if(g&&!g.error)r=g;else{say('✗ Tumblr no dejó publicarlo: '+why(g||{}).trim());bP.disabled=false;return;}}
+   }else{const g=await post(Q0.concat(A0));if(g&&!g.error)r=g;else{say('✗ Tumblr no dejó publicarlo: '+why(g||{}).trim());bP.disabled=false;return;}}
+  }catch(e){say('✗ Algo falló: '+String(e&&(e.message||e))+'. No he borrado nada; puedes pulsar otra vez.');bP.disabled=false;return;}
+  const R=(r&&(r.response||r))||{};const id=String(R.id_string||R.id||'');say('✓ Publicado en '+blog+(id?':\nhttps://www.tumblr.com/'+blog+'/'+id:'')+'\nEl borrador sigue en '+C.from+': bórralo allí cuando quieras para que no salga dos veces.');LS.set(CK,null);bP.disabled=false;paint();};
+}catch(e){}
 
 (async()=>{let FXL=null;const S0=await rawSha();for(const b of [S0,RAWB,ARCH].filter(Boolean)){try{const r=await fetch(b+'fixes.json?'+Date.now(),{cache:'no-store'});if(r.ok){FXL=await r.json();break;}}catch(e){}}
  if(!FXL||!FXL.items||!FXL.items.length){fxst.textContent='No hay correcciones pendientes.';return;}
