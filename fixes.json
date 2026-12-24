@@ -2,6 +2,25 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "infiniteely-proshipper-chocoo · anon \"Antichocos should be criticized for a living.\" (24 dic): tres arreglos en tu respuesta (\"as daft as they get\", \"Dunning-Kruger\", \"The only word\")",
+   "blog": "infiniteely-proshipper-chocoo",
+   "id": "836874575584329728",
+   "edits": [
+    [
+     "They are daft as they get, brainrot content",
+     "They are as daft as they get, brainrot content"
+    ],
+    [
+     "prepubescent children, they are mostly adults. With a confidence befitting those who experience the dunning kruger effect, but without even having the basic skills people who suffer from the dunning kruger effect tend to have.",
+     "prepubescent children, and they are mostly adults, with a confidence befitting those who experience the Dunning-Kruger effect, but without even having the basic skills people who suffer from the Dunning-Kruger effect tend to have."
+    ],
+    [
+     "The only words to describe them is failures.",
+     "The only word to describe them is failures."
+    ]
+   ]
+  },
+  {
    "label": "vlctims-against-abusers · tu ask \"Is Mad in the room with us???\" (24 dic): una errata (\"COMMITTED\")",
    "blog": "vlctims-against-abusers",
    "id": "836853874140774400",
