@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-httpswwwtumblrcomslashmoth83682835783136051-24dec",
+  "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"Looks like something can dish it out but can't take it 🤣 wha…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-httpswwwtumblrcomslashmoth83682835783136051-24dec/index.html"
+  ]
+ },
+ {
   "name": "choco-why-is-ezra-a-child-predator-23dec",
   "label": "Choco: anon ask \"Why is Ezra a child predator? not gonna say pedo because the…\" (23 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -2983,7 +2991,8 @@
     505,
     507,
     511,
-    512
+    512,
+    518
    ]
   },
   "strict": true,
@@ -3013,7 +3022,8 @@
     500,
     501,
     502,
-    512
+    512,
+    518
    ]
   }
  },
