@@ -247,7 +247,8 @@
   522,
   523,
   524,
-  525
+  525,
+  527
  ],
  "grupos": {
   "choco-export-27oct-plus/index.html": {
@@ -521,6 +522,9 @@
     109,
     110,
     125
+   ],
+   "en espera (24 dic): guardado entero, fuera del botón de Choco hasta que él lo retoque o lo decida": [
+    528
    ]
   }
  }
