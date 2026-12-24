@@ -240,7 +240,11 @@
   507,
   511,
   512,
-  518
+  518,
+  519,
+  520,
+  521,
+  522
  ],
  "grupos": {
   "choco-export-27oct-plus/index.html": {
@@ -462,7 +466,11 @@
     508,
     512,
     513,
-    519
+    519,
+    520,
+    521,
+    522,
+    523
    ],
    "quitados por él al republicar el 1 dic (no están en infinito-ship-choco)": [
     37,

@@ -1,5 +1,21 @@
 [
  {
+  "name": "victimsagainstabusers-if-only-your-deactivated-wasnt-manually-24dec",
+  "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"SO close!\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-if-only-your-deactivated-wasnt-manually-24dec/index.html"
+  ]
+ },
+ {
+  "name": "victimsagainstabusers-anon-was-being-corny-so-i-24dec",
+  "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"Anon was being corny so I made it better.\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-anon-was-being-corny-so-i-24dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-httpswwwtumblrcomslashmoth83682835783136051-24dec",
   "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"Looks like something can dish it out but can't take it 🤣 wha…\"",
   "match": "victim",
@@ -2992,7 +3008,9 @@
     507,
     511,
     512,
-    518
+    518,
+    520,
+    521
    ]
   },
   "strict": true,
@@ -3023,7 +3041,9 @@
     501,
     502,
     512,
-    518
+    518,
+    520,
+    521
    ]
   }
  },
