@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-why-did-i-see-slashmoth-post-24dec",
+  "label": "Choco: anon ask \"Why did I see slashmoth post something about how they were g…\" (24 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-why-did-i-see-slashmoth-post-24dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-im-so-sorry-that-oblivious-to-24dec",
   "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"I'm so sorry that oblivious to oblivion is apparently 34 yea…\"",
   "match": "victim",
