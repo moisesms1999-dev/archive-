@@ -1,0 +1,71 @@
+{
+ "about": "Correcciones que la caja «CONTESTAR UN ASK DEL BUZÓN» aplica al publicar un ask que sigue en el buzón. key = arranque del ask en minúsculas y solo letras y números.",
+ "items": [
+  {
+   "key": "andnowaboutlegalactionimtiredofpretending",
+   "label": "ask del 24 dic «And now about legal action…»",
+   "edits": [
+    [
+     "a 16 year old In America",
+     "a 16 year old in America"
+    ],
+    [
+     "a speck if self awareness",
+     "a speck of self awareness"
+    ],
+    [
+     "dogshit in the United states",
+     "dogshit in the United States"
+    ],
+    [
+     "what provisions are, yes, sexual harassment",
+     "what provisions are.\n\nYes, sexual harassment"
+    ],
+    [
+     "criminal and civil prosecution? no, of course not, all you know",
+     "criminal and civil prosecution?\n\nNo, of course not, all you know"
+    ],
+    [
+     "can be considered ilegal",
+     "can be considered illegal"
+    ],
+    [
+     "having invested nothing, you talk about people calling me a loser. and the people who say it",
+     "having invested nothing.\n\nYou talk about people calling me a loser, and the people who say it"
+    ],
+    [
+     "child predators who thinks minors",
+     "child predators who think minors"
+    ],
+    [
+     "I don't delete my accounts you're spreading misinformation again, the problem with people like you",
+     "I don't delete my accounts, you're spreading misinformation again.\n\nThe problem with people like you"
+    ],
+    [
+     "you're being used as a one by adults",
+     "you're being used as one by adults"
+    ],
+    [
+     "in the community on 2025",
+     "in the community in 2025"
+    ],
+    [
+     "everyone including mist people",
+     "everyone including most people"
+    ],
+    [
+     "and I handled them by myself, I know what",
+     "and I handled them by myself.\n\nI know what"
+    ],
+    [
+     "honest in your fives",
+     "honest in your lives"
+    ],
+    [
+     "does not exist, my line is drawn on",
+     "does not exist.\n\nMy line is drawn on"
+    ]
+   ]
+  }
+ ]
+}
