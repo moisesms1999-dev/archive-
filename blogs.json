@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-grooming-ring-antichocos-keep-crying-25dec",
+  "label": "victims-against-all-abuuseers: 25 dic, chocoliptic-proshiiip-infinite's ask \"Grooming ring antichocos keep crying 🙄 ✌️\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-grooming-ring-antichocos-keep-crying-25dec/index.html"
+  ]
+ },
+ {
   "name": "choco-this-user-is-harassing-one-of-24dec",
   "label": "Choco: spencerpulse's ask \"this user is harassing one of my moots and brought me into i…\" (24 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -3113,7 +3121,8 @@
     524,
     525,
     528,
-    531
+    531,
+    533
    ]
   },
   "strict": true,
@@ -3153,7 +3162,8 @@
     524,
     525,
     528,
-    531
+    531,
+    533
    ]
   }
  },
