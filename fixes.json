@@ -2,6 +2,18 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "victims-against-all-abuuseers · tu ask \"Scientology type post 😭 I'M CRINE\" (25 dic): \"evasion\" sin tilde y un espacio",
+   "blog": "victims-against-all-abuuseers",
+   "id": "837001321824616448",
+   "edits": [
+    [
+     "😭how will I recover from their block evasión and repeated stalking",
+     "😭 how will I recover from their block evasion and repeated stalking"
+    ]
+   ],
+   "askq": true
+  },
+  {
    "label": "infiniteely-proshipper-chocoo · \"I'm autistic as fuck, why does incompetency bother me so much?\" (24 dic): dos tags (\"in a particular field\", un espacio doble)",
    "blog": "infiniteely-proshipper-chocoo",
    "id": "836875416274862080",

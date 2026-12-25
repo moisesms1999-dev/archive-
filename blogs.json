@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-scientology-type-post-im-crine-mom-25dec",
+  "label": "victims-against-all-abuuseers: 25 dic, chocoliptic-proshiiip-infinite's ask \"Scientology type post 😭 I'M CRINE\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-scientology-type-post-im-crine-mom-25dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-grooming-ring-antichocos-keep-crying-25dec",
   "label": "victims-against-all-abuuseers: 25 dic, chocoliptic-proshiiip-infinite's ask \"Grooming ring antichocos keep crying 🙄 ✌️\"",
   "match": "victim",
@@ -3122,7 +3130,8 @@
     525,
     528,
     531,
-    533
+    533,
+    534
    ]
   },
   "strict": true,
@@ -3163,7 +3172,8 @@
     525,
     528,
     531,
-    533
+    533,
+    534
    ]
   }
  },
