@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-this-user-is-harassing-one-of-24dec",
+  "label": "Choco: spencerpulse's ask \"this user is harassing one of my moots and brought me into i…\" (24 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-this-user-is-harassing-one-of-24dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-48278272-24dec",
   "label": "vlctims-against-abusers: 24 dic, infiniteely-proshipper-chocoo's ask \"'Spitemap' 😭 bitch you're a pedophile you ain't spiting noth…\"",
   "match": "victim",
