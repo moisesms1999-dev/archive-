@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-like-i-said-they-cant-do-26dec",
+  "label": "victimsagaiinstallabuseers: 26 dic, infinitely-chocoliptic-proshiip's ask \"Like i said, they can't do anything right.\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-like-i-said-they-cant-do-26dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-bait-used-to-be-believable-i-26dec",
   "label": "victims-against-all-abuuseers: 26 dic, chocoliptic-proshiiip-infinite's ask \"Bait used to be believable.\"",
   "match": "victim",
@@ -3140,7 +3148,8 @@
     531,
     533,
     534,
-    535
+    535,
+    536
    ]
   },
   "strict": true,
@@ -3183,7 +3192,8 @@
     531,
     533,
     534,
-    535
+    535,
+    536
    ]
   }
  },

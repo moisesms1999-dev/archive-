@@ -2,6 +2,18 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "victimsagaiinstallabuseers · tu ask \"Like i said, they can't do anything right.\" (26 dic): \"I\" en mayúscula",
+   "blog": "victimsagaiinstallabuseers",
+   "id": "837071267136995328",
+   "edits": [
+    [
+     "Like i said, they can't do anything right.",
+     "Like I said, they can't do anything right."
+    ]
+   ],
+   "askq": true
+  },
+  {
    "label": "victims-against-all-abuuseers · tu ask \"Bait used to be believable.\" (26 dic): \"know\" y los espacios que se comió la cajita del ask tras los puntos",
    "blog": "victims-against-all-abuuseers",
    "id": "837035053634682880",
