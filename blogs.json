@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-bait-used-to-be-believable-i-26dec",
+  "label": "victims-against-all-abuuseers: 26 dic, chocoliptic-proshiiip-infinite's ask \"Bait used to be believable.\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-bait-used-to-be-believable-i-26dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-scientology-type-post-im-crine-mom-25dec",
   "label": "victims-against-all-abuuseers: 25 dic, chocoliptic-proshiiip-infinite's ask \"Scientology type post 😭 I'M CRINE\"",
   "match": "victim",
@@ -3131,7 +3139,8 @@
     528,
     531,
     533,
-    534
+    534,
+    535
    ]
   },
   "strict": true,
@@ -3173,7 +3182,8 @@
     528,
     531,
     533,
-    534
+    534,
+    535
    ]
   }
  },

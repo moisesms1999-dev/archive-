@@ -2,6 +2,54 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "victims-against-all-abuuseers · tu ask \"Bait used to be believable.\" (26 dic): \"know\" y los espacios que se comió la cajita del ask tras los puntos",
+   "blog": "victims-against-all-abuuseers",
+   "id": "837035053634682880",
+   "edits": [
+    [
+     "I now what that anon",
+     "I know what that anon"
+    ],
+    [
+     "not slick.I am",
+     "not slick. I am"
+    ],
+    [
+     "server accounts.I call",
+     "server accounts. I call"
+    ],
+    [
+     "yourself into.The role",
+     "yourself into. The role"
+    ],
+    [
+     "sleep for days.I also",
+     "sleep for days. I also"
+    ],
+    [
+     "grooming ring.You're",
+     "grooming ring. You're"
+    ],
+    [
+     "you are obsessed.Keep",
+     "you are obsessed. Keep"
+    ],
+    [
+     "all the talking.Remember",
+     "all the talking. Remember"
+    ],
+    [
+     "got terminated.I'm",
+     "got terminated. I'm"
+    ],
+    [
+     "called me out.P.S.",
+     "called me out. P.S."
+    ]
+   ],
+   "askq": true
+  },
+  {
    "label": "victims-against-all-abuuseers · tu ask \"Scientology type post 😭 I'M CRINE\" (25 dic): una errata en tu respuesta (\"Reminder that\")",
    "blog": "victims-against-all-abuuseers",
    "id": "837001321824616448",
