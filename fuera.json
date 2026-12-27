@@ -275,7 +275,8 @@
   534,
   535,
   536,
-  537
+  537,
+  538
  ],
  "grupos": {
   "choco-export-27oct-plus/index.html": {
@@ -511,7 +512,8 @@
     535,
     536,
     537,
-    538
+    538,
+    539
    ],
    "quitados por él al republicar el 1 dic (no están en infinito-ship-choco)": [
     37,
@@ -579,6 +581,9 @@
     172,
     173,
     199
+   ],
+   "sustituidos por su versión corregida (el ask se reenvió)": [
+    538
    ]
   }
  }
