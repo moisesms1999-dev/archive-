@@ -2,6 +2,17 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
+   "label": "victimsagaiinstallabuseers · tu respuesta al ask \"Awareness post!\" (27 dic): \"to try to save yourself\"",
+   "blog": "victimsagaiinstallabuseers",
+   "id": "837112940111020032",
+   "edits": [
+    [
+     "lies like you do to try save yourself",
+     "lies like you do to try to save yourself"
+    ]
+   ]
+  },
+  {
    "label": "victimsagaiinstallabuseers · tu ask \"Like i said, they can't do anything right.\" (26 dic): \"I\" en mayúscula",
    "blog": "victimsagaiinstallabuseers",
    "id": "837071267136995328",
