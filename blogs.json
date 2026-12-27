@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-lol-you-thought-27dec",
+  "label": "Choco: \"That's a wrap.\" (27 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-lol-you-thought-27dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-follow-up-serial-harassers-from-the-27dec",
   "label": "victimsagaiinstallabuseers: 27 dic, infinitely-chocoliptic-proshiip's ask \"Follow up: serial harassers from the grooming ring caught ag…\"",
   "match": "victim",
