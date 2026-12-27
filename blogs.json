@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-follow-up-serial-harassers-from-the-27dec",
+  "label": "victimsagaiinstallabuseers: 27 dic, infinitely-chocoliptic-proshiip's ask \"Follow up: serial harassers from the grooming ring caught ag…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-follow-up-serial-harassers-from-the-27dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-so-theres-this-account-named-radq-27dec-020032",
   "label": "victimsagaiinstallabuseers: 27 dic, infinitely-chocoliptic-proshiip's ask \"Awareness post!\"",
   "match": "victim",
@@ -3167,7 +3175,8 @@
     535,
     536,
     537,
-    538
+    538,
+    539
    ]
   },
   "strict": true,
@@ -3213,7 +3222,8 @@
     535,
     536,
     537,
-    538
+    538,
+    539
    ]
   }
  },
