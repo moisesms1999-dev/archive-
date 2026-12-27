@@ -7443,7 +7443,7 @@
    ]
   },
   {
-   "label": "infinitely-chocoliptic-proshiip · \"That's a wrap.\" (27 dic): errata (\"groomed minors\"), las 9 hojas del culto y el cierre \"To sum it up\"",
+   "label": "infinitely-chocoliptic-proshiip · \"That's a wrap.\" (27 dic): quitar la hoja GUILTY repetida (se queda una)",
    "blog": "infinitely-chocoliptic-proshiip",
    "id": "837147390570037248",
    "edits": [
@@ -7547,7 +7547,8 @@
      "type": "text",
      "text": "To sum it up: I have called somebody out for having a cult of minors he orbits and consistently tries to manipulate, and I'm making fun of him for it. Not just for being pro-AI art with his friends, which they hilariously attempted to deflect, but for continuing to make excuses for the fact that he was rightfully terminated several times and still coming back just to get found wanting and ridiculed all over again. Anybody outside of his Incel 101 cult and echo chamber would be able to spot that that is indeed and in fact a Discord predator. Nobody in real life entertains this childish behavior, and honestly, the only reason that people like that even have moments of platform is because they are so detached from reality and have their heads so far up their ass that the only people who fall for their antics are people who are already so deep within that they do not have the cognitive skills to call it out."
     }
-   ]
+   ],
+   "dedupimg": true
   }
  ]
 }
