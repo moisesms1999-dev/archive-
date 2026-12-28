@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-you-are-such-a-loser-you-28dec",
+  "label": "Choco: anon ask \"You are such a loser 😭 you seriously need to find something…\" (28 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-you-are-such-a-loser-you-28dec/index.html"
+  ]
+ },
+ {
   "name": "choco-lol-you-thought-27dec",
   "label": "Choco: \"That's a wrap.\" (27 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
