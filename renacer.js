@@ -775,7 +775,22 @@ rtb.onclick=async()=>{rtb.disabled=true;rvout.style.display='none';rvc.style.dis
   out.push('');}
  rvout.value=out.join('\n');rvout.style.display='block';rvc.style.display='block';
  rvst.textContent=res.length?'👻 No se ven sin sesión: '+res.join(' | ')+'. Abajo tienes el post entero.':'✓ Todo lo último de los dos tags se ve también sin sesión (lo tienes abajo).';rtb.disabled=false;};
-rvbox.append($('b',{textContent:'🔎 Revisar un blog',style:'color:#ffb066'}),$('p',{textContent:'Pon el nombre de cualquier blog (o varios, separados por comas, o el enlace de un post suyo). Con tu sesión lee sus posts (hasta 1.000) y marca los que pueden ir contra las normas de Tumblr: datos personales, acusaciones graves, animar a hacerse daño, amenazas, pedir que acosen o denuncien en masa, y menores mezclados con contenido sexual. También dice si te nombran. Luego copias el informe y me lo pegas.',style:'font-size:14px;margin:4px 0'}),rvin,rvmel,rvalll,rvql,rvq,rvb,rbb,rtb,rvst,rvout,rvc);box.append(rvbox);
+/* Lo nuevo de los blogs cerrados: con tu sesión lee los últimos 7 días de los blogs que piden sesión y guarda en un archivo solo los posts que te nombran, sin enseñarlos en pantalla */
+const RCL=['slashmoth','hikikofreak','mister-morbid','proship-froggo','thatsthewrongwallcraig','lost-gamblers-wish','omeganerve'];
+const rcb=$('button',{textContent:'🙈 Lo nuevo de los blogs cerrados (sin enseñártelo)',style:bstyle});
+rcb.onclick=async()=>{rcb.disabled=rvb.disabled=true;rvout.style.display='none';rvc.style.display='none';
+ const since=Math.floor(Date.now()/1000)-7*86400;const parts=[];
+ for(let bi=0;bi<RCL.length;bi++){const name=RCL[bi];rvst.textContent='Leyendo blog '+(bi+1)+' de '+RCL.length+'…';
+  let n=0,err=null,old=0;const hits=[];
+  for(let off=0;off<400&&old<5;off+=50){const r=await api('/blog/'+name+'/posts?npf=true&reblog_info=true&limit=50&offset='+off);
+   if(!r||r.error){err=r;break;}const R=r.response||r;const ps=(R.posts||[]).filter(p=>/^\d+$/.test(String(p.id_string||p.idString||p.id||'')));if(!ps.length)break;
+   for(const p of ps){if((p.timestamp||0)<since){old++;continue;}n++;if(RVN.test(rvtxt(p)))hits.push('['+(p.date||'').slice(0,16)+'] '+rvurl(p,name)+' · '+rvkind(p)+' · notas '+(p.note_count||0)+'\n'+rvfull(p,name));}
+   await sleep(400);}
+  parts.push(err&&!n?'Blog '+name+': ✗ no se puede leer con esta sesión ('+why(err)+')':'Blog '+name+': '+n+' posts en los últimos 7 días, '+hits.length+' te nombran.'+(hits.length?'\n\n'+hits.join('\n\n'):''));}
+ const txt='BLOGS CERRADOS, últimos 7 días (leído el '+new Date().toISOString().slice(0,16)+' UTC)\n\n'+parts.join('\n\n==========\n\n');
+ rvout.value=txt;let ok=false;try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));a.download='cerrados.txt';document.body.append(a);a.click();a.remove();ok=true;}catch(e){}
+ rvc.style.display='block';rvst.textContent='Hecho. '+(ok?'Se ha guardado el archivo cerrados.txt: adjúntamelo en el chat. ':'')+'Aquí no se enseña nada. Si no encuentras el archivo, dale a Copiar y pégamelo.';rcb.disabled=rvb.disabled=false;};
+rvbox.append($('b',{textContent:'🔎 Revisar un blog',style:'color:#ffb066'}),$('p',{textContent:'Pon el nombre de cualquier blog (o varios, separados por comas, o el enlace de un post suyo). Con tu sesión lee sus posts (hasta 1.000) y marca los que pueden ir contra las normas de Tumblr: datos personales, acusaciones graves, animar a hacerse daño, amenazas, pedir que acosen o denuncien en masa, y menores mezclados con contenido sexual. También dice si te nombran. Luego copias el informe y me lo pegas.',style:'font-size:14px;margin:4px 0'}),rvin,rvmel,rvalll,rvql,rvq,rvb,rbb,rtb,rcb,rvst,rvout,rvc);box.append(rvbox);
 /* Buscar en un tag hacia atrás: con tu sesión recorre el tag entero (no solo lo reciente) y saca los posts de otros blogs, o solo los que llevan ciertas palabras o son de ciertos blogs */
 {const tgbox=$('div',{style:'background:#2a1a0e;border:1px solid #5a3a1e;border-radius:12px;padding:10px;margin:0 0 12px'});
 const tgin=$('input',{value:'infinite-proship-choco',placeholder:'tag (sin #)',style:'width:100%;box-sizing:border-box;font-size:16px;padding:8px;border-radius:8px;border:0;margin:6px 0'});
