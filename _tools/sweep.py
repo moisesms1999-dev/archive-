@@ -24,7 +24,7 @@ def status(blog):
     if not all(c=='404' for c in seen): return 'unknown'
     a=subprocess.run(['curl','-sS','-m','30','-o','/dev/null','-w','%{http_code}',f'https://api.tumblr.com/v2/blog/{blog}.tumblr.com/avatar/64'],capture_output=True,text=True).stdout.strip()
     return 'down' if a=='404' else 'unknown'
-TITLE={'choco':re.compile('syskid',re.I),'victims':re.compile(r'grooming\s+ri\w*|against\s+a\s+grooming|against\s+(choco.?s\s+)?abusers',re.I)}
+TITLE={'choco':re.compile('syskid',re.I),'victims':re.compile(r'grooming\s+ri\w*|against\s+a\s+grooming|against\s+(choco.?s\s+)?abusers|hear\s+your\s+victims',re.I)}
 NAMEOK={'choco':re.compile(r'^(?=.*choco)(?=.*(infini|finity|proshi|chocoli))(?!.*(clown|anti|chomo|shit))',re.I),'victims':re.compile(r'^(?=.*v[il]ct[il]m)(?=.*abu)(?!.*(clown|anti))',re.I)}
 def adopt(MY,fam,nb):
     """notes a new blog of his in misblogs.json and nombres.json; False (and nothing changed) if either file would break"""

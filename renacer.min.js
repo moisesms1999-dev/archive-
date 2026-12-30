@@ -1177,7 +1177,7 @@ const sigHave=(a,b)=>{if(a.t.length<20||b.t.length<20)return a.t.length<20&&b.t.
 /* Aprende solo dónde están ahora, en tu OTRO blog vivo (el de victims visto desde la cuenta de Choco, o al revés), los posts del archivo:
    lo lee una vez, casa cada post por su texto y guarda su enlace nuevo. Así la bio y los enlaces de tus posts se renuevan sin que nadie pase nombres ni ids. */
 var SIBT=0;
-async function sibLearn(cur){try{if(Date.now()-SIBT<120000)return 0;await links();const T=(LK&&LK.t)||{},K=(LK&&LK.k)||{};const LB=LIVEB();if(!LB.size)return 0;
+async function sibLearn(cur,nofind){try{if(!nofind){try{await myFind(cur);}catch(e){}}if(Date.now()-SIBT<120000)return 0;await links();const T=(LK&&LK.t)||{},K=(LK&&LK.k)||{};const LB=LIVEB();if(!LB.size)return 0;
   const own=(blogs||[]).map(b=>String(b.name||'').toLowerCase());const PC={};Object.keys(K).forEach(k=>{const pg=k.split('#')[0];PC[pg]=(PC[pg]||0)+1;});let n=0;const keep=HV;
   for(const nb0 of LB){const nb=String(nb0||'').toLowerCase();const isCur=nb===String(cur||'').toLowerCase();if(!nb||(own.includes(nb)&&!isCur))continue;const r=roleOf(nb);if(!r)continue;
     const M=(LS.get('rnc_links',{})||{})[nb]||{};const want=[];const chk=[];const tid=u=>{const m=String(u||'').match(/tumblr\.com\/([\w-]+)\/(\d{15,})(?:[\/?#]|$)/);return m&&String(m[1]).toLowerCase()===nb?m[2]:null;};
@@ -1218,13 +1218,30 @@ const REPO=/moisesms1999-dev/i;let NOFULLSAID=false;
 async function goneQ(blog,id){const g=await api('/blog/'+blog+'/posts/'+id+'?npf=true',{},20000);const G=g&&(g.response||g);if(g&&!g.error&&G&&(G.content||G.id_string||G.idString||G.id||(G.posts&&G.posts.length)))return 0;if(g&&g.error&&/404|not found|no such|no encontr/i.test(why(g)+' '+String(g.error)))return 1;return -1;}
 function knownIds(blog,key){const out=[];const T=(LK&&LK.t)||{};const M=(LS.get('rnc_links',{})[blog])||{};(((LK&&LK.k)||{})[key]||[]).forEach(id0=>{const id=String(id0);if(T[id]&&T[id].b===blog&&!out.includes(id))out.push(id);const m=String(M[id]||'').match(/\/(\d{15,})(?:[\/?#]|$)/);if(m&&!out.includes(m[1]))out.push(m[1]);});return out;}
 function roleOf(n){n=String(n||'').toLowerCase();if(!n)return null;if(/chomorphine/.test(n))return 'chomorphine';if(/victim|v[il1]ct[il1]m/.test(n))return 'victims';if(/psychlcreaper|isuggestkilling/.test(n))return 'espejo';if(/choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco/.test(n)&&!/clown|anti/.test(n))return 'choco';return null;}
-function roleT(t){t=String(t||'');if(/syskid/i.test(t))return 'choco';if(/grooming\s+ri\w*|against\s+a\s+grooming|against\s+(choco.?s\s+)?abusers/i.test(t))return 'victims';return null;}
+function roleT(t){t=String(t||'');if(/syskid/i.test(t))return 'choco';if(/grooming\s+ri\w*|against\s+a\s+grooming|against\s+(choco.?s\s+)?abusers|hear\s+your\s+victims/i.test(t))return 'victims';return null;}
 function roleB(n){const r=roleOf(n);if(r)return r;const b=(blogs||[]).find(x=>String(x.name||'').toLowerCase()===String(n||'').toLowerCase());return b?roleT(b.title):null;}
 function myCalc(){const own=blogs.map(b=>String(b.name||'').toLowerCase());const mem=LS.get('rnc_my',{})||{};let ch=false;const out={};new Set(['choco','victims','chomorphine','espejo'].concat(Object.keys(MYREPO||{}),Object.keys(mem))).forEach(r=>{const om0=own.filter(n=>roleB(n)===r);const omT=om0.filter(n=>{const b=blogs.find(x=>String(x.name||'').toLowerCase()===n);return b&&roleT(b.title)===r;});const om=om0.length>1&&omT.length===1?omT:om0;if(om.length===1&&mem[r]!==om[0]&&!(mem[r]&&own.includes(String(mem[r]).toLowerCase())&&roleOf(mem[r])===null)){mem[r]=om[0];ch=true;}
   const cand=[];if(mem[r]&&own.includes(String(mem[r]).toLowerCase()))cand.push(mem[r]);if(om.length===1)cand.push(om[0]);if(mem[r])cand.push(mem[r]);if(MYREPO&&MYREPO[r])cand.push(MYREPO[r]);const v=cand.map(x=>String(x||'').toLowerCase()).find(x=>x&&!DEADB.has(x));if(v)out[r]=v;});if(ch)LS.set('rnc_my',mem);MYB=out;return out;}
 function mySet(r,blog){if(!r||!blog)return;const rb=roleOf(blog);if(rb&&rb!==r)return;const mem=LS.get('rnc_my',{})||{};if(mem[r]!==blog){mem[r]=blog;LS.set('rnc_my',mem);}myCalc();}
 async function deadQ(b){try{const g=await api('/blog/'+b+'/info',{},15000);return !!(g&&g.error&&/404|not found|no such|no encontr/i.test(why(g)+' '+String(g.error)));}catch(e){return false;}}
 async function myCheck(){const own=blogs.map(b=>String(b.name||'').toLowerCase());const mem=LS.get('rnc_my',{})||{};const c=[...new Set(Object.values(mem).concat(Object.values(MYREPO||{})).map(x=>String(x||'').toLowerCase()).filter(Boolean))].filter(n=>!own.includes(n));for(const n of c){if(await deadQ(n))DEADB.add(n);else DEADB.delete(n);}return myCalc();}
+var MYFT={},MYFC=0,MYFBUSY=false;
+async function myFind(cur){if(MYFBUSY)return 0;MYFBUSY=true;let found=0;try{
+  const own=(blogs||[]).map(b=>String(b.name||'').toLowerCase());if(Date.now()-MYFC>120000){MYFC=Date.now();try{await myCheck();}catch(e){}}
+  const need=['choco','victims'].filter(r=>!(MYB&&MYB[r])&&!own.some(n=>roleB(n)===r)&&!(MYFT[r]&&Date.now()-MYFT[r]<600000));if(!need.length)return 0;
+  let P=null;try{P=await prof();}catch(e){}const names=new Set();
+  for(const tag of ['choco situation','choco evidence','antibraincells']){let ps=[];
+    try{const a=await api('/hubs/'+encodeURIComponent(tag)+'/timeline?sort=recent&limit=20');const A=a&&(a.response||a);ps=(A&&A.timeline&&A.timeline.elements)||(A&&A.elements)||[];}catch(e){}
+    if(!ps.length){try{const b=await api('/tagged?tag='+encodeURIComponent(tag)+'&npf=true&limit=20');const B=b&&(b.response||b);ps=(Array.isArray(B)?B:(B&&B.posts)||[]);}catch(e){}}
+    (ps||[]).forEach(e=>{const n=e&&(e.blogName||e.blog_name||(e.blog&&e.blog.name));if(n)names.add(String(n).toLowerCase());});}
+  const nposts=n=>new Set(Object.values(((LS.get('rnc_links',{})||{})[n])||{})).size;
+  for(const r of need){MYFT[r]=Date.now();const S=P&&(P.sets||[]).find(z=>z&&z.id===r);const wantT=String((S&&S.title)||'').trim().toLowerCase();
+    for(const n of names){if(own.includes(n)||DEADB.has(n)||roleOf(n)!==r)continue;let t='';try{const g=await api('/blog/'+n+'/info');const G=g&&(g.response||g);t=String((G&&G.blog&&G.blog.title)||'').trim();}catch(e){}
+      if(!t||!((wantT&&t.toLowerCase()===wantT)||roleT(t)===r))continue;
+      const mem0=(LS.get('rnc_my',{})||{})[r];const n0=nposts(n);mySet(r,n);SIBT=0;try{await sibLearn(cur,true);}catch(e){}
+      if(nposts(n)>=8){found++;break;}
+      {const mem=LS.get('rnc_my',{})||{};if(mem0)mem[r]=mem0;else delete mem[r];LS.set('rnc_my',mem);if(!n0){const AL=LS.get('rnc_links',{})||{};if(AL[n]){delete AL[n];LS.set('rnc_links',AL);}}myCalc();}}}
+ }catch(e){}finally{MYFBUSY=false;}return found;}
 var MVC=null,MVT=0;
 function mvPut(oldId,nu){try{oldId=String(oldId||'');nu=String(nu||'');if(!/^\d{15,}$/.test(oldId)||!nu||new RegExp('/'+oldId+'(?:[/?#]|$)').test(nu))return;const MV=LS.get('rnc_moved',{})||{};MV[oldId]={u:nu,t:Date.now()};const ks=Object.keys(MV);if(ks.length>500){ks.sort((a,b)=>((MV[a]&&MV[a].t)||0)-((MV[b]&&MV[b].t)||0)).slice(0,ks.length-500).forEach(k=>{delete MV[k];});}LS.set('rnc_moved',MV);MVC=null;RVMAP=null;}catch(e){}}
 function movedSet(blog,oldId,nu){try{oldId=String(oldId||'');nu=String(nu||'');if(!oldId||!nu||new RegExp('/'+oldId+'(?:[/?#]|$)').test(nu))return;const AL=LS.get('rnc_links',{})||{};const M=AL[blog];if(M){const rx=new RegExp('/'+oldId+'(?:[/?#]|$)');let c=false;Object.keys(M).forEach(k=>{if(rx.test(String(M[k]))){M[k]=nu;c=true;}});if(c){AL[blog]=M;LS.set('rnc_links',AL);}}
