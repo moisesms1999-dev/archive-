@@ -182,7 +182,7 @@ def main():
         else:
             e=EST.setdefault(blog,{});e['unk']=e.get('unk',0)+1
             if e['unk']==3: out.setdefault('unreadable',[]).append(blog)
-        if st=='down' and APPLY:
+        if st!='up' and APPLY:  # also when it cannot be read: a freshly closed blog keeps answering 'unknown' for a while
             nb=None
             try: nb=discover(fam,{str(v).lower() for v in MY.values() if v})
             except Exception: nb=None
