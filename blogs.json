@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-httpswwwtumblrcommister-morbid83737187270231-30dec",
+  "label": "Choco: anon ask \"https://www.tumblr.com/mister-morbid/837371872702316544/why-…\" (30 dic)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-httpswwwtumblrcommister-morbid83737187270231-30dec/index.html"
+  ]
+ },
+ {
   "name": "choco-you-are-such-a-loser-you-28dec",
   "label": "Choco: anon ask \"You are such a loser 😭 you seriously need to find something…\" (28 dic)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
