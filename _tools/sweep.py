@@ -25,6 +25,19 @@ def status(blog):
     a=subprocess.run(['curl','-sS','-m','30','-o','/dev/null','-w','%{http_code}',f'https://api.tumblr.com/v2/blog/{blog}.tumblr.com/avatar/64'],capture_output=True,text=True).stdout.strip()
     return 'down' if a=='404' else 'unknown'
 TITLE={'choco':re.compile('syskid',re.I),'victims':re.compile(r'grooming\s+ri\w*|against\s+a\s+grooming|against\s+(choco.?s\s+)?abusers',re.I)}
+NAMEOK={'choco':re.compile(r'^(?=.*choco)(?=.*(infini|finity|proshi|chocoli))(?!.*(clown|anti|chomo|shit))',re.I),'victims':re.compile(r'^(?=.*v[il]ct[il]m)(?=.*abu)(?!.*(clown|anti))',re.I)}
+def adopt(MY,fam,nb):
+    """notes a new blog of his in misblogs.json and nombres.json; False (and nothing changed) if either file would break"""
+    try:
+        a=open(R+'/misblogs.json').read();b=open(R+'/nombres.json').read()
+        M=json.loads(a);M[fam]=nb;a2=json.dumps(M,ensure_ascii=False)
+        Nn=json.loads(b);b2=b
+        if nb not in Nn.get('usados',[]):
+            k=b.rstrip().rfind(']');q=b.rfind('"',0,k)
+            b2=b[:q+1]+',\n"'+nb+'"'+b[q+1:]
+            if json.loads(b2).get('usados',[])[-1]!=nb: return False
+        open(R+'/misblogs.json','w').write(a2);open(R+'/nombres.json','w').write(b2);MY[fam]=nb;return True
+    except Exception: return False
 _TAGC={}
 def tag_blogs(tag):
     """names of the blogs with recent posts on a public tag page (no login)"""
@@ -174,14 +187,22 @@ def main():
             try: nb=discover(fam,{str(v).lower() for v in MY.values() if v})
             except Exception: nb=None
             if nb:
-                # found by itself = NOT confirmed: nothing of it enters the buttons or the link table; its posts are only kept aside until he confirms the blog
-                out.setdefault('found',[]).append({'family':fam,'blog':nb});n0=0
-                try:
-                    V2=sb.read_blog(nb);L2,E2=sb.load_entries();mp2,me2=sb.match(V2,E2)
-                    for p2 in V2:
-                        if p2['id'] not in mp2 and stash(nb,p2,'blog encontrado solo, sin confirmar'): n0+=1
-                except BaseException: pass
-                out['skipped'].append({'blog':nb,'id':'blog:'+nb,'why':'parece tu blog nuevo (mismo título y posts del archivo) pero no está confirmado: no lo sigo ni meto nada suyo en los botones hasta que me pases su nombre o un enlace'+(f'; {n0} post(s) suyos guardados aparte' if n0 else '')})
+                V2=[];mp2={}
+                try: V2=sb.read_blog(nb);L2,E2=sb.load_entries();mp2,me2=sb.match(V2,E2)
+                except BaseException: V2=[];mp2={}
+                if len(mp2)>=20 and len(mp2)*5>=len(V2)*4 and fam in NAMEOK and NAMEOK[fam].search(nb) and adopt(MY,fam,nb):
+                    # his title, his name pattern and at least 20 posts of the archive making up 80% of the blog: it is his new blog, noted without waiting for him
+                    out.setdefault('adopted',[]).append({'family':fam,'blog':nb,'matched':len(mp2),'posts':len(V2)})
+                    out['back'].append(nb+' (tu blog nuevo de '+fam+': lo he reconocido solo y ya queda apuntado, no hace falta que me pases el nombre)')
+                    EST[nb]={'st':'up','t':int(time.time())};blog=nb;st='up';out['blogs'][nb]='up'
+                else:
+                    # found by itself but not sure enough = NOT confirmed: nothing of it enters the buttons or the link table; its posts are only kept aside until he confirms the blog
+                    out.setdefault('found',[]).append({'family':fam,'blog':nb});n0=0
+                    try:
+                        for p2 in V2:
+                            if p2['id'] not in mp2 and stash(nb,p2,'blog encontrado solo, sin confirmar'): n0+=1
+                    except BaseException: pass
+                    out['skipped'].append({'blog':nb,'id':'blog:'+nb,'why':'parece tu blog nuevo (mismo título y posts del archivo) pero no está confirmado: no lo sigo ni meto nada suyo en los botones hasta que me pases su nombre o un enlace'+(f'; {n0} post(s) suyos guardados aparte' if n0 else '')})
         if st!='up': continue
         try: V=sb.read_blog(blog)
         except SystemExit: out['blogs'][blog]='unknown';continue
