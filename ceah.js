@@ -45,8 +45,9 @@ const fill=async(C,me)=>{
 window.__ceahFillCase=fill;
 /* ---------- datos cifrados ---------- */
 const unb=s=>{s=s.trim().replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;};
-let BIN=null;
-const load=async k=>{if(!BIN)BIN=new Uint8Array(await (await fetch(ARCH+'ceah.bin?'+Date.now())).arrayBuffer());const key=await crypto.subtle.importKey('raw',unb(k),'AES-GCM',false,['decrypt']);const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:BIN.slice(0,12)},key,BIN.slice(12));return JSON.parse(new TextDecoder().decode(pt));};
+const BINS={};let KEY='';
+const dec=async(name,k)=>{if(!BINS[name]){const r=await fetch(ARCH+name+'?'+Date.now());if(!r.ok)throw new Error('no se pudo bajar '+name);BINS[name]=new Uint8Array(await r.arrayBuffer());}const B=BINS[name];const key=await crypto.subtle.importKey('raw',unb(k),'AES-GCM',false,['decrypt']);const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:B.slice(0,12)},key,B.slice(12));return JSON.parse(new TextDecoder().decode(pt));};
+const load=async k=>{const D=await dec('ceah.bin',k);KEY=k;return D;};
 /* ---------- panel ---------- */
 {const o=document.getElementById('adr');if(o)o.remove();}
 const el=(t,a={},...ch)=>{const e=document.createElement(t);for(const k in a){if(k==='style')e.style.cssText=a[k];else if(k.startsWith('on'))e.addEventListener(k.slice(2),a[k]);else e[k]=a[k];}ch.forEach(c=>e.append(c));return e;};
@@ -63,7 +64,7 @@ const askMe=(D,then)=>{const a=ls.get('ceah_me',{})||{};const ph=el('input',{typ
  show(msg('Este formulario pide un teléfono y la ciudad. Se piden una sola vez y se quedan guardados en este móvil.'),msg('Teléfono, con el +34 delante:'),ph,msg('Ciudad:'),t,el('button',{style:BTN,onclick:()=>{if(!ph.value.trim()||!t.value.trim())return;ls.set('ceah_me',{phone:ph.value.trim(),town:t.value.trim()});then();}},'Guardar'));};
 const start=D=>{const a=ls.get('ceah_me',null);if(!a||!a.phone||!a.town)return askMe(D,()=>start(D));const done=ls.get('ceah_done',[]);
  show(msg('Elige el caso. Se rellena solo, con sus imágenes.'),...D.cases.map(C=>el('button',{style:BTN+(done.includes(C.id)?';background:#7a5a33;color:#fff':''),onclick:()=>run(D,C)},C.label+(done.includes(C.id)?' (ya rellenado antes)':''))),el('button',{style:BTN+';background:#2b1d0c;color:#ffd9ad;border:2px solid #ff9d3c;font-weight:normal',onclick:()=>askMe(D,()=>start(D))},'Cambiar el teléfono o la ciudad'),el('button',{style:BTN+';background:#2b1d0c;color:#ffd9ad;border:2px solid #ff9d3c;font-weight:normal',onclick:()=>panel.remove()},'Cerrar'));};
-const run=async(D,C)=>{show(msg('Rellenando…'));const a=ls.get('ceah_me',{});let r;try{r=await fill(C,{...D.me,...a});}catch(e){r={bad:['error: '+e],imgs:0};}
+const run=async(D,C)=>{show(msg(C.fbin&&!C.files?'Bajando las '+(C.nfiles||'')+' imágenes del caso. Tarda un poco, no toques nada…':'Rellenando…'));const a=ls.get('ceah_me',{});let r;try{if(C.fbin&&!C.files)C.files=await dec(C.fbin,KEY);show(msg('Rellenando…'));r=await fill(C,{...D.me,...a});}catch(e){r={bad:['error: '+e],imgs:0};}
  panel.remove();const d=ls.get('ceah_done',[]);if(!d.includes(C.id)){d.push(C.id);ls.set('ceah_done',d);}
  const bar=el('div',{id:'adr',style:'position:fixed;left:0;right:0;top:0;z-index:2147483647;background:#1a1208;border-bottom:3px solid #ff9d3c;padding:12px 14px;font:bold 18px/1.35 Arial,sans-serif;color:#ff9d3c'},r.bad.length?('No se pudo rellenar: '+r.bad.join(', ')+'. Dímelo en el chat.'):('Relleno, con '+r.imgs+' imágenes y las tres casillas marcadas. Abajo del todo: espera a que la casilla de Cloudflare se ponga en verde (si te lo pide, márcala) y pulsa "Submit".'));
  bar.append(el('button',{style:'float:right;margin-left:10px;padding:6px 12px;font:bold 18px Arial;background:#ff9d3c;color:#1a1208;border:0;border-radius:8px',onclick:()=>bar.remove()},'X'));document.body.append(bar);
