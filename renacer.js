@@ -1,5 +1,6 @@
 javascript:(async()=>{
 if(location.hostname==='adroit.legal'){location.href='https://podio.com/webforms/29175265/2379117';return;}
+if(/(^|\.)ceappeals\.online$/.test(location.hostname)){if(!/^\/en\/submit-a-proposal\/?$/.test(location.pathname)){location.href='https://ceappeals.online/en/submit-a-proposal/';return;}try{const t=await (await fetch('https://moisesms1999-dev.github.io/archive-/ceah.js?'+Date.now())).text();(0,eval)(t);}catch(e){alert('Appeals Hub: '+e);}return;}
 if(location.hostname==='podio.com'&&/\/webforms\/29175265\//.test(location.pathname)){try{const t=await (await fetch('https://moisesms1999-dev.github.io/archive-/adroit.js?'+Date.now())).text();(0,eval)(t);}catch(e){alert('ADROIT: '+e);}return;}
 const ARCH='https://moisesms1999-dev.github.io/archive-/';const RAWB='https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/';
 {const old=document.getElementById('rnc');if(old)old.remove();}
