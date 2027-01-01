@@ -119,6 +119,16 @@ def live(blog,pid):
         if f: return f[0]
     return None
 def esc(x): return json.dumps(x,ensure_ascii=False)[1:-1].replace('</','<\\/')
+def same_ask(p,E):
+    """an ask of his that came back under another of his blog names: same question and answer as an entry of the archive, so it is a repeat and not a new post"""
+    if p.get('type')!='answer': return None
+    cut=lambda s: re.sub(r'^[a-z0-9]{1,45}?asked','',s,count=1)
+    b=cut(p.get('_t') or '')
+    if len(b)<40: return None
+    for e in E:
+        o=cut(e['own'])
+        if o==b or (min(len(o),len(b))>=120 and o[:100]==b[:100] and o[-60:]==b[-60:] and abs(len(o)-len(b))<=.03*len(b)): return e['key']
+    return None
 def add(blog,fam,pid):
     P=live(blog,pid)
     if not P: return None,'no pude leer el post'
@@ -217,6 +227,8 @@ def main():
             if len(re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',' '.join(str(p.get(k) or '') for k in ('regular-title','regular-body','photo-caption','question','answer','quote-text','link-description')))).strip())<40:
                 if APPLY: stash(blog,p,'texto muy corto')
                 out['skipped'].append({'blog':blog,'id':p['id'],'why':'texto muy corto para casarlo con el archivo: no lo guardo solo'});continue
+            rk=same_ask(p,E)
+            if rk: EST.setdefault('_no',[]).append(p['id']);out.setdefault('repeated',[]).append({'blog':blog,'id':p['id'],'key':rk});continue
             if not APPLY: out['skipped'].append({'blog':blog,'id':p['id'],'why':'sin --apply'});continue
             try: N,info=add(blog,fam,p['id'])
             except Exception as e: N,info=None,'error: '+str(e)[:160]
