@@ -2,7 +2,23 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "vlctimsagainstabusers · \"you are so annoying\" (1 ene): el párrafo que añadiste en Choco",
+   "label": "chocoo-proshiip-infinitee · \"you are so annoying\" (1 ene): el cierre de las galletas",
+   "blog": "chocoo-proshiip-infinitee",
+   "id": "837592395169382400",
+   "edits": [],
+   "append": [
+    {
+     "type": "text",
+     "text": "Some of you need to learn when to shut up. Your input is not necessary, is not requested, is not valid, and is not important."
+    },
+    {
+     "type": "text",
+     "text": "Anyway, my cookies and milk are getting cold. 🍪🥛"
+    }
+   ]
+  },
+  {
+   "label": "vlctimsagainstabusers · \"you are so annoying\" (1 ene): tu párrafo de Choco y el cierre de las galletas",
    "blog": "vlctimsagainstabusers",
    "id": "837594507838160896",
    "edits": [],
@@ -33,6 +49,16 @@
       }
      ]
     ]
+   ],
+   "append": [
+    {
+     "type": "text",
+     "text": "Some of you need to learn when to shut up. Your input is not necessary, is not requested, is not valid, and is not important."
+    },
+    {
+     "type": "text",
+     "text": "Anyway, my cookies and milk are getting cold. 🍪🥛"
+    }
    ]
   }
  ]
