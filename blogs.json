@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-your-opps-are-a-mix-of-1jan",
+  "label": "Choco: anon ask \"Your opps are a mix of discount AM from ihnmaims, Sasuke Uch…\" (1 ene)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-your-opps-are-a-mix-of-1jan/index.html"
+  ]
+ },
+ {
   "name": "choco-you-are-so-annoying-please-stop-1jan",
   "label": "Choco: anon ask \"you are so annoying please stop clogging the rq tags omfg no…\" (1 ene)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
