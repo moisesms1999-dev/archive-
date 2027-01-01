@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-yesss-creep-terminated-31dec",
+  "label": "vlctims-against-all-abuusers: 31 dic, anon ask \"YESSS CREEP TERMINATED\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-yesss-creep-terminated-31dec/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-omg-please-first-world-problems-boohoo-31dec",
   "label": "vlctims-against-all-abuusers: 31 dic, infinitey-chocolipsis-proship's ask \"I BEG YOUR FUCKING PARDON? EVERY SINGLE TIME I GET A FOLLOWE…\"",
   "match": "victim",
@@ -3218,7 +3226,8 @@
     538,
     539,
     543,
-    544
+    544,
+    545
    ]
   },
   "strict": true,
