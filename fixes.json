@@ -2,33 +2,73 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "chocoo-proshiip-infinitee · \"you are so annoying\" (1 ene): el cierre de las galletas",
+   "label": "chocoo-proshiip-infinitee · \"you are so annoying\" (1 ene): tres erratas de lo último que añadiste",
    "blog": "chocoo-proshiip-infinitee",
    "id": "837592395169382400",
-   "edits": [],
-   "append": [
-    {
-     "type": "text",
-     "text": "Some of you need to learn when to shut up. Your input is not necessary, is not requested, is not valid, and is not important."
-    },
-    {
-     "type": "text",
-     "text": "Anyway, my cookies and milk are getting cold. 🍪🥛"
-    }
+   "edits": [
+    [
+     "10th time, Nobody",
+     "10th time, nobody"
+    ],
+    [
+     "rq troll today ll I",
+     "rq troll today I"
+    ],
+    [
+     "your community is a joke",
+     "your community is a joke."
+    ]
    ]
   },
   {
-   "label": "vlctimsagainstabusers · \"you are so annoying\" (1 ene): tu párrafo de Choco y el cierre de las galletas",
+   "label": "vlctimsagainstabusers · \"you are so annoying\" (1 ene): dejarlo igual que en Choco, con la imagen",
    "blog": "vlctimsagainstabusers",
    "id": "837594507838160896",
-   "edits": [],
+   "edits": [
+    [
+     "is not necessary, is not requested,",
+     "is not necessary, is not qualified,"
+    ],
+    [
+     "getting cold. 🍪🥛",
+     "getting cold."
+    ]
+   ],
    "rep": [
     [
      "Let's make one thing clear. You are nobody. You speak for nobody. Nobody knows you. You have no presence and no footprint. You are not renowned, remembered, popular, acknowledged, or even remotely interesting, let alone impactful to the digital ecosystem, in this community or any other. You could reincarnate five times, living through whatever background process slop you call your meaningless existence, and you still wouldn't amount, in importance or in anything people care about, to one single spoonful of my cookies and milk.",
      [
       {
+       "type": "image",
+       "media": [
+        {
+         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-you-are-so-annoying-please-stop-1jan/media/837592395169382400_0.jpg"
+        }
+       ]
+      },
+      {
        "type": "text",
-       "text": "Let's make one thing clear. You are infinitely more annoying than anybody you fanboy about, nobody wants you here, in my inbox, I didn't give you the floor, your job is accountability and you spend your life making excuses, your community is worth less than my excrement."
+       "text": "You're beyond annoying in my inbox begging for the 10th time, nobody cares about anything you have to say. We're done with your antics."
+      },
+      {
+       "type": "text",
+       "text": "You are beyond annoying in my inbox. If I wanted to call out another obnoxious rq troll today I'd have called out this pedo again.",
+       "formatting": [
+        {
+         "type": "link",
+         "start": 114,
+         "end": 123,
+         "url": "https://www.tumblr.com/twerpyloserkid"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Let's make one thing clear."
+      },
+      {
+       "type": "text",
+       "text": "You are infinitely more annoying than anybody you fanboy about, nobody wants you here, in my inbox, I didn't give you the floor, your job is accountability and you spend your life making excuses, your community is a joke."
       },
       {
        "type": "text",
@@ -40,12 +80,114 @@
      "Let’s make one thing clear. You are nobody. You speak for nobody. Nobody knows you. You have no presence and no footprint. You are not renowned, remembered, popular, acknowledged, or even remotely interesting, let alone impactful to the digital ecosystem, in this community or any other. You could reincarnate five times, living through whatever background process slop you call your meaningless existence, and you still wouldn’t amount, in importance or in anything people care about, to one single spoonful of my cookies and milk.",
      [
       {
+       "type": "image",
+       "media": [
+        {
+         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-you-are-so-annoying-please-stop-1jan/media/837592395169382400_0.jpg"
+        }
+       ]
+      },
+      {
        "type": "text",
-       "text": "Let's make one thing clear. You are infinitely more annoying than anybody you fanboy about, nobody wants you here, in my inbox, I didn't give you the floor, your job is accountability and you spend your life making excuses, your community is worth less than my excrement."
+       "text": "You're beyond annoying in my inbox begging for the 10th time, nobody cares about anything you have to say. We're done with your antics."
+      },
+      {
+       "type": "text",
+       "text": "You are beyond annoying in my inbox. If I wanted to call out another obnoxious rq troll today I'd have called out this pedo again.",
+       "formatting": [
+        {
+         "type": "link",
+         "start": 114,
+         "end": 123,
+         "url": "https://www.tumblr.com/twerpyloserkid"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Let's make one thing clear."
+      },
+      {
+       "type": "text",
+       "text": "You are infinitely more annoying than anybody you fanboy about, nobody wants you here, in my inbox, I didn't give you the floor, your job is accountability and you spend your life making excuses, your community is a joke."
       },
       {
        "type": "text",
        "text": "You are nobody. You speak for nobody. Nobody knows you. You have no presence and no footprint. You are not renowned, remembered, popular, acknowledged, or even remotely interesting, let alone impactful to the digital ecosystem, in this community or any other. You could reincarnate five times, living through whatever background process slop you call your meaningless existence, and you still wouldn't amount, in importance or in anything people care about, to one single spoonful of my cookies and milk."
+      }
+     ]
+    ],
+    [
+     "Let's make one thing clear. You are infinitely more annoying than anybody you fanboy about, nobody wants you here, in my inbox, I didn't give you the floor, your job is accountability and you spend your life making excuses, your community is worth less than my excrement.",
+     [
+      {
+       "type": "image",
+       "media": [
+        {
+         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-you-are-so-annoying-please-stop-1jan/media/837592395169382400_0.jpg"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "You're beyond annoying in my inbox begging for the 10th time, nobody cares about anything you have to say. We're done with your antics."
+      },
+      {
+       "type": "text",
+       "text": "You are beyond annoying in my inbox. If I wanted to call out another obnoxious rq troll today I'd have called out this pedo again.",
+       "formatting": [
+        {
+         "type": "link",
+         "start": 114,
+         "end": 123,
+         "url": "https://www.tumblr.com/twerpyloserkid"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Let's make one thing clear."
+      },
+      {
+       "type": "text",
+       "text": "You are infinitely more annoying than anybody you fanboy about, nobody wants you here, in my inbox, I didn't give you the floor, your job is accountability and you spend your life making excuses, your community is a joke."
+      }
+     ]
+    ],
+    [
+     "Let’s make one thing clear. You are infinitely more annoying than anybody you fanboy about, nobody wants you here, in my inbox, I didn’t give you the floor, your job is accountability and you spend your life making excuses, your community is worth less than my excrement.",
+     [
+      {
+       "type": "image",
+       "media": [
+        {
+         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-you-are-so-annoying-please-stop-1jan/media/837592395169382400_0.jpg"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "You're beyond annoying in my inbox begging for the 10th time, nobody cares about anything you have to say. We're done with your antics."
+      },
+      {
+       "type": "text",
+       "text": "You are beyond annoying in my inbox. If I wanted to call out another obnoxious rq troll today I'd have called out this pedo again.",
+       "formatting": [
+        {
+         "type": "link",
+         "start": 114,
+         "end": 123,
+         "url": "https://www.tumblr.com/twerpyloserkid"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Let's make one thing clear."
+      },
+      {
+       "type": "text",
+       "text": "You are infinitely more annoying than anybody you fanboy about, nobody wants you here, in my inbox, I didn't give you the floor, your job is accountability and you spend your life making excuses, your community is a joke."
       }
      ]
     ]
@@ -53,11 +195,11 @@
    "append": [
     {
      "type": "text",
-     "text": "Some of you need to learn when to shut up. Your input is not necessary, is not requested, is not valid, and is not important."
+     "text": "Some of you need to learn when to shut up. Your input is not necessary, is not qualified, is not valid, and is not important."
     },
     {
      "type": "text",
-     "text": "Anyway, my cookies and milk are getting cold. 🍪🥛"
+     "text": "Anyway, my cookies and milk are getting cold."
     }
    ]
   }
