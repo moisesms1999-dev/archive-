@@ -33,7 +33,7 @@
    ]
   },
   {
-   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): lo de las opiniones al principio, la frase de la broma y las erratas",
+   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): la hoja de Mirmo con el orden entero, las opiniones al principio y las erratas",
    "blog": "vlctimsagainstabusers",
    "id": "837672553360326656",
    "edits": [
@@ -96,6 +96,19 @@
       "m:d67eb735ae1e53b829b72cceffdf0a32"
      ],
      "before": "Photographic evidence sent by Choco."
+    }
+   ],
+   "swapimg": [
+    {
+     "from": [
+      2044,
+      1524
+     ],
+     "to": [
+      1979,
+      3072
+     ],
+     "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_m_mirmo3.jpg"
     }
    ]
   }
