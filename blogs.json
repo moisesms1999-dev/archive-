@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan",
+  "label": "vlctimsagainstabusers: 2 ene, anon ask \"Yo anon, that's a rape apologist you're asking about the per…\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-i-have-a-shattered-humerus-ive-2jan",
   "label": "vlctimsagainstabusers: 2 ene, chocoo-proshiip-infinitee's ask \"I have a shattered humerus. I've shown it, I've proven it, a…\"",
   "match": "victim",
@@ -3242,7 +3250,8 @@
     538,
     539,
     549,
-    550
+    550,
+    551
    ]
   },
   "strict": true,
