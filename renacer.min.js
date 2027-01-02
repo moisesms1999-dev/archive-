@@ -419,7 +419,7 @@ try{const cbx=$('div',{style:'background:#2a1f0b;border:3px solid #ffb02a;border
    if(it.full){const tx=(P.content||[]).filter(x=>x&&x.type==='text').map(x=>String(x.text||'').slice(0,40));const ex=it.full.expect||[];if(tx.length!==ex.length||tx.some((t,k)=>t!==ex[k])){fxst.textContent='= Has editado el post desde que lo preparé, así que no lo toco para no pisar lo nuevo. Pásame el enlace otra vez.';b.disabled=false;return;}
     const FB={};const FTR=(P.trail||[]).length;if(FTR){const PR=await parentOf(P,it);if(!PR){fxst.textContent='✗ Es un reblog y no pude leer el post de arriba de la cadena ('+(parentOf.miss||'?')+'). No he tocado nada.';b.disabled=false;return;}Object.assign(FB,PR);}
     const LAY=(it.full.layout||[]).map(l=>{const o=Object.assign({},l);if(o.truncateAfter!=null&&o.truncate_after==null){o.truncate_after=o.truncateAfter;}delete o.truncateAfter;return o;});
-    const putC=async(C,lay)=>api('/blog/'+it.blog+'/posts/'+it.id,{method:'PUT',body:{...FB,content:C,layout:lay,tags:(P.tags||[]).join(',')}},180000);
+    const putC=async(C,lay)=>api('/blog/'+it.blog+'/posts/'+it.id,{method:'PUT',body:{...FB,content:C,layout:lay,tags:[...new Set([...(P.tags||[]),...(it.full.tagadd||[])])].join(',')}},180000);
     const raw=x=>{try{return JSON.stringify(x&&(x.body||x.detail||x)).slice(0,260);}catch(e){return '';}};
     const ytid=u=>{const m=String(u||'').match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/);return m&&m[1];};
     const hasV=it.full.content.some(x=>x&&x.type==='video');

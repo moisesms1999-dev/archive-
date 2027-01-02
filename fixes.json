@@ -2,28 +2,22 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "id": "nuevo-edad-de-consentimiento",
+   "label": "chocoo-proshiip-infinitee · \"Anon, I saw\": tu texto arreglado, las 7 hojas de Gravekandy y los tags. Mismo post, no publica otro",
    "blog": "chocoo-proshiip-infinitee",
-   "label": "chocoo-proshiip-infinitee · POST NUEVO: Gravekandy y su texto sobre la edad de consentimiento, en rojo (7 hojas)",
-   "rebl": {
-    "nuevo": true,
-    "key": "aoc-2ene",
-    "tags": [
-     "Xo-gravekandy",
-     "Mister-morbid",
-     "Gravekandy",
-     "Choco situation",
-     "Antibraincells"
+   "id": "837701576359542784",
+   "full": {
+    "expect": [
+     "Anon, I saw. A sexual predator trying to"
     ],
     "content": [
      {
       "type": "text",
-      "text": "Gravekandy talking about age of consent and predators is foul beyond fucking belief.",
+      "text": "Anon, I saw. A sexual predator trying to (incorrectly) cite the AOC and pass “raising it is bad” off as informed consent, to hide that he’s a predator, isn’t new. He’s not slick.",
       "formatting": [
        {
         "type": "color",
         "start": 0,
-        "end": 84,
+        "end": 178,
         "hex": "#ff4930"
        }
       ],
@@ -31,12 +25,36 @@
      },
      {
       "type": "text",
-      "text": "He calls himself a nepiophile and he put his own age of attraction at “1-5”. On the first day of 2027 he sat down and wrote a whole essay about age of consent laws. This is all of it, from his first line to his tags, with the corrections in red:",
+      "text": "This is Gravekandy, a man who calls himself a nepiophile and who put his own age of attraction at “1-5”. He’s mixing up two different things on purpose. One: predators go after people who just turned 18. Two: raising the age of consent is dangerous. The first one is true. The second one is what he came to say, and he’s hoping that nobody notices that one doesn’t prove the other.",
       "formatting": [
        {
         "type": "color",
         "start": 0,
-        "end": 245,
+        "end": 381,
+        "hex": "#ff4930"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "He does all of that while he misquotes the law itself, and with the track record that he has. It’s just another form of sexual manipulation, hidden as “pro-kink”. He isn’t even pro-kink, because he has kinkshamed actual people. And liking minors and fetish mining from them is not a kink.",
+      "formatting": [
+       {
+        "type": "color",
+        "start": 0,
+        "end": 288,
+        "hex": "#ff4930"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "The jokes already write themselves, but yeah. This is everything that he wrote, from his first line to his tags, with the corrections in red:",
+      "formatting": [
+       {
+        "type": "color",
+        "start": 0,
+        "end": 141,
         "hex": "#ff4930"
        }
       ]
@@ -168,6 +186,13 @@
       "url": "https://docs.google.com/document/d/1QVxdKVDTm9uPe2M_GNgpGw20PpNXY6uI/edit?usp=drivesdk&ouid=104612574794356562613&rtpof=true&sd=true",
       "title": "Masterdoc of evidence against Gravekandy, Proship Froggo, H28731, and a grooming ring in the Choco situation"
      }
+    ],
+    "layout": [],
+    "tagadd": [
+     "Xo-gravekandy",
+     "Mister-morbid",
+     "Gravekandy",
+     "Antibraincells"
     ]
    }
   },
