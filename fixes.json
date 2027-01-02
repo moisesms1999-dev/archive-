@@ -2,7 +2,7 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "vlctimsagainstabusers · REBLOG de \"Yo anon\" (2 ene): añade la cuadrícula de Proxy Galaxy (12 en total). El mismo post, no sale uno nuevo",
+   "label": "vlctimsagainstabusers · REBLOG de \"Yo anon\" (2 ene): añade Proxy Galaxy y la hoja de Nier, Froggo y Gravekandy en tus DMs (13 imágenes). El mismo post, no sale uno nuevo",
    "blog": "vlctimsagainstabusers",
    "id": "837696510148952064",
    "full": {
@@ -171,6 +171,26 @@
       "media": [
        {
         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_09.jpg"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "Choco had every one of them cornered at least once, and this is what came out of their mouths:",
+      "formatting": [
+       {
+        "type": "color",
+        "start": 0,
+        "end": 94,
+        "hex": "#ff4930"
+       }
+      ]
+     },
+     {
+      "type": "image",
+      "media": [
+       {
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_mercy.jpg"
        }
       ]
      },
