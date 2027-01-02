@@ -43,26 +43,6 @@
      [
       {
        "type": "text",
-       "text": "This is that conversation. A child saying they were forced, and what they got told for it:",
-       "formatting": [
-        {
-         "type": "color",
-         "start": 0,
-         "end": 90,
-         "hex": "#ff4930"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_tyler.jpg"
-        }
-       ]
-      },
-      {
-       "type": "text",
        "text": "This is how that child got answered. Both usernames are covered, because both of them are minors.",
        "formatting": [
         {
