@@ -33,7 +33,7 @@
    ]
   },
   {
-   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): las 10 hojas de M a dos columnas, las opiniones al principio y las erratas",
+   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): las 11 hojas de M a dos columnas, las opiniones al principio y las erratas",
    "blog": "vlctimsagainstabusers",
    "id": "837672553360326656",
    "edits": [
@@ -100,6 +100,14 @@
          "start": 0,
          "end": 145,
          "hex": "#ff4930"
+        }
+       ]
+      },
+      {
+       "type": "image",
+       "media": [
+        {
+         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h11_admit.jpg"
         }
        ]
       },
@@ -179,7 +187,7 @@
        "type": "image",
        "media": [
         {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h06b_projection.jpg"
+         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h06c_projection.jpg"
         }
        ]
       },
