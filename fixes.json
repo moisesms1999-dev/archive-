@@ -33,7 +33,7 @@
    ]
   },
   {
-   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): erratas de lo que añadiste a mano",
+   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): lo de las opiniones al principio y las erratas",
    "blog": "vlctimsagainstabusers",
    "id": "837672553360326656",
    "edits": [
@@ -84,6 +84,15 @@
       }
      ]
     ]
+   ],
+   "mv": [
+    {
+     "ids": [
+      "t:Ditto, Choco made it crystal clear.",
+      "m:d67eb735ae1e53b829b72cceffdf0a32"
+     ],
+     "before": "Photographic evidence sent by Choco."
+    }
    ]
   }
  ]
