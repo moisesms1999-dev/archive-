@@ -2,7 +2,7 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "chocoo-proshiip-infinitee · \"Anon, I saw\": tu texto arreglado, las 7 hojas de Gravekandy y los tags. Mismo post, no publica otro",
+   "label": "chocoo-proshiip-infinitee · \"Anon, I saw\": tu texto arreglado, las 9 hojas de Gravekandy y los tags. Mismo post, no publica otro",
    "blog": "chocoo-proshiip-infinitee",
    "id": "837701576359542784",
    "full": {
@@ -93,6 +93,46 @@
      },
      {
       "type": "text",
+      "text": "Choco went and checked every legal claim in that essay, one by one. This is what the actual law says, with the page of each source:",
+      "formatting": [
+       {
+        "type": "color",
+        "start": 0,
+        "end": 131,
+        "hex": "#ff4930"
+       }
+      ]
+     },
+     {
+      "type": "image",
+      "media": [
+       {
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_doj.jpg"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "And this is the worst one. He told everybody that teaching kids about safe touch “only encourages kids to keep secrets”:",
+      "formatting": [
+       {
+        "type": "color",
+        "start": 0,
+        "end": 120,
+        "hex": "#ff4930"
+       }
+      ]
+     },
+     {
+      "type": "image",
+      "media": [
+       {
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_secrets.jpg"
+       }
+      ]
+     },
+     {
+      "type": "text",
       "text": "And this is the same man, on the same blog, on the days when he isn’t pretending to care about kids:",
       "formatting": [
        {
@@ -107,7 +147,7 @@
       "type": "image",
       "media": [
        {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_essay_law.jpg"
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_essay_v3.jpg"
        }
       ]
      },
