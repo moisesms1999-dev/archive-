@@ -1,5 +1,13 @@
 [
  {
+  "name": "victimsagainstabusers-no-dead-isnt-enough-if-killing-2jan",
+  "label": "vlctimsagainstabusers: 2 ene, chocoo-proshiip-infinitee's ask \"No.\"",
+  "match": "victim",
+  "pages": [
+   "victimsagainstabusers-no-dead-isnt-enough-if-killing-2jan/index.html"
+  ]
+ },
+ {
   "name": "choco-what-was-that-mustve-been-a-2jan",
   "label": "Choco: \"What was that? Must've been a mosquito, anyway\" (2 ene)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
@@ -3224,7 +3232,8 @@
     536,
     537,
     538,
-    539
+    539,
+    549
    ]
   },
   "strict": true,
@@ -3271,7 +3280,8 @@
     536,
     537,
     538,
-    539
+    539,
+    549
    ]
   }
  },
