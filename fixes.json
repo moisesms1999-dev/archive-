@@ -2,29 +2,28 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "vlctimsagainstabusers · REBLOG de \"Yo anon\" (2 ene): Proxy Galaxy con sus tres blogs, Nier y Froggo en tus DMs, dos hojas de Nier y dos de Gravekandy (17 imágenes). Mismo post, no publica otro",
-   "blog": "vlctimsagainstabusers",
-   "id": "837696510148952064",
-   "full": {
-    "expect": [
-     "All of them together, and they still cou",
-     "They had several campaigns, a grooming r",
-     "There are hundreds upon thousands of the",
-     "These are 88 stills, out of more than 17",
-     "Running is the only sport they practice.",
-     "And when Choco isn’t the one saying it, ",
-     "46 minutes of Choco calling out a choc-f",
-     "That’s everything they did, and this pos"
+   "id": "nuevo-edad-de-consentimiento",
+   "blog": "chocoo-proshiip-infinitee",
+   "label": "chocoo-proshiip-infinitee · POST NUEVO: Gravekandy y su texto sobre la edad de consentimiento, en rojo (7 hojas)",
+   "rebl": {
+    "nuevo": true,
+    "key": "aoc-2ene",
+    "tags": [
+     "Xo-gravekandy",
+     "Mister-morbid",
+     "Gravekandy",
+     "Choco situation",
+     "Antibraincells"
     ],
     "content": [
      {
       "type": "text",
-      "text": "All of them together, and they still couldn’t beat one Choco.",
+      "text": "Gravekandy talking about age of consent and predators is foul beyond fucking belief.",
       "formatting": [
        {
         "type": "color",
         "start": 0,
-        "end": 61,
+        "end": 84,
         "hex": "#ff4930"
        }
       ],
@@ -32,36 +31,12 @@
      },
      {
       "type": "text",
-      "text": "They had several campaigns, a grooming ring, burners, private channels and entire documents, against one single syskid. And it’s the syskid who’s still here with the receipts.",
+      "text": "He calls himself a nepiophile and he put his own age of attraction at “1-5”. On the first day of 2027 he sat down and wrote a whole essay about age of consent laws. This is all of it, from his first line to his tags, with the corrections in red:",
       "formatting": [
        {
         "type": "color",
         "start": 0,
-        "end": 175,
-        "hex": "#ff4930"
-       }
-      ]
-     },
-     {
-      "type": "text",
-      "text": "There are hundreds upon thousands of them. It’s an immeasurable amount of evidence against this group, and they tried their absolute hardest to bury it and to make everybody forget about it. They couldn’t even do that right.",
-      "formatting": [
-       {
-        "type": "color",
-        "start": 0,
-        "end": 224,
-        "hex": "#ff4930"
-       }
-      ]
-     },
-     {
-      "type": "text",
-      "text": "These are 90 stills, out of more than 170 of Choco’s videos. It’s the free sample:",
-      "formatting": [
-       {
-        "type": "color",
-        "start": 0,
-        "end": 82,
+        "end": 245,
         "hex": "#ff4930"
        }
       ]
@@ -70,7 +45,7 @@
       "type": "image",
       "media": [
        {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_01.jpg"
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_1.jpg"
        }
       ]
      },
@@ -78,7 +53,7 @@
       "type": "image",
       "media": [
        {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_02.jpg"
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_2.jpg"
        }
       ]
      },
@@ -86,18 +61,26 @@
       "type": "image",
       "media": [
        {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_03.jpg"
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_3.jpg"
+       }
+      ]
+     },
+     {
+      "type": "image",
+      "media": [
+       {
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_4.jpg"
        }
       ]
      },
      {
       "type": "text",
-      "text": "Running is the only sport they practice. They skip every point that doesn’t let them deflect, they misconstrue the next one, they lie about the rest, and then they play the victim of the person they did it to:",
+      "text": "And this is the same man, on the same blog, on the days when he isn’t pretending to care about kids:",
       "formatting": [
        {
         "type": "color",
         "start": 0,
-        "end": 209,
+        "end": 100,
         "hex": "#ff4930"
        }
       ]
@@ -106,26 +89,18 @@
       "type": "image",
       "media": [
        {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_04.jpg"
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "media": [
-       {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_05.jpg"
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_essay.jpg"
        }
       ]
      },
      {
       "type": "text",
-      "text": "And this is the kind of person who was going to “expose” Choco:",
+      "text": "He also has opinions about grooming, about safe touch and about what teenagers do. Nobody asked him about any of the three:",
       "formatting": [
        {
         "type": "color",
         "start": 0,
-        "end": 63,
+        "end": 123,
         "hex": "#ff4930"
        }
       ]
@@ -134,26 +109,18 @@
       "type": "image",
       "media": [
        {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_06.jpg"
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "media": [
-       {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_07.jpg"
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_dm.jpg"
        }
       ]
      },
      {
       "type": "text",
-      "text": "And when Choco isn’t the one saying it, they say it themselves:",
+      "text": "And in case somebody wants to hear it from him, they already asked him:",
       "formatting": [
        {
         "type": "color",
         "start": 0,
-        "end": 63,
+        "end": 71,
         "hex": "#ff4930"
        }
       ]
@@ -162,126 +129,35 @@
       "type": "image",
       "media": [
        {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_08.jpg"
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "media": [
-       {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_09.jpg"
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_yeah.jpg"
        }
       ]
      },
      {
       "type": "text",
-      "text": "Choco had every one of them cornered at least once, and this is what came out of their mouths:",
+      "text": "This is only what he wrote about himself, in his own words and on his own blogs. There’s more of it here:",
       "formatting": [
        {
         "type": "color",
         "start": 0,
-        "end": 94,
+        "end": 105,
         "hex": "#ff4930"
        }
       ]
      },
      {
-      "type": "image",
-      "media": [
-       {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_mercy.jpg"
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "media": [
-       {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_vents.jpg"
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "media": [
-       {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_self.jpg"
-       }
-      ]
+      "type": "link",
+      "url": "https://www.tumblr.com/chocoo-proshiip-infinitee/837585831403339776",
+      "title": "“pedo” “uh…yeah?” Gravekandy as mister-morbid, in his own posts"
      },
      {
       "type": "text",
-      "text": "And Gravekandy, who says that he’s making a fool of himself “for like, the fifth time now”:",
+      "text": "Every time that he opens his mouth about children he makes the case against himself, and he does it for free. M’s Ruling on Gravekandy: GUILTY.",
       "formatting": [
        {
         "type": "color",
         "start": 0,
-        "end": 91,
-        "hex": "#ff4930"
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "media": [
-       {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_quits.jpg"
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "media": [
-       {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_yeah.jpg"
-       }
-      ]
-     },
-     {
-      "type": "text",
-      "text": "46 minutes of Choco calling out a choc-full box of their lies, misinformation and misinterpretation, and they tapped out at minute 5. Since then it’s been more misinformation, a conspiracy theory or a brand new deflection, depending on the day:",
-      "formatting": [
-       {
-        "type": "color",
-        "start": 0,
-        "end": 244,
-        "hex": "#ff4930"
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "media": [
-       {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_10.jpg"
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "media": [
-       {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_11.jpg"
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "media": [
-       {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_12.jpg"
-       }
-      ]
-     },
-     {
-      "type": "text",
-      "text": "That’s everything they did, and this post is everything they have to show for it. They can address it, or they can keep running. M’s Ruling on the whole campaign: GUILTY.",
-      "formatting": [
-       {
-        "type": "color",
-        "start": 0,
-        "end": 170,
+        "end": 143,
         "hex": "#ff4930"
        }
       ],
@@ -291,14 +167,8 @@
       "type": "link",
       "url": "https://docs.google.com/document/d/1QVxdKVDTm9uPe2M_GNgpGw20PpNXY6uI/edit?usp=drivesdk&ouid=104612574794356562613&rtpof=true&sd=true",
       "title": "Masterdoc of evidence against Gravekandy, Proship Froggo, H28731, and a grooming ring in the Choco situation"
-     },
-     {
-      "type": "link",
-      "url": "https://docs.google.com/document/d/1XT2OWC2wTr0A4Nla87sOl0ZTVivAEFNh/edit?usp=drivesdk&ouid=104612574794356562613&rtpof=true&sd=true",
-      "title": "All videos.docx"
      }
-    ],
-    "layout": []
+    ]
    }
   },
   {
