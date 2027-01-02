@@ -33,7 +33,7 @@
    ]
   },
   {
-   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): todas las capturas (Tyler, el estudio, Mirmo y cuatro hojas de M)",
+   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): todas las capturas (Tyler, el estudio, Mirmo, tu PROJECTION y cuatro hojas de M)",
    "blog": "vlctimsagainstabusers",
    "id": "837672553360326656",
    "edits": [],
@@ -43,12 +43,12 @@
      [
       {
        "type": "text",
-       "text": "This is how that child got answered. Both usernames are covered, because both of them are minors.",
+       "text": "This is how that child got answered.",
        "formatting": [
         {
          "type": "color",
          "start": 0,
-         "end": 97,
+         "end": 36,
          "hex": "#ff4930"
         }
        ]
@@ -211,6 +211,14 @@
        "media": [
         {
          "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_m_mirmo2.jpg"
+        }
+       ]
+      },
+      {
+       "type": "image",
+       "media": [
+        {
+         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_projection.jpg"
         }
        ]
       },
