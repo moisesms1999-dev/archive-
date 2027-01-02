@@ -2,7 +2,7 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "vlctimsagainstabusers · REBLOG de \"Yo anon\" (2 ene): añade Proxy Galaxy y la hoja de Nier, Froggo y Gravekandy en tus DMs (13 imágenes). El mismo post, no sale uno nuevo",
+   "label": "vlctimsagainstabusers · REBLOG de \"Yo anon\" (2 ene): Proxy Galaxy con sus tres blogs, la hoja de Nier y Froggo en tus DMs y la de Gravekandy (14 imágenes). Mismo post, no publica otro",
    "blog": "vlctimsagainstabusers",
    "id": "837696510148952064",
    "full": {
@@ -191,6 +191,26 @@
       "media": [
        {
         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_mercy.jpg"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "And Gravekandy, who says that he’s making a fool of himself “for like, the fifth time now”:",
+      "formatting": [
+       {
+        "type": "color",
+        "start": 0,
+        "end": 91,
+        "hex": "#ff4930"
+       }
+      ]
+     },
+     {
+      "type": "image",
+      "media": [
+       {
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_quits.jpg"
        }
       ]
      },
