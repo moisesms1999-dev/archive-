@@ -90,6 +90,14 @@
        "type": "image",
        "media": [
         {
+         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_shift.jpg"
+        }
+       ]
+      },
+      {
+       "type": "image",
+       "media": [
+        {
          "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_22.jpg"
         }
        ]
@@ -185,34 +193,6 @@
          "start": 0,
          "end": 943,
          "hex": "#ff4930"
-        }
-       ]
-      },
-      {
-       "type": "text",
-       "text": "In their own words, 26 November and 6 December 2025 (cropped):",
-       "formatting": [
-        {
-         "type": "color",
-         "start": 0,
-         "end": 62,
-         "hex": "#ff4930"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_funny_1.jpg"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_funny_2.jpg"
         }
        ]
       },
