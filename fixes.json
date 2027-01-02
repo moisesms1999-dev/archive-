@@ -2,7 +2,7 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "chocoo-proshiip-infinitee · \"Anon, I saw\": tu texto arreglado, las 9 hojas de Gravekandy y los tags. Mismo post, no publica otro",
+   "label": "chocoo-proshiip-infinitee · \"Anon, I saw\": tu texto arreglado, tu párrafo nuevo, las 10 hojas de Gravekandy y los tags. Mismo post, no publica otro",
    "blog": "chocoo-proshiip-infinitee",
    "id": "837701576359542784",
    "full": {
@@ -191,6 +191,26 @@
       "media": [
        {
         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_dm.jpg"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "And reblogging from minors was never an accident. He did it on one blog, he got caught, and he did it again on the next one. His Inkbunny was open to them too:",
+      "formatting": [
+       {
+        "type": "color",
+        "start": 0,
+        "end": 159,
+        "hex": "#ff4930"
+       }
+      ]
+     },
+     {
+      "type": "image",
+      "media": [
+       {
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/choco-gravekandy-age-of-consent-essay-2jan/media/aoc_minors.jpg"
        }
       ]
      },
