@@ -246,7 +246,7 @@
    ]
   },
   {
-   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): REBLOG del mismo post con las 11 cuadrículas de tus vídeos · DESPUÉS DEL DE ARRIBA",
+   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): REBLOG del mismo post con las 12 cuadrículas de tus vídeos · DESPUÉS DEL DE ARRIBA",
    "blog": "vlctimsagainstabusers",
    "id": "837672553360326656",
    "rebl": {
@@ -292,7 +292,7 @@
      },
      {
       "type": "text",
-      "text": "These are 88 stills, out of more than 170 of Choco’s videos. It’s the free sample:",
+      "text": "These are 90 stills, out of more than 170 of Choco’s videos. It’s the free sample:",
       "formatting": [
        {
         "type": "color",
@@ -355,10 +355,30 @@
       ]
      },
      {
+      "type": "text",
+      "text": "And this is the kind of person who was going to “expose” Choco:",
+      "formatting": [
+       {
+        "type": "color",
+        "start": 0,
+        "end": 63,
+        "hex": "#ff4930"
+       }
+      ]
+     },
+     {
       "type": "image",
       "media": [
        {
         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_06.jpg"
+       }
+      ]
+     },
+     {
+      "type": "image",
+      "media": [
+       {
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_07.jpg"
        }
       ]
      },
@@ -378,7 +398,7 @@
       "type": "image",
       "media": [
        {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_07.jpg"
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_08.jpg"
        }
       ]
      },
@@ -386,7 +406,7 @@
       "type": "image",
       "media": [
        {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_08.jpg"
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_09.jpg"
        }
       ]
      },
@@ -406,14 +426,6 @@
       "type": "image",
       "media": [
        {
-        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_09.jpg"
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "media": [
-       {
         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_10.jpg"
        }
       ]
@@ -423,6 +435,14 @@
       "media": [
        {
         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_11.jpg"
+       }
+      ]
+     },
+     {
+      "type": "image",
+      "media": [
+       {
+        "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/roast_12.jpg"
        }
       ]
      },
