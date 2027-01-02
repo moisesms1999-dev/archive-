@@ -2,256 +2,20 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "chocoo-proshiip-infinitee · \"you are so annoying\" (1 ene): tres erratas de lo último que añadiste",
-   "blog": "chocoo-proshiip-infinitee",
-   "id": "837592395169382400",
-   "edits": [
-    [
-     "10th time, Nobody",
-     "10th time, nobody"
-    ],
-    [
-     "rq troll today ll I",
-     "rq troll today I"
-    ],
-    [
-     "your community is a joke",
-     "your community is a joke."
-    ]
-   ]
-  },
-  {
-   "label": "chocoo-proshiip-infinitee · \"Okay, I'm going to have fun\": el enlace de la tesis (Drouin) estaba roto",
-   "blog": "chocoo-proshiip-infinitee",
-   "id": "837585809232347136",
-   "edits": [],
-   "links": [
-    [
-     "https://scholarworks.bgsu.edu/eng_diss/98",
-     "https://rave.ohiolink.edu/etdc/view?acc_num=bgsu1616713288586229"
-    ]
-   ]
-  },
-  {
-   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): las 11 hojas de M con las frases nuevas, las opiniones al principio y las erratas · PRIMERO ESTE",
+   "label": "vlctimsagainstabusers · REBLOG de \"Yo anon\" (2 ene): añade la cuadrícula de Proxy Galaxy (12 en total). El mismo post, no sale uno nuevo",
    "blog": "vlctimsagainstabusers",
-   "id": "837672553360326656",
-   "edits": [
-    [
-     "shiftingshadownerd is 22 by their own bio, and",
-     "shiftingshadownerd, 22 by their own bio, and"
+   "id": "837696510148952064",
+   "full": {
+    "expect": [
+     "All of them together, and they still cou",
+     "They had several campaigns, a grooming r",
+     "There are hundreds upon thousands of the",
+     "These are 88 stills, out of more than 17",
+     "Running is the only sport they practice.",
+     "And when Choco isn’t the one saying it, ",
+     "46 minutes of Choco calling out a choc-f",
+     "That’s everything they did, and this pos"
     ],
-    [
-     "asks and comments  to a minor. ",
-     "asks and comments to a minor."
-    ],
-    [
-     "With Antishippers from this very group",
-     "Antishippers from this very group"
-    ],
-    [
-     "private sexual DMs  with an adult sexualizing Choco without consent and spread them",
-     "private sexual DMs with an adult who was sexualizing Choco, without consent, and spread them"
-    ],
-    [
-     "To add insult to injury Gravekandy",
-     "To add insult to injury, Gravekandy"
-    ],
-    [
-     "fetish mining from real world minors",
-     "fetish mining from real-world minors"
-    ],
-    [
-     "Jokes write themselves. It was answered in full here:",
-     "Jokes write themselves."
-    ],
-    [
-     "Jokes write themselves.",
-     "They found the joke funny until the joke was turned on them, and then they played the victim. Jokes write themselves."
-    ]
-   ],
-   "rep": [
-    [
-     ".",
-     [
-      {
-       "type": "text",
-       "text": "It was answered in full here:",
-       "formatting": [
-        {
-         "type": "color",
-         "start": 0,
-         "end": 29,
-         "hex": "#ff4930"
-        }
-       ]
-      }
-     ]
-    ],
-    [
-     "The summer situation. proship-froggo, another grown adult, leaked Choco's adult account to an audience with minors in it. On 19 June 2025 came the threat, in public: \"I have so so so many screenshots\", \"Babes, I have all of that <3\". On 21 June 2025 came the demand, in writing: take it all down and leave us alone. A threat to expose sexual material plus a demand is sextortion. That is the definition, those are the captures, and that is a crime. M's Ruling: GUILTY.",
-     [
-      {
-       "type": "text",
-       "text": "That account spent three weeks defending the laugh. On the left, what they typed. On the right, why they shouldn’t have:",
-       "formatting": [
-        {
-         "type": "color",
-         "start": 0,
-         "end": 120,
-         "hex": "#ff4930"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h11_admit.jpg"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h02_fiction.jpg"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h10_publicity.jpg"
-        }
-       ]
-      },
-      {
-       "type": "text",
-       "text": "Then it was “trying to kill people”. They lasted one day before the “LMFAOOOO”:",
-       "formatting": [
-        {
-         "type": "color",
-         "start": 0,
-         "end": 79,
-         "hex": "#ff4930"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h03_murder.jpg"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h04_strobes.jpg"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h08_cosmic.jpg"
-        }
-       ]
-      },
-      {
-       "type": "text",
-       "text": "And this is the rest of the group, with names and dates. It took all of them, and it still wasn’t enough:",
-       "formatting": [
-        {
-         "type": "color",
-         "start": 0,
-         "end": 105,
-         "hex": "#ff4930"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h05_liars.jpg"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h06c_projection.jpg"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h07_harassment.jpg"
-        }
-       ]
-      },
-      {
-       "type": "image",
-       "media": [
-        {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h09_fourteen.jpg"
-        }
-       ]
-      },
-      {
-       "type": "text",
-       "text": "The summer situation. proship-froggo, another grown adult, leaked Choco's adult account to an audience with minors in it. On 19 June 2025 came the threat, in public: \"I have so so so many screenshots\", \"Babes, I have all of that <3\". On 21 June 2025 came the demand, in writing: take it all down and leave us alone. A threat to expose sexual material plus a demand is sextortion. That is the definition, those are the captures, and that is a crime. M's Ruling: GUILTY.",
-       "formatting": [
-        {
-         "type": "color",
-         "start": 0,
-         "end": 468,
-         "hex": "#ff4930"
-        }
-       ]
-      }
-     ]
-    ]
-   ],
-   "mv": [
-    {
-     "ids": [
-      "t:Ditto, Choco made it crystal clear.",
-      "m:d67eb735ae1e53b829b72cceffdf0a32"
-     ],
-     "before": "Photographic evidence sent by Choco."
-    }
-   ],
-   "swapimg": [
-    {
-     "from": [
-      2044,
-      1524
-     ],
-     "to": [
-      1775,
-      3068
-     ],
-     "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_h01_trauma.jpg"
-    }
-   ]
-  },
-  {
-   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): REBLOG del mismo post con las 12 cuadrículas de tus vídeos · DESPUÉS DEL DE ARRIBA",
-   "blog": "vlctimsagainstabusers",
-   "id": "837672553360326656",
-   "rebl": {
-    "key": "grids2jan",
-    "need": "That account spent three weeks defending the laugh.",
     "content": [
      {
       "type": "text",
@@ -470,14 +234,39 @@
       "title": "All videos.docx"
      }
     ],
-    "tags": [
-     "🍥 tea time !",
-     "c.hoco",
-     "Antibraincells",
-     "Choco situation",
-     "Hundreds upon thousands of receipts"
-    ]
+    "layout": []
    }
+  },
+  {
+   "label": "chocoo-proshiip-infinitee · \"you are so annoying\" (1 ene): tres erratas de lo último que añadiste",
+   "blog": "chocoo-proshiip-infinitee",
+   "id": "837592395169382400",
+   "edits": [
+    [
+     "10th time, Nobody",
+     "10th time, nobody"
+    ],
+    [
+     "rq troll today ll I",
+     "rq troll today I"
+    ],
+    [
+     "your community is a joke",
+     "your community is a joke."
+    ]
+   ]
+  },
+  {
+   "label": "chocoo-proshiip-infinitee · \"Okay, I'm going to have fun\": el enlace de la tesis (Drouin) estaba roto",
+   "blog": "chocoo-proshiip-infinitee",
+   "id": "837585809232347136",
+   "edits": [],
+   "links": [
+    [
+     "https://scholarworks.bgsu.edu/eng_diss/98",
+     "https://rave.ohiolink.edu/etdc/view?acc_num=bgsu1616713288586229"
+    ]
+   ]
   }
  ]
 }
