@@ -126,19 +126,19 @@
       },
       {
        "type": "text",
-       "text": "And the side with CSAM on its record is the antiship one. Antis sent CSAM to other fans, along with blackmail, stalking and death threats: that is in a doctoral dissertation (Drouin, 2021), and antis harassed the researcher for it. A 15 year old who was shown CSAM by an ex, and who said in writing that they were forced, got told by antishippers that they should have gotten help instead of \"trying to parade everything around on tumblr\". A child, blamed for being a victim of CSAM. That video is in the document below. So the next time any of them types CSAM, they can start with the people who sent it, and with the child they blamed for it.",
+       "text": "And the side with CSAM on its record is the antiship one. In the Voltron fandom, antis sent CSAM to other fans, along with blackmail, stalking and death threats: that is in a doctoral dissertation (Drouin, 2021), and antis harassed the researcher for it. A 15 year old who was shown CSAM by an ex, and who said in writing that they were forced, got told by antishippers that they should have gotten help instead of \"trying to parade everything around on tumblr\". A child, blamed for being a victim of CSAM. That video is in the document below. So the next time any of them types CSAM, they can start with the people who sent it, and with the child they blamed for it.",
        "formatting": [
         {
          "type": "color",
          "start": 0,
-         "end": 644,
+         "end": 667,
          "hex": "#ff4930"
         },
         {
          "type": "link",
-         "start": 152,
-         "end": 188,
-         "url": "https://scholarworks.bgsu.edu/eng_diss/98"
+         "start": 175,
+         "end": 211,
+         "url": "https://rave.ohiolink.edu/etdc/view?acc_num=bgsu1616713288586229"
         }
        ]
       },
@@ -271,6 +271,18 @@
        ]
       }
      ]
+    ]
+   ]
+  },
+  {
+   "label": "chocoo-proshiip-infinitee · \"Okay, I'm going to have fun\": el enlace de la tesis (Drouin) estaba roto",
+   "blog": "chocoo-proshiip-infinitee",
+   "id": "837585809232347136",
+   "edits": [],
+   "links": [
+    [
+     "https://scholarworks.bgsu.edu/eng_diss/98",
+     "https://rave.ohiolink.edu/etdc/view?acc_num=bgsu1616713288586229"
     ]
    ]
   }
