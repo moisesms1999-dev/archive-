@@ -114,6 +114,36 @@
       },
       {
        "type": "text",
+       "text": "CSAM. They wanted to use that word, so here it is back. Choco is a CSAM survivor. CSAM was made OF Choco, as a baby. Throwing the word CSAM at the baby in it, to win an argument about ships, is using the crime against its own victim.",
+       "formatting": [
+        {
+         "type": "color",
+         "start": 0,
+         "end": 233,
+         "hex": "#ff4930"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "And the side with CSAM on its record is the antiship one. Antis sent CSAM to other fans, along with blackmail, stalking and death threats: that is in a doctoral dissertation (Drouin, 2021), and antis harassed the researcher for it. A 15 year old who was shown CSAM by an ex, and who said in writing that they were forced, got told by antishippers that they should have gotten help instead of \"trying to parade everything around on tumblr\". A child, blamed for being a victim of CSAM. That video is in the document below. So the next time any of them types CSAM, they can start with the people who sent it, and with the child they blamed for it.",
+       "formatting": [
+        {
+         "type": "color",
+         "start": 0,
+         "end": 644,
+         "hex": "#ff4930"
+        },
+        {
+         "type": "link",
+         "start": 152,
+         "end": 188,
+         "url": "https://scholarworks.bgsu.edu/eng_diss/98"
+        }
+       ]
+      },
+      {
+       "type": "text",
        "text": "About the celestialgluttony comparison. celestialgluttony called rape imagery of Choco funny. Choco answered: then darkshippers can make RPF of you, right? That is a victim putting a mirror in front of somebody who was laughing at infant sexual abuse. Calling that \"revenge porn\" and setting it next to CSAM is victim blaming, it is rape culture, and it makes a mockery of every CSA victim alive. Revenge porn is somebody's sexual material being spread without their consent. Choco never did that to anyone. It was done TO Choco.",
        "formatting": [
         {
@@ -189,18 +219,6 @@
        "media": [
         {
          "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_sext_2.jpg"
-        }
-       ]
-      },
-      {
-       "type": "text",
-       "text": "And Choco isn't the only one. A 15 year old who was shown CSAM by an ex, and who said in writing that they were forced, got told they should have gotten help instead of \"trying to parade everything around on tumblr\". A child, blamed for being a victim of CSAM. The full video is in the document below.",
-       "formatting": [
-        {
-         "type": "color",
-         "start": 0,
-         "end": 301,
-         "hex": "#ff4930"
         }
        ]
       },
