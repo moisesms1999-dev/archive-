@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-you-antichocos-are-completely-incoherent-nobody-2jan",
+  "label": "Choco: anon ask \"You antichocos are completely incoherent. Nobody ever has an…\" (2 ene)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-you-antichocos-are-completely-incoherent-nobody-2jan/index.html"
+  ]
+ },
+ {
   "name": "victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan",
   "label": "vlctimsagainstabusers: 2 ene, anon ask \"Yo anon, that's a rape apologist you're asking about the per…\"",
   "match": "victim",
