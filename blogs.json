@@ -1,5 +1,13 @@
 [
  {
+  "name": "choco-what-was-that-mustve-been-a-2jan",
+  "label": "Choco: \"What was that? Must've been a mosquito, anyway\" (2 ene)",
+  "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
+  "pages": [
+   "choco-what-was-that-mustve-been-a-2jan/index.html"
+  ]
+ },
+ {
   "name": "choco-your-opps-are-a-mix-of-1jan",
   "label": "Choco: anon ask \"Your opps are a mix of discount AM from ihnmaims, Sasuke Uch…\" (1 ene)",
   "match": "choco|finity|infinit|survivor|choclship|shippity|in-finite|shipchoco",
