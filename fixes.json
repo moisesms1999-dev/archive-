@@ -2,7 +2,7 @@
  "about": "Correcciones de texto en posts ya publicados (de otros blogs del usuario): el Renacer las aplica sobre el post en vivo, solo cambiando esas frases, sin tocar imágenes, tags ni orden.",
  "items": [
   {
-   "label": "chocoo-proshiip-infinitee · \"Anon, I saw\": tu texto arreglado, tu párrafo nuevo, las 10 hojas de Gravekandy y los tags. Mismo post, no publica otro",
+   "label": "chocoo-proshiip-infinitee · \"Anon, I saw\": tu texto arreglado, tus párrafos nuevos, las 10 hojas de Gravekandy y los tags. Mismo post, no publica otro",
    "blog": "chocoo-proshiip-infinitee",
    "id": "837701576359542784",
    "full": {
@@ -253,6 +253,42 @@
      },
      {
       "type": "text",
+      "text": "Teenagers figure themselves out with people their own age, with internet safety, and with the people they can trust in their own circle. They don’t need you for any of it.",
+      "formatting": [
+       {
+        "type": "color",
+        "start": 0,
+        "end": 171,
+        "hex": "#ff4930"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "You, a sexual predator who has professed attraction to babies, with the pattern of sexually harassing children that you have, and with entire sexual harassment campaigns behind you, have no business trying to play the “trusted, safe adult”, because you’re not one. That is, in fact, a tactic that predators use to get closer to children, to gain their confidence and to coerce them, until they end up soliciting them.",
+      "formatting": [
+       {
+        "type": "color",
+        "start": 0,
+        "end": 417,
+        "hex": "#ff4930"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "text": "You had a responsibility to gatekeep your blog away from children. You failed, repeatedly and deliberately. You are not fit to speak on any matter regarding children. Not now, not ever.",
+      "formatting": [
+       {
+        "type": "color",
+        "start": 0,
+        "end": 185,
+        "hex": "#ff4930"
+       }
+      ]
+     },
+     {
+      "type": "text",
       "text": "Every time that he opens his mouth about children he makes the case against himself, and he does it for free. M’s Ruling on Gravekandy: GUILTY.",
       "formatting": [
        {
@@ -272,10 +308,20 @@
     ],
     "layout": [],
     "tagadd": [
-     "Xo-gravekandy",
-     "Mister-morbid",
+     "Infinite-proship-choco",
+     "Op is Proship",
+     "Proship community",
+     "Bullshit from the morgue",
      "Gravekandy",
-     "Antibraincells"
+     "op is a paraphile",
+     "paraphile safe",
+     "proship safe",
+     "op is profiction",
+     "Predator awareness",
+     "Call-out post",
+     "Antibraincells",
+     "Xo-gravekandy",
+     "Mister-morbid"
     ]
    }
   },
