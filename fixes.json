@@ -33,7 +33,7 @@
    ]
   },
   {
-   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): la captura del chaval de 15, el estudio, la hoja de Mirmo y cuatro hojas de M",
+   "label": "vlctimsagainstabusers · \"Yo anon\" (2 ene): todas las capturas (Tyler, el estudio, Mirmo y cuatro hojas de M)",
    "blog": "vlctimsagainstabusers",
    "id": "837672553360326656",
    "edits": [],
@@ -41,6 +41,26 @@
     [
      "Revenge porn. Revenge porn was proship-froggo leaking Choco's adult account to an audience with minors in it. Revenge porn was the Alfie situation, with Gravekandy publishing Choco's private sexual DMs. Revenge porn is not Choco asking somebody who finds the rape of an infant funny if it would be just as funny when the darkship edit is about them, the very thing they call rape imagery.",
      [
+      {
+       "type": "text",
+       "text": "This is that conversation. A child saying they were forced, and what they got told for it:",
+       "formatting": [
+        {
+         "type": "color",
+         "start": 0,
+         "end": 90,
+         "hex": "#ff4930"
+        }
+       ]
+      },
+      {
+       "type": "image",
+       "media": [
+        {
+         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_tyler.jpg"
+        }
+       ]
+      },
       {
        "type": "text",
        "text": "This is how that child got answered. Both usernames are covered, because both of them are minors.",
@@ -210,7 +230,7 @@
        "type": "image",
        "media": [
         {
-         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_m_mirmo.jpg"
+         "url": "https://raw.githubusercontent.com/moisesms1999-dev/archive-/main/victimsagainstabusers-yo-anon-thats-a-rape-apologist-2jan/media/top_m_mirmo2.jpg"
         }
        ]
       },
